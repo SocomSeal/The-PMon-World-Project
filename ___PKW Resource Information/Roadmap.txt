@@ -26,6 +26,10 @@ May need to have them point to regional data folders too. (encounters.dat is sto
 
 
 
+need to reorganize johto tilesets to account for new grass rendering.
+
+
+
 
 todo
 

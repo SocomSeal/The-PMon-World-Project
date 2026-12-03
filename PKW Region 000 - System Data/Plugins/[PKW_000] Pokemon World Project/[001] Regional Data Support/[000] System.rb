@@ -59,6 +59,7 @@ class GameStats
 	attr_accessor :times_to_enter_hall_of_fame	 # An array of times in seconds
 	
 	alias regional_initialize initialize
+	def initialize
 		@times_to_enter_hall_of_fame	 = []	 # Set with set_times_to_hall_of_fame(number) in Hall of Fame event
 		regional_initialize
 	end

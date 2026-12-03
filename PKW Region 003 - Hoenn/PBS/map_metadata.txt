@@ -1956,3 +1956,15 @@ Name = Delta Episode Cutscene 3
 #-------------------------------
 [372]   # Delta Episode Cutscene 4
 Name = Delta Episode Cutscene 4
+#-------------------------------
+[373]   # New Bark Town
+Name = New Bark Town
+#-------------------------------
+[374]   # Cherrygrove City
+Name = Cherrygrove City
+#-------------------------------
+[375]   # Cherrygrove City Beach
+Name = Cherrygrove City Beach
+#-------------------------------
+[376]   # Violet City
+Name = Violet City

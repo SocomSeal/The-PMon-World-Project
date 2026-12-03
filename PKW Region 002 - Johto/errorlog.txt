@@ -1,0 +1,122 @@
+
+=================
+
+[2026-11-28 17:35:32 -0600]
+[Pokémon Essentials version 22]
+
+Error in Plugin: [Pokemon World Project Plugin Suite]
+Exception: SyntaxError
+Message: [Pokemon World Project Plugin Suite] [000] System.rb:69: syntax error, unexpected `end', expecting end-of-input
+
+Backtrace:
+009:PluginManager:665:in `eval'
+009:PluginManager:665:in `block (2 levels) in runPlugins'
+009:PluginManager:655:in `each'
+009:PluginManager:655:in `block in runPlugins'
+009:PluginManager:646:in `each'
+009:PluginManager:646:in `runPlugins'
+430:Main:38:in `mainFunctionDebug'
+430:Main:22:in `block in mainFunction'
+015:Errors:85:in `pbCriticalCode'
+430:Main:22:in `mainFunction'
+
+=================
+
+[2026-11-28 17:36:17 -0600]
+[Pokémon Essentials version 22]
+
+Error in Plugin: [Pokemon World Project Plugin Suite]
+Exception: SyntaxError
+Message: [Pokemon World Project Plugin Suite] [000] System.rb:69: syntax error, unexpected `end', expecting end-of-input
+
+Backtrace:
+009:PluginManager:665:in `eval'
+009:PluginManager:665:in `block (2 levels) in runPlugins'
+009:PluginManager:655:in `each'
+009:PluginManager:655:in `block in runPlugins'
+009:PluginManager:646:in `each'
+009:PluginManager:646:in `runPlugins'
+430:Main:38:in `mainFunctionDebug'
+430:Main:22:in `block in mainFunction'
+015:Errors:85:in `pbCriticalCode'
+430:Main:22:in `mainFunction'
+
+=================
+
+[2026-11-30 23:14:25 -0600]
+[Pokémon Essentials version 22]
+
+Exception: NoMethodError
+Message: undefined method `+' for nil:NilClass
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:160:in `block (4 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `block (3 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `block (2 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `block in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:113:in `save_tileset'
+
+=================
+
+[2026-11-30 23:16:20 -0600]
+[Pokémon Essentials version 22]
+
+Exception: NoMethodError
+Message: undefined method `+' for nil:NilClass
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:160:in `block (4 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `block (3 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `block (2 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `block in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:113:in `save_tileset'
+
+=================
+
+[2026-12-01 09:27:21 -0600]
+[Pokémon Essentials version 22]
+
+Exception: NoMethodError
+Message: undefined method `+' for nil:NilClass
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:160:in `block (4 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `block (3 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `block (2 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `block in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:113:in `save_tileset'
+
+=================
+
+[2026-12-01 12:31:30 -0600]
+[Pokémon Essentials version 22]
+
+Exception: NoMethodError
+Message: undefined method `+' for nil:NilClass
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:160:in `block (4 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:155:in `block (3 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:154:in `block (2 levels) in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:153:in `block in save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `each'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `save_map_tile_data'
+[Tileset Rearranger] TilesetRearranger_load_and_save.rb:113:in `save_tileset'

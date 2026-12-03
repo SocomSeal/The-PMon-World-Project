@@ -1734,3 +1734,43 @@ Backtrace:
 035:Interpreter_Commands:1191:in `command_355'
 035:Interpreter_Commands:116:in `execute_command'
 034:Interpreter:137:in `block in update'
+
+=================
+
+[2026-11-30 22:58:00 -0600]
+[Pokémon Essentials version 22]
+
+Exception: Errno::ENOENT
+Message: File Data/Map368.rxdata not found.
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_main.rb:77:in `load_data'
+[Tileset Rearranger] TilesetRearranger_main.rb:77:in `block in initialize_tileset_allocation_info'
+[Tileset Rearranger] TilesetRearranger_main.rb:75:in `each'
+[Tileset Rearranger] TilesetRearranger_main.rb:75:in `initialize_tileset_allocation_info'
+[Tileset Rearranger] TilesetRearranger_main.rb:45:in `initialize'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `new'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `block (2 levels) in <main>'
+080:MessageConfig:582:in `pbFadeOutIn'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `block in <main>'
+037:Event_HandlerCollections:141:in `call'
+
+=================
+
+[2026-11-30 22:58:41 -0600]
+[Pokémon Essentials version 22]
+
+Exception: Errno::ENOENT
+Message: File Data/Map368.rxdata not found.
+
+Backtrace:
+[Tileset Rearranger] TilesetRearranger_main.rb:77:in `load_data'
+[Tileset Rearranger] TilesetRearranger_main.rb:77:in `block in initialize_tileset_allocation_info'
+[Tileset Rearranger] TilesetRearranger_main.rb:75:in `each'
+[Tileset Rearranger] TilesetRearranger_main.rb:75:in `initialize_tileset_allocation_info'
+[Tileset Rearranger] TilesetRearranger_main.rb:45:in `initialize'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `new'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `block (2 levels) in <main>'
+080:MessageConfig:582:in `pbFadeOutIn'
+[Tileset Rearranger] TilesetRearranger_main.rb:185:in `block in <main>'
+037:Event_HandlerCollections:141:in `call'

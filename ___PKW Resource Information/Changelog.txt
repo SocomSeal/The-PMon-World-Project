@@ -1,2 +1,2 @@
 - PBS file "items"
-	- Delete all HM and TM items; moved to "items_Pokemon_World_Project" in this resource
+	- Delete all HM and TM items; moved to "items_PKW" in this resource

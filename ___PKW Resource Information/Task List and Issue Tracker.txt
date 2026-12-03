@@ -108,7 +108,7 @@ Cosmetic
 - Custom title screen, credits images
 - "Wading" tiles do not properly function (v22?)
 - Missing sound effect for spin tiles
-- Camera flicker with spin tiles, water currents (camera lag)
+- Camera flicker with spin tiles (camera lag)
 - Music fade is unimplemented with cutscenes, rival appearances, etc
 - Side-stair events are clunky (plugin?)
 - NPC dialogue referencing "Single Use TM" items should be updated to reference TRs, due to the project's mechanics gen being set to current
@@ -117,7 +117,6 @@ Cosmetic
 - Credits need to be updated with a regional music array
 - Game corner mechanics need to be audited. I.e., some slot machines are supposed to have different odds
 - Region-specific weather effects of default weathers need to be looked at i.e. Hoenn Rain and Sand instead of default
-- Water currents don't auto-dismount the player. This is due to a bug when the tiles push a player across a map connection that needs solving
 - No arriving animations for falling through holes
 KANTO
 - Audit dungeon transitions with a location preview (they're kinda clunky atm)
@@ -140,6 +139,7 @@ KANTO
 JOHTO
 - Missing backsprites (and implementation) of alternate player costumes 201
 - Sprites for gen 2 mail items (Blue Sky to Surf)
+- White Sand edge tiles are incomplete
 HOENN
 - Various tiles are not "complete" as faithful recreations, e.g. fences (Slateport, Route 117, etc.), slateport southwest sea corner, path inner corners, flower shop planter boxes, Lilycove Aqua Hideout Outdoor Entrance, Secret Base divots, land/sea edge upper tips (sootopolis, mt pyre), aqua hideout deep water with shadows, cave ledges, rusturf tunnel cave exits, Mirage Tower, MT. Chimney Caldera, Meteor Falls ledges, Seafloor cavern walls, Cave of Origin crystals (the corners on this tileset also suck, the whole thing is a mess), underwater cliffs, cave inner corners, Current tiles on Routes 132-134 are not layered below rocks/cliffs, causing unpleasant seams (see Route 133 middle for example of how this can be fixed, would need to do on all cliff and rock tiles)
 - Missing Sootopolis "crater tiles" on Route 126 - non-visible to player, low priority
@@ -215,13 +215,11 @@ Inconsequential
 KANTO
 - Missing blackboard text on celadon mansion rooftop explaining game mechanics (replaced by status blackboard)
 - NPC_FRLG_POLICEMAN should be renamed NPC_FRLG_GUARD
-HOENN
+JOHTO
 - 
 HOENN
 - Flypoint and healingpoint for Littleroot is set to Birch's Lab, how to make it go to each house defined by player gender?
 	Healingpoint can be done by splitting player's house into two maps, but how fly?
-- Tilesets could be cleaned up and condensed - R120 tileset can be changed to Misc, with calm water and 'transparent' water tiles (that show panorama, like windy, clouds) moved away from autotiles
-	- Windy condensed into combo?
 SINNOH
 - 
 UNOVA
