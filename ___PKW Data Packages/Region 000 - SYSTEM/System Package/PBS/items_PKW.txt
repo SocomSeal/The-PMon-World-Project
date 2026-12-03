@@ -4259,6 +4259,24 @@ Description = A ticket required for sailing on the high-speed ferry S.S. Aqua. I
 #-------------------------------#
 # [KEYRSE] Hoenn Key Items
 #-------------------------------#
+[MACHBIKE]
+Name = Mach Bike
+NamePlural = Mach Bikes
+Pocket = KeyItems
+Price = 0
+FieldUse = Direct
+Flags = KeyItem
+Description = A folding bike that enables a rider to get around much faster than with Running Shoes.
+#-------------------------------
+[ACROBIKE]
+Name = Acro Bike
+NamePlural = Acro Bikes
+Pocket = KeyItems
+Price = 0
+FieldUse = Direct
+Flags = KeyItem
+Description = This folding Bike allows you to perform actions such as wheelies and bunny hops.
+#-------------------------------
 [POKEBLOCKCASE]
 Name = Pokéblock Case
 NamePlural = Pokéblock Cases
