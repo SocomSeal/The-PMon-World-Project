@@ -312,3 +312,23 @@ Backtrace:
 037:Event_HandlerCollections:65:in `trigger'
 045:Game_Character:1026:in `update_move'
 047:Game_Player:482:in `update_move'
+
+=================
+
+[2026-12-05 19:09:41 -0600]
+[Pokémon Essentials version 22]
+
+Exception: RuntimeError
+Message: No trainer front sprite exists for the player character, expected a file at Graphics/Trainers/player_M.png.
+
+Backtrace:
+310:UI_TrainerCard:21:in `initialize_sprites'
+099:UI_base:343:in `initialize'
+310:UI_TrainerCard:101:in `new'
+310:UI_TrainerCard:101:in `initialize_visuals'
+099:UI_base:783:in `initialize'
+299:UI_PauseMenu:250:in `new'
+299:UI_PauseMenu:250:in `block (2 levels) in <main>'
+080:MessageConfig:582:in `pbFadeOutIn'
+299:UI_PauseMenu:249:in `block in <main>'
+299:UI_PauseMenu:144:in `perform_action'

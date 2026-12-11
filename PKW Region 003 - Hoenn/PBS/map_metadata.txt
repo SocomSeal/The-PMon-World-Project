@@ -1943,7 +1943,11 @@ Name = Pokemon Trainer Fan Club
 MapPosition = 3,19,5
 #-------------------------------
 [368]   # Battle Frontier First Visit
-Name = Battle Frontier First Visit
+Name = Battle Frontier
+MapPosition = 3,23,14
+Outdoor = true
+ShowArea = true
+Bicycle = true
 #-------------------------------
 [369]   # Delta Episode Cutscene 1
 Name = Delta Episode Cutscene 1
@@ -1957,14 +1961,14 @@ Name = Delta Episode Cutscene 3
 [372]   # Delta Episode Cutscene 4
 Name = Delta Episode Cutscene 4
 #-------------------------------
-[373]   # New Bark Town
+[373]
 Name = New Bark Town
 #-------------------------------
-[374]   # Cherrygrove City
+[374]
 Name = Cherrygrove City
 #-------------------------------
-[375]   # Cherrygrove City Beach
+[375]
 Name = Cherrygrove City Beach
 #-------------------------------
-[376]   # Violet City
+[376]
 Name = Violet City

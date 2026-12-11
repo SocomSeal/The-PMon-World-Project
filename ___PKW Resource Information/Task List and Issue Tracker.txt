@@ -47,7 +47,8 @@ JOHTO
 - 
 HOENN
 - Implement a workaround or regional roamer script for Lati not found at South Island
-- Implement Mach and Acro bikes
+- Implement Mach and Acro bikes fully
+	- Rydel currently gives them out, but they're not real items. The regular bicycle is also given to the player in the same cutscene, but shouldn't be
 	- Implement cracked cave tiles (Granite Cave, Sky Pillar, Mirage Tower
 - Pokemon contests
 	- Contests themselves, Fan club, Lilycove museum scripts (including artist in hall), berry blender, pokeblocks
