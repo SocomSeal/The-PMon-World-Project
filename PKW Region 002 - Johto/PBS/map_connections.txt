@@ -2,3 +2,7 @@
 #-------------------------------
 # Cherrygrove City (12) - Cherrygrove City Beach (16)
 12,West,0,16,East,0
+# Route 29 - New Bark Town
+23,East,10,8,West,0
+# Route 29 - Cherrygrove City
+23,West,8,12,East,0
