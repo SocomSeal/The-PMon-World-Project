@@ -1,9 +1,9 @@
-# HNS New Bark sheet, Route 29 only. Keep the shared database unchanged.
+# Skip missing grass frames on tileset 101. Collision overrides remain local to Route 29.
 module Route29Terrain
   def animate_tile(x, y, layer, instructions, *args)
     # These grass variants have no adjacent rustle frame. The next tile
     # after ordinary grass is an opaque, high-priority tree crown.
-    if @map_id == 23 && tileset_id == 101 && instructions == [[0, 1], [4, 0]]
+    if tileset_id == 101 && instructions == [[0, 1], [4, 0]]
       return if (395..397).include?(data[x, y, layer])
     end
     super

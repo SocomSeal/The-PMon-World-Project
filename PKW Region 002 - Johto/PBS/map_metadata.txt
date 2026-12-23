@@ -23,12 +23,15 @@ Name = Special
 #-------------------------------
 [008]   # New Bark Town
 Name = New Bark Town
+Outdoor = true
+ShowArea = true
 #-------------------------------
-[009]   # \PN's House
+[009]   # Player's House 1F
 Name = \PN's House
 #-------------------------------
-[010]   # New Bark Town Houses
+[010]   # Neighbour's House
 Name = New Bark Town Houses
+NoReflections = true
 #-------------------------------
 [011]   # Elm's Lab
 Name = Elm's Lab
@@ -38,13 +41,13 @@ Name = Cherrygrove City
 Outdoor = true
 ShowArea = true
 #-------------------------------
-[013]   # Cherrygrove City Poké Center
+[013]   # Cherrygrove Pokemon Centre
 Name = Cherrygrove City Poké Center
 #-------------------------------
-[014]   # Cherrygrove City Poké Mart
+[014]   # Cherrygrove Pokemart
 Name = Cherrygrove City Poké Mart
 #-------------------------------
-[015]   # Cherrygrove City Houses
+[015]   # Cherrygrove City House
 Name = Cherrygrove City Houses
 #-------------------------------
 [016]   # Cherrygrove City Beach
@@ -54,15 +57,17 @@ ShowArea = true
 #-------------------------------
 [017]   # Violet City
 Name = Violet City
+Outdoor = true
+ShowArea = true
 #-------------------------------
-[018]   # Cherrygrove City Poké Center
-Name = Cherrygrove City Poké Center
+[018]   # Violet City PC
+Name = Violet City Poké Center
 #-------------------------------
-[019]   # Cherrygrove City Poké Mart
-Name = Cherrygrove City Poké Mart
+[019]   # Violet City PM
+Name = Violet City Poké Mart
 #-------------------------------
-[020]   # Cherrygrove City Houses
-Name = Cherrygrove City Houses
+[020]   # Violet City Houses
+Name = Violet City Houses
 #-------------------------------
 [021]   # Pokémon School
 Name = Pokémon School
@@ -70,5 +75,62 @@ Name = Pokémon School
 [022]   # Violet City Gym
 Name = Violet City Gym
 #-------------------------------
-[023]   # VIOLET CITY SUMMER
-Name = VIOLET CITY SUMMER
+[023]   # Route 29
+Name = ROUTE 29
+Outdoor = true
+ShowArea = true
+#-------------------------------
+[024]   # Player's House 2F
+Name = Player's House 2F
+#-------------------------------
+[025]   # Route 30
+Name = Route 30
+Outdoor = true
+ShowArea = true
+#-------------------------------
+[026]   # Elm's Lab 2f
+Name = Elm's Lab 2f
+#-------------------------------
+[027]   # Southwest house
+Name = Southwest house
+#-------------------------------
+[028]   # Neighbour's House 2F
+Name = Neighbour's House 2F
+#-------------------------------
+[029]   # Route 29 gate
+Name = Route 29 gate
+#-------------------------------
+[030]   # Cherrygrove City House East
+Name = Cherrygrove City House East
+#-------------------------------
+[031]   # Cherrygrove City House West
+Name = Cherrygrove City House West
+#-------------------------------
+[032]   # Templates
+Name = Templates
+#-------------------------------
+[033]   # PC
+Name = PC
+#-------------------------------
+[034]   # PM
+Name = PM
+#-------------------------------
+[035]   # PC Downstairs
+Name = PC Downstairs
+#-------------------------------
+[036]   # PC Upstairs
+Name = PC Upstairs
+#-------------------------------
+[037]   # Route 30 house
+Name = Route 30 house
+#-------------------------------
+[038]   # Mr Pokemons House
+Name = Mr Pokemons House
+#-------------------------------
+[039]   # Route 31
+Name = Route 31
+Outdoor = true
+ShowArea = true
+#-------------------------------
+[040]   # Route 31 gate
+Name = Route 31 gate
