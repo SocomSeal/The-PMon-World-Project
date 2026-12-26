@@ -1,0 +1,11 @@
+﻿# Table of Contents:
+# [BW] Unova Town Map
+#-------------------------------#
+# [BW] Unova Town Map
+#-------------------------------#
+[5]
+Name = Unova
+Filename = mapRegion5
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#

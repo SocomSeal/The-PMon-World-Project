@@ -1,0 +1,29 @@
+﻿# Table of Contents:
+# [SwSh] Galar Town Map
+# [IA] Isle of Armor Town Map
+# [CT] Crown Tundra Town Map
+#-------------------------------#
+# [SwSh] Galar Town Map
+#-------------------------------#
+[8]
+Name = Galar
+Filename = mapRegion8
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
+# [IA] Isle of Armor Town Map
+#-------------------------------#
+[801]
+Name = Isle of Armor
+Filename = mapRegion801
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
+# [CT] Crown Tundra Town Map
+#-------------------------------#
+[802]
+Name = Crown Tundra
+Filename = mapRegion802
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#

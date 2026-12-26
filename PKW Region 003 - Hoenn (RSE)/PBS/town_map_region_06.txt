@@ -1,0 +1,11 @@
+﻿# Table of Contents:
+# [XY] Kalos Town Map
+#-------------------------------#
+# [XY] Kalos Town Map
+#-------------------------------#
+[6]
+Name = Kalos
+Filename = mapRegion6
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#

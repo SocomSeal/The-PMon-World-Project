@@ -1,0 +1,15 @@
+Name      	= Caruban's Map Exporter
+Version  	  = 1.3
+Essentials  = 22
+Credits   	= Caruban
+
+# Change logs
+#############################################
+# 1.3
+#############################################
+# - Added a progress log and tiling function to process large images that exceed GPU limits.
+#############################################
+# 1.2
+#############################################
+# - Moved the debug menu from "Field Options..." to "Files Options..." to allow exporting maps without loading a save file
+# - Moved the exported map to the "Map Exporter" folder in the project directory

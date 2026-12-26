@@ -1,0 +1,29 @@
+﻿# Table of Contents:
+# [SV] Paldea Town Map
+# [TM] Kitakami Town Map
+# [ID] Blueberry Town Map
+#-------------------------------#
+# [SV] Paldea Town Map
+#-------------------------------#
+[9]
+Name = Paldea
+Filename = mapRegion9
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
+# [TM] Kitakami Town Map
+#-------------------------------#
+[901]
+Name = Kitakami
+Filename = mapRegion901
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
+# [ID] Blueberry Town Map
+#-------------------------------#
+[902]
+Name = Blueberry Academy
+Filename = mapRegion902
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#

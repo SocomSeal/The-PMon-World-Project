@@ -1,0 +1,11 @@
+﻿# Table of Contents:
+# [WiWa] REGION 10 Town Map
+#-------------------------------#
+# [WiWa] REGION 10 Town Map
+#-------------------------------#
+[10]
+Name = PLACEHOLDER
+Filename = mapRegion10
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
