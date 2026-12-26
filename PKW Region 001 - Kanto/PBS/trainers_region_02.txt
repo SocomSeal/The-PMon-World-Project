@@ -9,3 +9,2566 @@
 #-------------------------------#
 # [HGSS] Johto Trainers
 #-------------------------------#
+
+#-------------------------------
+# HGSS Trainers
+#-------------------------------
+# Route 29 [No Trainers]
+#-------------------------------
+# Cherrygrove City
+#-------------------------------
+[HGSS_PKMNTR_Silver,Passerby Boy]
+LoseText = ...Humph! Are you happy you won?
+Pokemon = CHIKORITA,5
+	Gender = male
+#-------------------------------
+[HGSS_PKMNTR_Silver,Passerby Boy,1]
+LoseText = ...Humph! Are you happy you won?
+Pokemon = CYNDAQUIL,5
+	Gender = male
+#-------------------------------
+[HGSS_PKMNTR_Silver,Passerby Boy,2]
+LoseText = ...Humph! Are you happy you won?
+Pokemon = TOTODILE,5
+	Gender = male
+#-------------------------------
+# Route 30
+#-------------------------------
+[HGSS_YOUNGSTER,Joey]
+LoseText = Oh... I'm out of Pokémon that can fight.
+Pokemon = RATTATA,4
+#-------------------------------
+[HGSS_YOUNGSTER,Joey,1]
+LoseText = Oh... I'm out of Pokémon that can fight.
+Pokemon = RATICATE,34
+#-------------------------------
+[HGSS_YOUNGSTER,Joey,2]
+LoseText = Oh... I'm out of Pokémon that can fight.
+Pokemon = RATICATE,40
+#-------------------------------
+[HGSS_YOUNGSTER,Joey,3]
+LoseText = Oh... I'm out of Pokémon that can fight.
+Pokemon = RATICATE,54
+#-------------------------------
+[HGSS_YOUNGSTER,Mikey]
+LoseText = That's strange. I won before.
+Pokemon = PIDGEY,2
+Pokemon = RATTATA,4
+#-------------------------------
+[HGSS_BUGCATCHER,Don]
+LoseText = Argh! You're too strong!
+Pokemon = CATERPIE,3
+Pokemon = CATERPIE,3
+#-------------------------------
+# Route 31
+#-------------------------------
+[HGSS_BUGCATCHER,Wade]
+LoseText = Awwwww...
+Pokemon = CATERPIE,2
+Pokemon = CATERPIE,2
+Pokemon = CATERPIE,2
+Pokemon = WEEDLE,3
+#-------------------------------
+[HGSS_BUGCATCHER,Wade,1]
+LoseText = Awwwww...
+Pokemon = METAPOD,18
+Pokemon = METAPOD,18
+Pokemon = KAKUNA,22
+Pokemon = BUTTERFREE,29
+#-------------------------------
+[HGSS_BUGCATCHER,Wade,2]
+LoseText = Awwwww...
+Pokemon = BUTTERFREE,28
+Pokemon = BUTTERFREE,28
+Pokemon = BEEDRILL,37
+Pokemon = BUTTERFREE,40
+#-------------------------------
+[HGSS_BUGCATCHER,Wade,3]
+LoseText = Awwwww...
+Pokemon = BUTTERFREE,36
+Pokemon = BUTTERFREE,36
+Pokemon = BEEDRILL,43
+Pokemon = BUTTERFREE,52
+#-------------------------------
+# Dark Cave [No Trainers]
+#-------------------------------
+# Sprout Tower
+#-------------------------------
+[HGSS_SAGE,Nico]
+LoseText = I fought hard, but I'm too weak.
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+#-------------------------------
+[HGSS_SAGE,Chow]
+LoseText = Th-thank you!
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+#-------------------------------
+[HGSS_SAGE,Edmond]
+LoseText = I tried to copy BELLSPROUT's gentle movements for battle... but I didn't train well enough.
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+Pokemon = BELLSPROUT,3
+#-------------------------------
+[HGSS_SAGE,Jin]
+LoseText = This little squirt made me hurt!
+Pokemon = BELLSPROUT,6
+#-------------------------------
+[HGSS_SAGE,Neal]
+LoseText = It is my head that is bright!
+Pokemon = BELLSPROUT,6
+#-------------------------------
+[HGSS_SAGE,Troy]
+LoseText = Yes, your trust is real!
+Pokemon = BELLSPROUT,7
+Pokemon = HOOTHOOT,7
+#-------------------------------
+[HGSS_ELDER,Li]
+LoseText = Ah, excellent!
+Pokemon = BELLSPROUT,7
+	Moves = VINEWHIP,GROWTH
+Pokemon = BELLSPROUT,7
+	Moves = VINEWHIP,GROWTH
+Pokemon = HOOTHOOT,7
+	Moves = VINEWHIP,GROWTH
+#-------------------------------
+# Violet City [No Trainers]
+#-------------------------------
+# Violet City Gym
+#-------------------------------
+[HGSS_BIRDKEEPER,Abe]
+LoseText = This can't be true!
+Pokemon = SPEAROW,9
+#-------------------------------
+[HGSS_BIRDKEEPER,Rod]
+LoseText = Gaaah!
+Pokemon = PIDGEY,7
+Pokemon = PIDGEY,7
+#-------------------------------
+[HGSS_LEADER_Falkner,Falkner]
+LoseText = I understand... I'll bow out gracefully.
+Pokemon = PIDGEY,9
+	Moves = TACKLE, SANDATTACK
+Pokemon = PIDGEOTTO,13
+	Moves = TACKLE, ROOST, GUST
+#-------------------------------
+# Route 32
+#-------------------------------
+[HGSS_YOUNGSTER,Albert]
+LoseText = You're strong!
+Pokemon = RATTATA,6
+Pokemon = ZUBAT,8
+#-------------------------------
+[HGSS_PICNICKER,Liz]
+LoseText = Pfft. Before I could get serious, I lost!
+Pokemon = NIDORANfE,8
+#-------------------------------
+[HGSS_PICNICKER,Liz,1]
+LoseText = Pfft. Before I could get serious, I lost!
+Pokemon = WEEPINBELL,35
+Pokemon = NIDORINA,38
+#-------------------------------
+[HGSS_PICNICKER,Liz,2]
+LoseText = Pfft. Before I could get serious, I lost!
+Pokemon = WEEPINBELL,39
+Pokemon = NIDORINO,38
+Pokemon = NIDORINA,40
+#-------------------------------
+[HGSS_PICNICKER,Liz,3]
+LoseText = Pfft. Before I could get serious, I lost!
+Pokemon = WEEPINBELL,47
+Pokemon = NIDOKING,58
+Pokemon = NIDOQUEEN,60
+#-------------------------------
+[HGSS_CAMPER,Roland]
+LoseText = Hmmm. This is disappointing.
+Pokemon = NIDORANmA,9
+#-------------------------------
+[HGSS_FISHERMAN,Henry]
+LoseText = Splash?
+Pokemon = POLIWAG,8
+Pokemon = POLIWAG,8
+#-------------------------------
+[HGSS_FISHERMAN,Justin]
+LoseText = Sploosh!
+Pokemon = MAGIKARP,5
+Pokemon = MAGIKARP,5
+Pokemon = MAGIKARP,15
+Pokemon = MAGIKARP,5
+#-------------------------------
+[HGSS_FISHERMAN,Ralph]
+LoseText = Tch! I tried to rush things...
+Pokemon = GOLDEEN,10
+#-------------------------------
+[HGSS_FISHERMAN,Ralph,1]
+LoseText = Tch! I tried to rush things...
+Pokemon = SEAKING,40
+#-------------------------------
+[HGSS_FISHERMAN,Ralph,2]
+LoseText = Tch! I tried to rush things...
+Pokemon = QWILFISH,45
+Pokemon = SEAKING,42
+#-------------------------------
+[HGSS_FISHERMAN,Ralph,3]
+LoseText = Tch! I tried to rush things...
+Pokemon = QWILFISH,53
+Pokemon = SEAKING,56
+#-------------------------------
+[HGSS_YOUNGSTER,Gordon]
+LoseText = Shucks. I thought I could win.
+Pokemon = WOOPER,10
+#-------------------------------
+[HGSS_BIRDKEEPER,Peter]
+LoseText = I know what my weaknesses are.
+Pokemon = PIDGEY,6
+Pokemon = PIDGEY,6
+Pokemon = SPEAROW,8
+#-------------------------------
+# Ruins of Alph
+#-------------------------------
+[HGSS_PSYCHIC,Nathan]
+LoseText = ...
+Pokemon = GIRAFARIG,26
+#-------------------------------
+# Union Cave
+#-------------------------------
+[HGSS_FIREBREATHER,Ray]
+LoseText = FLASH!
+Pokemon = VULPIX,9
+#-------------------------------
+[HGSS_HIKER,Daniel]
+LoseText = Whoa! I'm beaten big time!
+Pokemon = ONIX,11
+#-------------------------------
+[HGSS_HIKER,Russel]
+LoseText = Oh, oh, oh!
+Pokemon = GEODUDE,4
+Pokemon = GEODUDE,6
+Pokemon = GEODUDE,8
+#-------------------------------
+[HGSS_FIREBREATHER,Bill]
+LoseText = I flamed out!
+Pokemon = KOFFING,6
+Pokemon = KOFFING,6
+#-------------------------------
+[HGSS_POKEMANIAC,Larry]
+LoseText = Ugh. My poor Pokémon...
+Pokemon = SLOWPOKE,11
+#-------------------------------
+[HGSS_HIKER,Leonard]
+LoseText = Wa ha ha! You're a feisty one!
+Pokemon = GEODUDE,23
+Pokemon = MACHOP,25
+#-------------------------------
+[HGSS_HIKER,Phillip]
+LoseText = Uurggh...
+Pokemon = GEODUDE,23
+Pokemon = GRAVELER,23
+#-------------------------------
+[HGSS_POKEMANIAC,Andrew]
+LoseText = Go... Go away!
+Pokemon = MAROWAK,24
+Pokemon = MAROWAK,24
+#-------------------------------
+[HGSS_POKEMANIAC,Calvin]
+LoseText = I'm the one who learned something from your demonstration!
+Pokemon = KANGASKHAN,26
+#-------------------------------
+[HGSS_ACETRAINER_M,Nick]
+LoseText = You've got dazzling style!
+Pokemon = CHARMANDER,26
+Pokemon = SQUIRTLE,26
+Pokemon = BULBASAUR,26
+#-------------------------------
+[HGSS_ACETRAINER_F,Gwen]
+LoseText = Aww, no! You're too good for me.
+Pokemon = EEVEE,26
+Pokemon = VAPOREON,22
+Pokemon = FLAREON,22
+Pokemon = JOLTEON,22
+#-------------------------------
+[HGSS_ACETRAINER_F,Emma]
+LoseText = I’d rather pet my Pokémon than battle! 
+Pokemon = POLIWHIRL,28
+#-------------------------------
+# Route 33
+#-------------------------------
+[HGSS_HIKER,Anthony]
+LoseText = Whoa! You've got more zip than me!
+Pokemon = GEODUDE,11
+Pokemon = MACHOP,11
+#-------------------------------
+[HGSS_HIKER,Anthony,1]
+LoseText = Whoa! You've got more zip than me!
+Pokemon = GRAVELER,33
+Pokemon = MACHOKE,32
+#-------------------------------
+[HGSS_HIKER,Anthony,2]
+LoseText = Whoa! You've got more zip than me!
+Pokemon = GRAVELER,37
+Pokemon = GRAVELER,38
+Pokemon = MACHOKE,40
+#-------------------------------
+[HGSS_HIKER,Anthony,3]
+LoseText = Whoa! You've got more zip than me!
+Pokemon = GRAVELER,41
+Pokemon = GOLEM,49
+Pokemon = MACHAMP,55
+#-------------------------------
+# Slowpoke Well
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt]
+LoseText = Arrgh! This is NOT my day!
+Pokemon = RATTATA,9
+Pokemon = RATTATA,9
+#-------------------------------
+[HGSS_TEAMROCKET_F,Grunt]
+LoseText = You rotten brat!
+Pokemon = ZUBAT,9
+Pokemon = EKANS,11
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,1]
+LoseText = Just... Too strong...
+Pokemon = RATTATA,7
+Pokemon = ZUBAT,9
+Pokemon = ZUBAT,9
+#-------------------------------
+[HGSS_ROCKETADMIN_Proton,Proton]
+LoseText = Grr... For a kid to be this good... I didn’t see it coming.
+Pokemon = ZUBAT,8
+	Moves = ABSORB,SUPERSONIC
+Pokemon = KOFFING,12
+	Moves = POISONGAS,TACKLE,SMOG,SMOKESCREEN
+#-------------------------------
+# Azalea Town
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver]
+LoseText = ...Humph! Useless Pokémon! Listen, you. You won only because my Pokémon were weak.
+Pokemon = GASTLY,14
+	Moves = LICK,SPITE,MEANLOOK,CURSE
+Pokemon = ZUBAT,16
+	Moves = ABSORB,SUPERSONIC,ASTONISH,BITE
+Pokemon = BAYLEEF,18
+	Moves = POISONPOWDER,REFLECT,SYNTHESIS,RAZORLEAF
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,1]
+LoseText = ...Humph! Useless Pokémon! Listen, you. You won only because my Pokémon were weak.
+Pokemon = GASTLY,14
+	Moves = LICK,SPITE,MEANLOOK,CURSE
+Pokemon = ZUBAT,16
+	Moves = ABSORB,SUPERSONIC,ASTONISH,BITE
+Pokemon = QUILAVA,18
+	Moves = LEER,SMOKESCREEN,EMBER,QUICKATTACK
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,2]
+LoseText = ...Humph! Useless Pokémon! Listen, you. You won only because my Pokémon were weak.
+Pokemon = GASTLY,14
+	Moves = LICK,SPITE,MEANLOOK,CURSE
+Pokemon = ZUBAT,16
+	Moves = ABSORB,SUPERSONIC,ASTONISH,BITE
+Pokemon = CROCONAW,18
+	Moves = WATERGUN,RAGE,BITE,SCARYFACE
+#-------------------------------
+# Azalea Town Gym
+#-------------------------------
+[HGSS_BUGCATCHER,Al]
+LoseText = You proved how tough you are...
+Pokemon = CATERPIE,12
+Pokemon = WEEDLE,12
+#-------------------------------
+[HGSS_BUGCATCHER,Benny]
+LoseText = Just evolving isn't enough!
+Pokemon = WEEDLE,7
+Pokemon = KAKUNA,9
+Pokemon = BEEDRILL,12
+#-------------------------------
+[HGSS_BUGCATCHER,Josh]
+LoseText = Urrgggh!
+Pokemon = PARAS,13
+#-------------------------------
+[HGSS_TWINS,Amy & Mimi]
+LoseText = Amy: Oh, goodness!            Mimi: I'm feeling a bit dizzy...
+Pokemon = LEDYBA,10
+Pokemon = SPINARAK,10
+#-------------------------------
+[HGSS_LEADER_Bugsy,Bugsy]
+Items = SUPERPOTION
+LoseText = Aw, that's the end of it...
+Pokemon = SCYTHER,17
+	Item = SITRUSBERRY
+	AbilityIndex = 1
+	Moves = QUICKATTACK,LEER,UTURN,FOCUSENERGY
+Pokemon = METAPOD,15
+	Moves = TACKLE
+Pokemon = KAKUNA,15
+	Moves = POISONSTING
+#-------------------------------
+# Ilex Forest
+#-------------------------------
+[HGSS_BUGCATCHER,Wayne]
+LoseText = I hadn't seen that Pokémon before...
+Pokemon = LEDYBA,8
+Pokemon = PARAS,10
+#-------------------------------
+# Route 34
+#-------------------------------
+[HGSS_YOUNGSTER,Samuel]
+LoseText = Whoa!
+Pokemon = RATTATA,7
+Pokemon = SANDSHREW,10
+Pokemon = SPEAROW,8
+Pokemon = SPEAROW,8
+#-------------------------------
+[HGSS_POKEFAN_M,Brandon]
+LoseText = Why does it end this way?
+Pokemon = SNUBBULL,13
+Pokemon = MAREEP,13
+#-------------------------------
+[HGSS_PICNICKER,Gina]
+LoseText = Oh, no! I just can’t win...
+Pokemon = HOPPIP,9
+Pokemon = HOPPIP,9
+Pokemon = BULBASAUR,12
+#-------------------------------
+[HGSS_PICNICKER,Gina,1]
+LoseText = Oh, no! I just can’t win...
+Pokemon = HOPPIP,24
+Pokemon = HOPPIP,24
+Pokemon = IVYSAUR,32
+#-------------------------------
+[HGSS_PICNICKER,Gina,2]
+LoseText = Oh, no! I just can’t win...
+Pokemon = SKIPLOOM,26
+Pokemon = SKIPLOOM,26
+Pokemon = IVYSAURSAUR,44
+#-------------------------------
+[HGSS_PICNICKER,Gina,3]
+LoseText = Oh, no! I just can’t win...
+Pokemon = SKIPLOOM,30
+Pokemon = JUMPLUFF,36
+Pokemon = VENUSAUR,55
+#-------------------------------
+[HGSS_YOUNGSTER,Ian]
+LoseText = No! There are better Trainers...
+Pokemon = MANKEY,10
+Pokemon = DIGLETT,12
+#-------------------------------
+[HGSS_YOUNGSTER,Ian,1]
+LoseText = No! There are better Trainers...
+Pokemon = MANKEY,27
+Pokemon = DUGTRIO,33
+#-------------------------------
+[HGSS_YOUNGSTER,Ian,2]
+LoseText = No! There are better Trainers...
+Pokemon = PRIMEAPE,38
+Pokemon = DUGTRIO,40
+#-------------------------------
+[HGSS_YOUNGSTER,Ian,3]
+LoseText = No! There are better Trainers...
+Pokemon = PRIMEAPE,47
+Pokemon = DUGTRIO,58
+#-------------------------------
+[HGSS_POLICEMAN,Keith]
+LoseText = You don’t have to worry about the night when you’re with strong Pokémon.
+Pokemon = GROWLITHE,17
+#-------------------------------
+[HGSS_CAMPER,Todd]
+LoseText = Didn’t I train enough?
+Pokemon = PSYDUCK,14
+#-------------------------------
+[HGSS_CAMPER,Todd,1]
+LoseText = Didn’t I train enough?
+Pokemon = GEODUDE,17
+Pokemon = GEODUDE,17
+Pokemon = PSYDUCK,31
+#-------------------------------
+[HGSS_CAMPER,Todd,2]
+LoseText = Didn’t I train enough?
+Pokemon = GEODUDE,23
+Pokemon = GRAVELER,33
+Pokemon = SLUGMA,32
+Pokemon = GOLDUCK,36
+#-------------------------------
+[HGSS_CAMPER,Todd,3]
+LoseText = Didn’t I train enough?
+Pokemon = GRAVELER,36
+Pokemon = GRAVELER,44
+Pokemon = MAGCARGO,54
+Pokemon = GOLDUCK,56
+#-------------------------------
+[HGSS_ACETRAINER_F,Irene]
+#Double Battle With Jenn
+LoseText = Irene: Ohhh! Too strong!
+Pokemon = GOLDEEN,22
+Pokemon = SEAKING,24
+#-------------------------------
+[HGSS_ACETRAINER_F,Jenn]
+#Double Battle with Irene
+LoseText = Jenn: So sorry, Irene!
+Pokemon = STARYU,24
+Pokemon = STARMIE,26
+#-------------------------------
+[HGSS_ACETRAINER_F,Kate]
+LoseText = Kate: No! I can’t believe I lost.
+Pokemon = SHELLDER,26
+Pokemon = CLOYSTER,28
+#-------------------------------
+# Goldenrod City
+#-------------------------------
+# Goldenrod City Gym
+#-------------------------------
+[HGSS_BEAUTY,Victoria]
+LoseText = Let's see... Oops, it's over?
+Pokemon = SENTRET,9
+Pokemon = SENTRET,13
+Pokemon = SENTRET,16
+#-------------------------------
+[HGSS_BEAUTY,Samantha]
+LoseText = No! Oh, MEOWTH, I’m so sorry!
+Pokemon = MEOWTH,16
+Pokemon = MEOWTH,16
+#-------------------------------
+[HGSS_LASS,Carrie]
+LoseText = Gosh... I thought you were weak...
+Pokemon = SNUBBULL,17
+#-------------------------------
+[HGSS_LASS,Cathy]
+LoseText = Oh, no, no, no!
+Pokemon = JIGGLYPUFF,15
+Pokemon = JIGGLYPUFF,15
+Pokemon = JIGGLYPUFF,15
+#-------------------------------
+[HGSS_LEADER_Whitney,Whitney]
+Items = SUPERPOTION,SUPERPOTION
+LoseText = Ugh...
+Pokemon = CLEFAIRY,17
+	Moves = DOUBLESLAP,MIMIC,ENCORE,METRONOME
+Pokemon = MILTANK,19
+	Item = LUMBERRY
+	AbilityIndex = 1
+	Moves = ROLLOUT,ATTRACT,STOMP,MILKDRINK
+#-------------------------------
+# Radio Tower
+#-------------------------------
+# 1F
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,2]
+LoseText = Y-you’re strong...
+Pokemon = RATICATE,24
+Pokemon = RATICATE,24
+#-------------------------------
+# 2F
+#-------------------------------
+[HGSS_TEAMROCKET_F,Grunt,1]
+LoseText = Wh-who are you?
+Pokemon = ARBOK,26
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,3]
+LoseText = You think you’re a hero?
+Pokemon = RATTATA,21
+Pokemon = RATTATA,21
+Pokemon = RATTATA,23
+Pokemon = RATTATA,23
+Pokemon = RATTATA,23
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,4]
+LoseText = Arggh. I give up.
+Pokemon = ZUBAT,26
+Pokemon = ZUBAT,26
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,5]
+LoseText = Gwah! Don’t get cute!
+Pokemon = GRIMER,23
+Pokemon = GRIMER,23
+Pokemon = MUK,25
+#-------------------------------
+# 3F
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,6]
+LoseText = !!!
+Pokemon = KOFFING,23
+Pokemon = ZUBAT,23
+Pokemon = RATTATA,23
+Pokemon = GRIMER,23
+#-------------------------------
+[HGSS_SCIENTIST,Garett]
+LoseText = Tch! I took you too lightly!
+Pokemon = MAGNEMITE,27
+Pokemon = MAGNEMITE,27
+Pokemon = MAGNEMITE,27
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,7]
+LoseText = You’re kidding!
+Pokemon = WEEZING,26
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,8]
+LoseText = Gulp! This is a bleak moment.
+Pokemon = RATICATE,24
+Pokemon = KOFFING,26
+#-------------------------------
+# 4F
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,9]
+LoseText = No!
+Pokemon = ZUBAT,22
+Pokemon = GOLBAT,24
+Pokemon = GRIMER,22
+#-------------------------------
+[HGSS_SCIENTIST,Trenton]
+LoseText = Hmmm... All grand plans come with snags.
+Pokemon = PORYGON,30
+#-------------------------------
+[HGSS_TEAMROCKET_F,Grunt,2]
+LoseText = Oh, no! They’re so useless!
+Pokemon = EKANS,21
+Pokemon = EKANS,21
+Pokemon = ODDISH,23
+Pokemon = GLOOM,24
+#-------------------------------
+[HGSS_ROCKETADMIN_Proton,Proton]
+LoseText = Phew...
+Pokemon = GOLBAT,28
+	Moves = WINGATTACK,CONFUSERAY,ABSORB,BITE
+Pokemon = WEEZING,33
+	Moves = SLUDGE,DOUBLEHIT,SMOKESCREEN,SMOG
+#-------------------------------
+# 5F
+#-------------------------------
+[HGSS_ROCKETADMIN_Petrel,Petrel]
+LoseText = OK, OK. I’ll tell you where he is.
+Pokemon = KOFFING,30
+	Moves = SLUDGE,SMOKESCREEN,SELFDESTRUCT,TACKLE
+Pokemon = KOFFING,30
+	Moves = SLUDGE,SMOKESCREEN,SELFDESTRUCT,TACKLE
+Pokemon = KOFFING,30
+	Moves = SLUDGE,SMOKESCREEN,SELFDESTRUCT,TACKLE
+Pokemon = KOFFING,30
+	Moves = SLUDGE,SMOKESCREEN,SELFDESTRUCT,TACKLE
+Pokemon = WEEZING,32
+	Moves = TACKLE,SLUDGE,SMOKESCREEN,EXPLOSION
+Pokemon = KOFFING,30
+	Moves = SLUDGE,SMOKESCREEN,SELFDESTRUCT,TACKLE
+#-------------------------------
+[HGSS_ROCKETADMIN_Ariana,Ariana]
+LoseText = Aaaieeeee! This can’t be happening! I fought hard, but I still lost...
+Pokemon = ARBOK,32
+	Moves = GLARE,CRUNCH,WRAP,POISONSTING
+Pokemon = VILEPLUME,32
+	Moves = SWEETSCENT,MEGADRAIN,ACID,SLEEPPOWDER
+Pokemon = MURKROW,32
+	Moves = NIGHTSHADE,WINGATTACK,ASTONISH,PURSUIT
+#-------------------------------
+# Observation Deck
+#-------------------------------
+[HGSS_ROCKETADMIN_Archer,Archer]
+LoseText = No! Forgive me, Giovanni!
+Pokemon = HOUNDOUR,35
+	Moves = FAINTATTACK,FIREFANG,CRUNCH,ROAR
+Pokemon = KOFFING,35
+	Moves = SLUDGE,SMOKESCREEN,TACKLE,HAZE
+Pokemon = HOUNDOOM,38
+	Moves = FAINTATTACK,FIREFANG,BITE,SMOG
+#-------------------------------
+# Goldenrod Tunnel
+#-------------------------------
+[HGSS_POKEMANIAC,Donald]
+LoseText = Gah! I lost! That makes me mad!
+Pokemon = SLOWPOKE,11
+Pokemon = SLOWPOKE,11
+#-------------------------------
+[HGSS_SUPERNERD,TERU]
+LoseText = Ow, ow, ow!
+Pokemon = MAGNEMITE,7
+Pokemon = MAGNEMITE,7
+Pokemon = MAGNEMITE,9
+Pokemon = VOLTORB,11
+#-------------------------------
+[HGSS_POKEMANIAC,Issac]
+LoseText = Aiyeeee!
+Pokemon = LICKITUNG,12
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,6]
+LoseText = ...Why... Why do I lose?
+Pokemon = GOLBAT,32
+	Moves = AIRCUTTER,CONFUSERAY,BITE,ASTONISH
+Pokemon = MAGNEMITE,30
+	Moves = THUNDERWAVE,SPARK,SUPERSONIC,SONICBOOM
+Pokemon = HAUNTER,32
+	Moves = SHADOWBALL,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = SNEASEL,34
+	Moves = FAINTATTACK,QUICKATTACK,ICYWIND,FURYSWIPES
+Pokemon = MEGANIUM,34
+	Moves = REFLECT,PETALDANCE,POISONPOWDER,SYNTHESIS
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,7]
+LoseText = ...Why... Why do I lose?
+Pokemon = GOLBAT,32
+	Moves = AIRCUTTER,CONFUSERAY,BITE,ASTONISH
+Pokemon = MAGNEMITE,30
+	Moves = THUNDERWAVE,SPARK,SUPERSONIC,SONICBOOM
+Pokemon = HAUNTER,32
+	Moves = SHADOWBALL,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = SNEASEL,34
+	Moves = FAINTATTACK,QUICKATTACK,ICYWIND,FURYSWIPES
+Pokemon = QUILAVA,34
+	Moves = SMOKESCREEN,SWIFT,QUICKATTACK,FLAMEWHEEL
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,8]
+LoseText = ...Why... Why do I lose?
+Pokemon = GOLBAT,32
+	Moves = AIRCUTTER,CONFUSERAY,BITE,ASTONISH
+Pokemon = MAGNEMITE,30
+	Moves = THUNDERWAVE,SPARK,SUPERSONIC,SONICBOOM
+Pokemon = HAUNTER,32
+	Moves = SHADOWBALL,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = SNEASEL,34
+	Moves = FAINTATTACK,QUICKATTACK,ICYWIND,FURYSWIPES
+Pokemon = FERALIGATR,32
+	Moves = WATERGUN,ICEFANG,CRUNCH,THRASH
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,10]
+LoseText = Urk! Yeah, think you’re cool, huh?
+Pokemon = RATTATA,27
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,11]
+LoseText = Uh-oh! I was sunk by indecision!
+Pokemon = MUK,23
+Pokemon = KOFFING,23
+Pokemon = RATTATA,25
+#-------------------------------
+[HGSS_BURGLAR,Duncan]
+LoseText = Mercy!
+Pokemon = KOFFING,23
+Pokemon = KOFFING,23
+Pokemon = MAGMAR,25
+#-------------------------------
+[HGSS_BURGLAR,Orson]
+LoseText = So strong...
+Pokemon = GROWLITHE,26
+Pokemon = KOFFING,24
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,12]
+LoseText = Uwww... I blew it.
+Pokemon = KOFFING,24
+Pokemon = MUK,24
+#-------------------------------
+[HGSS_TEAMROCKET_F,Grunt,3]
+LoseText = How could you?
+Pokemon = GLOOM,25
+Pokemon = GLOOM,25
+#-------------------------------
+# Goldenrod Tunnel - Warehouse
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,13]
+LoseText = Blast it!
+Pokemon = RATICATE,24
+Pokemon = GOLBAT,24
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,14]
+LoseText = Hyuck-hyuck-hyuck! So that’s how you did it!
+Pokemon = GRIMER,26
+Pokemon = WEEZING,23
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,15]
+LoseText = I got disposed of...
+Pokemon = KOFFING,25
+Pokemon = KOFFING,25
+#-------------------------------
+# Route 35
+#-------------------------------
+[HGSS_PICNICKER,Kim]
+LoseText = Oh. I couldn’t win...
+Pokemon = VULPIX,15
+#-------------------------------
+[HGSS_CAMPER,Elliot]
+LoseText = I wish you would have lost for me...
+Pokemon = SANDSHREW,13
+Pokemon = MARILL,15
+#-------------------------------
+[HGSS_PICNICKER,Brooke]
+LoseText = Oh, my! You’re so strong!
+Pokemon = PIKACHU,16
+#-------------------------------
+[HGSS_CAMPER,Ivan]
+LoseText = I give up!
+Pokemon = DIGLETT,10
+Pokemon = DIGLETT,14
+Pokemon = ZUBAT,10
+#-------------------------------
+[HGSS_JUGGLER,Irwin]
+LoseText = Whew! That was a jolt!
+Pokemon = VOLTORB,2
+Pokemon = VOLTORB,6
+Pokemon = VOLTORB,10
+Pokemon = VOLTORB,14
+#-------------------------------
+[HGSS_JUGGLER,Irwin,1]
+LoseText = Whew! That was a jolt!
+Pokemon = VOLTORB,22
+Pokemon = VOLTORB,26
+Pokemon = VOLTORB,28
+Pokemon = VOLTORB,34
+#-------------------------------
+[HGSS_JUGGLER,Irwin,2]
+LoseText = Whew! That was a jolt!
+Pokemon = VOLTORB,34
+Pokemon = VOLTORB,36
+Pokemon = VOLTORB,38
+Pokemon = ELECTRODE,42
+#-------------------------------
+[HGSS_JUGGLER,Irwin,3]
+LoseText = Whew! That was a jolt!
+Pokemon = VOLTORB,40
+Pokemon = VOLTORB,40
+Pokemon = ELECTRODE,46
+Pokemon = ELECTRODE,51
+#-------------------------------
+[HGSS_FIREBREATHER,Walt]
+LoseText = Ow! I scorched the tip of my nose!
+Pokemon = MAGMAR,11
+Pokemon = MAGMAR,16
+#-------------------------------
+[HGSS_FIREBREATHER,Walt,1]
+LoseText = Ow! I scorched the tip of my nose!
+Pokemon = MAGMAR,25
+Pokemon = MAGMAR,32
+#-------------------------------
+[HGSS_FIREBREATHER,Walt,2]
+LoseText = Ow! I scorched the tip of my nose!
+Pokemon = MAGMAR,34
+Pokemon = MAGMAR,37
+#-------------------------------
+[HGSS_FIREBREATHER,Walt,3]
+LoseText = Ow! I scorched the tip of my nose!
+Pokemon = MAGBY,26
+Pokemon = MAGMAR,49
+Pokemon = MAGMORTAR,58
+#-------------------------------
+[HGSS_POLICEMAN,Dirk]
+LoseText = Whoops!
+Pokemon = GROWLITHE,14
+Pokemon = GROWLITHE,14
+#-------------------------------
+[HGSS_BUGCATCHER,Arnie]
+LoseText = I see. So that’s how you battle.
+Pokemon = VENONAT,15
+#-------------------------------
+[HGSS_BUGCATCHER,Arnie,1]
+LoseText = I see. So that’s how you battle.
+Pokemon = VENONAT,36
+#-------------------------------
+[HGSS_BUGCATCHER,Arnie,2]
+LoseText = I see. So that’s how you battle.
+Pokemon = VENOMOTH,43
+#-------------------------------
+[HGSS_BUGCATCHER,Arnie,3]
+LoseText = I see. So that’s how you battle.
+Pokemon = NINCADA,45
+Pokemon = VENOMOTH,56
+#-------------------------------
+[HGSS_BIRDKEEPER,Bryan]
+LoseText = Yikes! Not fast enough!
+Pokemon = PIDGEOTTO,12
+Pokemon = PIDGEOTTO,14
+#-------------------------------
+# National Park
+#-------------------------------
+[HGSS_POKEFAN_F,Beverly]
+LoseText = I can beat you in pride, but...
+Pokemon = SNUBBULL,16
+#-------------------------------
+[HGSS_POKEFAN_F,Beverly,1]
+LoseText = I can beat you in pride, but...
+Pokemon = SNUBBULL,31
+#-------------------------------
+[HGSS_POKEFAN_F,Beverly,2]
+LoseText = I can beat you in pride, but...
+Pokemon = GRANBULL,43
+#-------------------------------
+[HGSS_POKEFAN_F,Beverly,3]
+LoseText = I can beat you in pride, but...
+Pokemon = GRANBULL,53
+#-------------------------------
+[HGSS_POKEFAN_M,William]
+LoseText = M-my Pokémon!
+Pokemon = RAICHU,16
+#-------------------------------
+[HGSS_SCHOOLKID,Jack]
+LoseText = Wh-wh-what?
+Pokemon = ODDISH,12
+Pokemon = VOLTORB,15
+#-------------------------------
+[HGSS_SCHOOLKID,Jack,1]
+LoseText = Wh-wh-what?
+Pokemon = GLOOM,29
+Pokemon = VOLTORB,17
+#-------------------------------
+[HGSS_SCHOOLKID,Jack,2]
+LoseText = Wh-wh-what?
+Pokemon = VILEPLUME,38
+Pokemon = ELECTRODE,31
+#-------------------------------
+[HGSS_SCHOOLKID,Jack,3]
+LoseText = Wh-wh-what?
+Pokemon = ELECTRODE,43
+Pokemon = VILEPLUME,52
+Pokemon = ARCANINE,52
+#-------------------------------
+[HGSS_LASS,Krise]
+LoseText = ...Hmmm...
+Pokemon = ODDISH,14
+Pokemon = CUBONE,17
+#-------------------------------
+[HGSS_LASS,Krise,1]
+LoseText = ...Hmmm...
+Pokemon = ODDISH,21
+Pokemon = CUBONE,31
+#-------------------------------
+[HGSS_LASS,Krise,2]
+LoseText = ...Hmmm...
+Pokemon = GLOOM,32
+Pokemon = MAROWAK,38
+#-------------------------------
+[HGSS_LASS,Krise,3]
+LoseText = ...Hmmm...
+Pokemon = VILEPLUME,53
+Pokemon = MAROWAK,54
+#-------------------------------
+# Route 36
+#-------------------------------
+[HGSS_PSYCHIC,Mark]
+LoseText = I was wrong.
+Pokemon = ABRA,14
+Pokemon = ABRA,14
+Pokemon = KADABRA,16
+#-------------------------------
+[HGSS_SCHOOLKID,Alan]
+LoseText = Huh...? Was my prediction incorrect?
+Pokemon = TANGELA,17
+#-------------------------------
+[HGSS_SCHOOLKID,Alan,1]
+LoseText = Huh...? Was my prediction incorrect?
+Pokemon = TANGELA,32
+Pokemon = YANMA,30
+#-------------------------------
+[HGSS_SCHOOLKID,Alan,2]
+LoseText = Huh...? Was my prediction incorrect?
+Pokemon = XATU,32
+Pokemon = TANGROWTH,36
+Pokemon = QUAGSIRE,32
+Pokemon = YANMEGA,34
+#-------------------------------
+[HGSS_SCHOOLKID,Alan,3]
+LoseText = Huh...? Was my prediction incorrect?
+Pokemon = XATU,47
+Pokemon = TANGROWTH,54
+Pokemon = QUAGSIRE,47
+Pokemon = YANMEGA,54
+#-------------------------------
+# Route 37
+#-------------------------------
+[HGSS_TWINS,Tori & Til]
+LoseText = Tori: I lost... 		Til: I lost...
+Pokemon = MARILL,16
+Pokemon = MAREEP,16
+#-------------------------------
+[HGSS_BEAUTY,Callie]
+# Double Battle with Kassandra
+LoseText = You’re good...
+Pokemon = CLEFABLE,16
+Pokemon = WIGGLYTUFF,16
+#-------------------------------
+[HGSS_BEAUTY,Kassandra]
+# Double Battle with Callie
+LoseText = Wow, you’re strong...
+Pokemon = WIGGLYTUFF,16
+Pokemon = CLEFABLE,16
+#-------------------------------
+[HGSS_PSYCHIC,Greg]
+LoseText = I lost. That’s pretty sad...
+Pokemon = DROWZEE,17
+#-------------------------------
+# Ecruteak City
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,16]
+LoseText = Looks like I lost...
+Pokemon = KOFFING,12
+#-------------------------------
+[HGSS_KIMONOGIRL,Zuki]
+LoseText = I don’t have any Pokémon left...
+Pokemon = UMBREON,38
+#-------------------------------
+[HGSS_KIMONOGIRL,Naoko]
+LoseText = Oh, you are truly strong.
+Pokemon = ESPEON,38
+#-------------------------------
+[HGSS_KIMONOGIRL,Miki]
+LoseText = Ooh, you’re good at Pokémon, too.
+Pokemon = FLAREON,38
+#-------------------------------
+[HGSS_KIMONOGIRL,Sayo]
+LoseText = Oh, so close! I almost had you.
+Pokemon = JOLTEON,38
+#-------------------------------
+[HGSS_KIMONOGIRL,Kuni]
+LoseText = Oh, you are wonderful...
+Pokemon = VAPOREON,38
+#-------------------------------
+# Ecruteak City Gym
+#-------------------------------
+[HGSS_MEDIUM,Georgina]
+LoseText = Ah! Well done!
+Pokemon = GASTLY,16
+Pokemon = GASTLY,16
+Pokemon = GASTLY,16
+Pokemon = GASTLY,16
+Pokemon = GASTLY,16
+#-------------------------------
+[HGSS_MEDIUM,Grace]
+LoseText = Wh-what?
+Pokemon = HAUNTER,20
+Pokemon = HAUNTER,20
+#-------------------------------
+[HGSS_MEDIUM,Edith]
+LoseText = Wins and losses--I experienced both.
+Pokemon = HAUNTER,22
+#-------------------------------
+[HGSS_MEDIUM,Martha]
+LoseText = I... I... I lost!
+Pokemon = GASTLY,18
+Pokemon = HAUNTER,20
+Pokemon = GASTLY,20
+#-------------------------------
+[HGSS_LEADER_Morty,Morty]
+Items = HYPERPOTION,HYPERPOTION
+LoseText = How is this possible...
+Pokemon = GASTLY,21
+	Moves = LICK,SPITE,MEANLOOK,CURSE
+Pokemon = HAUNTER,21
+	Moves = HYPNOSIS,DREAMEATER,CURSE,NIGHTMARE
+Pokemon = GENGAR,25
+	Item = SITRUSBERRY
+	Moves = HYPNOSIS,SHADOWBALL,MEANLOOK,SUCKERPUNCH
+Pokemon = HAUNTER,23
+	Moves = CURSE,MEANLOOK,SUCKERPUNCH,NIGHTSHADE
+#-------------------------------
+# Burned Tower
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,3]
+LoseText = ...Humph!
+Pokemon = GASTLY,20
+	Moves = LICK,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = ZUBAT,20
+	Moves = WINGATTACK,SUPERSONIC,ASTONISH,BITE
+Pokemon = MAGNEMITE,18
+	Moves = THUNDERSHOCK,SUPERSONIC,SONICBOOM,THUNDERWAVE
+Pokemon = BAYLEEF,22
+	Moves = REFLECT,MAGICALLEAF,POISONPOWDER,SYNTHESIS
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,4]
+LoseText = ...Humph!
+Pokemon = GASTLY,20
+	Moves = LICK,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = ZUBAT,20
+	Moves = WINGATTACK,SUPERSONIC,ASTONISH,BITE
+Pokemon = MAGNEMITE,18
+	Moves = THUNDERSHOCK,SUPERSONIC,SONICBOOM,THUNDERWAVE
+Pokemon = QUILAVA,22
+	Moves = FLAMEWHEEL,SMOKESCREEN,EMBER,QUICKATTACK
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,5]
+LoseText = ...Humph!
+Pokemon = GASTLY,20
+	Moves = LICK,CONFUSERAY,MEANLOOK,CURSE
+Pokemon = ZUBAT,20
+	Moves = WINGATTACK,SUPERSONIC,ASTONISH,BITE
+Pokemon = MAGNEMITE,18
+	Moves = THUNDERSHOCK,SUPERSONIC,SONICBOOM,THUNDERWAVE
+Pokemon = CROCONAW,22
+	Moves = WATERGUN,SCARYFACE,ICEFANG,BITE
+#-------------------------------
+[HGSS_FIREBREATHER,Ned]
+LoseText = Thanks for such a heated battle!
+Pokemon = KOFFING,16
+Pokemon = GROWLITHE,17
+Pokemon = KOFFING,16
+#-------------------------------
+[HGSS_FIREBREATHER,Richard]
+LoseText = Pfooosh... Pfooosh... Pffffoooom...
+Pokemon = CHARMELEON,18
+#-------------------------------
+# Bell Tower [No Trainers]
+#-------------------------------
+# Route 38
+#-------------------------------
+[HGSS_SAILOR,Harry]
+LoseText = Your skill is world class!
+Pokemon = WOOPER,20
+#-------------------------------
+[HGSS_LASS,Dana]
+LoseText = I see. So you can battle that way.
+Pokemon = FLAAFFY,19
+Pokemon = PSYDUCK,19
+#-------------------------------
+[HGSS_LASS,Dana,1]
+LoseText = I see. So you can battle that way.
+Pokemon = FLAAFFY,32
+Pokemon = PSYDUCK,31
+#-------------------------------
+[HGSS_LASS,Dana,2]
+LoseText = I see. So you can battle that way.
+Pokemon = GOLDUCK,36
+Pokemon = AMPHAROS,38
+#-------------------------------
+[HGSS_LASS,Dana,3]
+LoseText = I see. So you can battle that way.
+Pokemon = GOLDUCK,51
+Pokemon = AMPHAROS,54
+#-------------------------------
+[HGSS_BIRDKEEPER,Toby]
+LoseText = I feel like just flying away now.
+Pokemon = DODUO,16
+Pokemon = DODUO,17
+Pokemon = DODUE,18
+#-------------------------------
+[HGSS_SCHOOLKID,Chad]
+LoseText = I didn’t study enough, I guess.
+Pokemon = MRMIME,20
+#-------------------------------
+[HGSS_SCHOOLKID,Chad,1]
+LoseText = I didn’t study enough, I guess.
+Pokemon = MRMIME,29
+Pokemon = MAGNEMITE,30
+#-------------------------------
+[HGSS_SCHOOLKID,Chad,2]
+LoseText = I didn’t study enough, I guess.
+Pokemon = MRMIME,39
+Pokemon = MAGNETON,38
+#-------------------------------
+[HGSS_SCHOOLKID,Chad,3]
+LoseText = I didn’t study enough, I guess.
+Pokemon = MRMIME,46
+Pokemon = MAGNETON,56
+#-------------------------------
+[HGSS_BEAUTY,Valerie]
+LoseText = I’m glad I got to see your Pokémon!
+Pokemon = HOPPIP,18
+Pokemon = SKIPLOOM,18
+#-------------------------------
+# Route 39
+#-------------------------------
+[HGSS_PSYCHIC,Nelson]
+LoseText = Ooh, your Pokémon have potential.
+Pokemon = SLOWPOKE,17
+Pokemon = SLOWPOKE,20
+#-------------------------------
+[HGSS_SAILOR,Eugene]
+LoseText = Awaaargh!
+Pokemon = POLIWHIRL,17
+Pokemon = RATICATE,17
+Pokemon = KRABBY,19
+#-------------------------------
+[HGSS_POKEFAN_M,Derek]
+LoseText = I couldn't brag...
+Pokemon = PIKACHU,17
+#-------------------------------
+[HGSS_POKEFAN_M,Derek,1]
+LoseText = I couldn't brag...
+Pokemon = TEDDIURSA,24
+Pokemon = PIKACHU,30
+#-------------------------------
+[HGSS_POKEFAN_M,Derek,2]
+LoseText = I couldn't brag...
+Pokemon = PICHU,13
+Pokemon = TEDDIURSA,15
+Pokemon = TEDDIURSA,29
+Pokemon = PIKACHU,37
+#-------------------------------
+[HGSS_POKEFAN_M,Derek,3]
+LoseText = I couldn't brag...
+Pokemon = PICHU,18
+Pokemon = TEDDIURSA,22
+Pokemon = URSARING,47
+Pokemon = PIKACHU,39
+#-------------------------------
+[HGSS_POKEFAN_F,Ruth]
+LoseText = I don't mind losing.
+Pokemon = PIKACHU,17
+#-------------------------------
+# Olivine City
+#-------------------------------
+# Olivine City Lighthouse
+#-------------------------------
+[HGSS_GENTLEMAN,Alfred]
+LoseText = Ah! I can see you’re serious.
+Pokemon = NOCTOWL,22
+#-------------------------------
+[HGSS_GENTLEMAN,Alfred,1]
+LoseText = Ah! I can see you’re serious.
+Pokemon = NOCTOWL,36
+#-------------------------------
+[HGSS_GENTLEMAN,Alfred,2]
+LoseText = Ah! I can see you’re serious.
+Pokemon = NOCTOWL,42
+#-------------------------------
+[HGSS_GENTLEMAN,Alfred,3]
+LoseText = Ah! I can see you’re serious.
+Pokemon = NOCTOWL,58
+#-------------------------------
+[HGSS_SAILOR,Huey]
+LoseText = Urf! I lose!
+Pokemon = POLIWAG,18
+Pokemon = POLIWHIRL,20
+#-------------------------------
+[HGSS_SAILOR,Huey,1]
+LoseText = Urf! I lose!
+Pokemon = POLIWHIRL,34
+Pokemon = POLIWHIRL,36
+#-------------------------------
+[HGSS_SAILOR,Huey,2]
+LoseText = Urf! I lose!
+Pokemon = POLIWHIRL,38
+Pokemon = POLIWRATH,41
+#-------------------------------
+[HGSS_SAILOR,Huey,3]
+LoseText = Urf! I lose!
+Pokemon = POLITOED,48
+Pokemon = POLIWRATH,52
+#-------------------------------
+[HGSS_BIRDKEEPER,Theo]
+LoseText = You really are concerned...
+Pokemon = PIDGEY,17
+Pokemon = PIDGEY,15
+Pokemon = PIDGEY,19
+Pokemon = PIDGEY,15
+Pokemon = PIDGEY,15
+#-------------------------------
+[HGSS_SAILOR,Kent]
+LoseText = I can’t manage a smile, either...
+Pokemon = KRABBY,18
+Pokemon = KRABBY,20
+#-------------------------------
+[HGSS_BIRDKEEPER,Denis]
+LoseText = Oops... They crashed...
+Pokemon = SPEAROW,18
+Pokemon = FEAROW,20
+Pokemon = SPEAROW,18
+#-------------------------------
+[HGSS_GENTLEMAN,Preston]
+LoseText = ...Aww... I must train some more...
+Pokemon = GROWLITHE,18
+Pokemon = GROWLITHE,18
+#-------------------------------
+[HGSS_LASS,Connie]
+LoseText = Aaack! My Pokémon!
+Pokemon = MARILL,21
+#-------------------------------
+[HGSS_SAILOR,Terrell]
+LoseText = You are both kind and strong...
+Pokemon = POLIWHIRL,20
+#-------------------------------
+[HGSS_SAILOR,Roberto]
+LoseText = Whoa, whoa. You’re overwhelming!
+Pokemon = MACHOP,18
+Pokemon = MACHOP,18
+Pokemon = POLIWHIRL,18
+#-------------------------------
+# Olivine City Gym
+#-------------------------------
+[HGSS_LEADER_Jasmine,Jasmine]
+Items = HYPERPOTION,HYPERPOTION
+LoseText = Well done...
+Pokemon = MAGNEMITE,30
+	Moves = THUNDERBOLT,SONICBOOM,SUPERSONIC,THUNDERWAVE
+Pokemon = MAGNEMITE,30
+	AbilityIndex = 1
+	Moves = THUNDERBOLT,SONICBOOM,SUPERSONIC,THUNDERWAVE
+Pokemon = STEELIX,35
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = IRONTAIL,ROCKTHROW,SANDSTORM,SCREECH
+#-------------------------------
+# Route 40
+#-------------------------------
+[HGSS_SWIMMER_M,Simon]
+LoseText = OK! I give up!
+Pokemon = TENTACOOL,20
+Pokemon = TENTACOOL,20
+#-------------------------------
+[HGSS_SWIMMER_F,Elaine]
+LoseText = I lost that one!
+Pokemon = STARYU,21
+#-------------------------------
+[HGSS_SWIMMER_F,Paula]
+LoseText = Ooh, I’m feeling dizzy!
+Pokemon = STARYU,19
+Pokemon = SHELLDER,19
+#-------------------------------
+[HGSS_SWIMMER_M,Randall]
+LoseText = Uh-oh. I lost...
+Pokemon = SHELLDER,18
+Pokemon = WARTORTLE,20
+Pokemon = SHELLDER,18
+#-------------------------------
+# Route 41
+#-------------------------------
+[HGSS_SWIMMER_M,Charlie]
+LoseText = Yikes! I’ve got prune skin!
+Pokemon = SHELLDER,21
+Pokemon = TENTACOOL,19
+Pokemon = TENTACRUEL,19
+#-------------------------------
+[HGSS_SWIMMER_M,George]
+LoseText = Pant, pant...
+Pokemon = TENTACOOL,16
+Pokemon = TENTACOOL,16
+Pokemon = TENTACOOL,17
+Pokemon = TENTACOOL,17
+Pokemon = REMORAID,19
+Pokemon = STARYU,19
+#-------------------------------
+[HGSS_SWIMMER_F,Susie]
+LoseText = I'm crushed...
+Pokemon = PSYDUCK,20
+Pokemon = GOLDEEN,22
+#-------------------------------
+[HGSS_SWIMMER_F,Kaylee]
+LoseText = Is that how you do it?
+Pokemon = GOLDEEN,18
+Pokemon = GOLDEEN,20
+Pokemon = SEAKING,20
+#-------------------------------
+[HGSS_SWIMMER_M,Matthew]
+LoseText = Ooh, you’ve got great endurance!
+Pokemon = KRABBY,23
+#-------------------------------
+[HGSS_SWIMMER_F,Wendy]
+LoseText = Oh, dear...
+Pokemon = HORSEA,21
+Pokemon = HORSEA,21
+#-------------------------------
+[HGSS_SWIMMER_M,Berke]
+LoseText = What’s the secret to your strength?
+Pokemon = QWILFISH,23
+#-------------------------------
+[HGSS_SWIMMER_F,Kara]
+LoseText = Oh! You have more energy than I do.
+Pokemon = STARYU,20
+Pokemon = STARMIE,20
+#-------------------------------
+[HGSS_SWIMMER_M,Ronald]
+LoseText = I'm beat!
+Pokemon = GYARADOS,20
+Pokemon = GYARADOS,20
+#-------------------------------
+[HGSS_SWIMMER_F,Denise]
+LoseText = Ohhh!
+Pokemon = SEEL,22
+#-------------------------------
+# Whirl Islands [No Trainers]
+#-------------------------------
+# Cianwood City
+#-------------------------------
+[HGSS_MYSTERYMAN,Eusine]
+LoseText = I hate to admit it, but you win.
+Pokemon = DROWZEE,25
+	Moves = HYPNOSIS,DISABLE,CONFUSION,DREAMEATER
+Pokemon = HAUNTER,25
+	Moves = HYPNOSIS,LICK,MEANLOOK,CURSE
+Pokemon = ELECTRODE,27
+	Moves = SONICBOOM,ROLLOUT,SCREECH,THUNDER
+#-------------------------------
+# Cianwood City Gym
+#-------------------------------
+[HGSS_BLACKBELT,Yoshi]
+LoseText = This isn't real!
+Pokemon = HITMONLEE,27
+#-------------------------------
+[HGSS_BLACKBELT,Lao]
+LoseText = That's shocking!
+Pokemon = HITMONCHAN,27
+#-------------------------------
+[HGSS_BLACKBELT,Nob]
+LoseText = ...
+Pokemon = MACHOP,25
+Pokemon = MACHOKE,25
+#-------------------------------
+[HGSS_BLACKBELT,Lung]
+LoseText = I got shattered!
+Pokemon = MANKEY,23
+Pokemon = MANKEY,23
+Pokemon = PRIMEAPE,25
+#-------------------------------
+[HGSS_LEADER_Chuck,Chuck]
+Items = HYPERPOTION,HYPERPOTION
+LoseText = We...lost...
+Pokemon = PRIMEAPE,29
+	Moves = ROCKSLIDE,DOUBLETEAM,FOCUSPUNCH,LEER
+Pokemon = POLIWRATH,31
+	Item = SITRUSBERRY
+	Moves = SURF,HYPNOSIS,BODYSLAM,FOCUSPUNCH
+#-------------------------------
+# Cliff Edge Gate [No Trainers]
+#-------------------------------
+# Route 47
+#-------------------------------
+[HGSS_HIKER,Devin]
+LoseText = Wah ha ha!
+Pokemon = DUNSPARCE,19
+Pokemon = DUNSPARCE,19
+Pokemon = DUNSPARCE,19
+#-------------------------------
+[HGSS_CAMPER,Grant]
+LoseText = I should be headed deeper into the mountain, I guess...
+Pokemon = SKIPLOOM,21
+Pokemon = MARILL,21
+#-------------------------------
+[HGSS_DOUBLETEAM,Thom & Kae]
+LoseText = Thom: That wasn’t what I expected...		Kae: You’re unusual, too!
+Pokemon = MAGMAR,25
+Pokemon = ELECTABUZZ,25
+#-------------------------------
+[HGSS_YOUNGCOUPLE,Duff & Eda]
+LoseText = Duff: I was no match for you... 		Eda: You’re really something...
+Pokemon = CLOYSTER,22
+Pokemon = ONIX,22
+#-------------------------------
+# Cliff Cave [No Trainers]
+#-------------------------------
+# Route 48 [No Trainers]
+#-------------------------------
+# Safari Zone Gate [No Trainers]
+#-------------------------------
+# Route 42
+#-------------------------------
+[HGSS_FISHERMAN,Tully]
+LoseText = What? That's not right.
+Pokemon = QWILFISH,19
+#-------------------------------
+[HGSS_FISHERMAN,Tully,1]
+LoseText = What? That's not right.
+Pokemon = QWILFISH,33
+#-------------------------------
+[HGSS_FISHERMAN,Tully,2]
+LoseText = What? That's not right.
+Pokemon = GOLDEEN,30
+Pokemon = GOLDEEN,30
+Pokemon = QWILFISH,38
+#-------------------------------
+[HGSS_FISHERMAN,Tully,3]
+LoseText = What? That's not right.
+Pokemon = SEAKING,41
+Pokemon = SEAKING,50
+Pokemon = QWILFISH,53
+#-------------------------------
+[HGSS_POKEMANIAC,Shane]
+LoseText = I should have used my Moon Stone...
+Pokemon = NIDORINA,17
+Pokemon = NIDORINO,17
+#-------------------------------
+[HGSS_HIKER,Benjamin]
+LoseText = Gwah ha ha! I lost!
+Pokemon = DIGLETT,15
+Pokemon = GEODUDE,15
+Pokemon = DUGTRIO,17
+#-------------------------------
+# Mt. Mortar
+#-------------------------------
+[HGSS_POKEMANIAC,Harrison]
+LoseText = I lost to some kid?
+Pokemon = NIDOKING,17
+Pokemon = NIDOQUEEN,19
+#-------------------------------
+[HGSS_SUPERNERD,Markus]
+LoseText = I mistook you for someone else...
+Pokemon = SLOWPOKE,19
+#-------------------------------
+[HGSS_SUPERNERD,Hugh]
+LoseText = Oops! I really mixed you up!
+Pokemon = SEADRA,39
+#-------------------------------
+[HGSS_,Kiyo]
+LoseText = Waaaarggh! I’m beaten!
+Pokemon = HITMONLEE,34
+	Moves = FOCUSENERGY,MINDREADER,HIGHJUMPKICK,FEINT
+Pokemon = HITMONCHAN,34
+	Moves = VACUUMWAVE,THUNDERPUNCH,ICEPUNCH,FIREPUNCH
+#-------------------------------
+# Mahogany Town
+#-------------------------------
+# Mahogany Town Gym
+#-------------------------------
+[HGSS_SKIER,Diana]
+LoseText = I wouldn’t lose to you in skiing...
+Pokemon = JYNX,29
+#-------------------------------
+[HGSS_BOARDER,Patton]
+LoseText = Do you see how serious we are?
+Pokemon = SWINUB,27
+Pokemon = SWINUB,27
+#-------------------------------
+[HGSS_BOARDER,Deandre]
+LoseText = You’re so strong, it’s scary!
+Pokemon = SEEL,25
+Pokemon = DEWGONG,26
+Pokemon = SEEL,25
+#-------------------------------
+[HGSS_SKIER,Jill]
+LoseText = No! You made me wipe out!
+Pokemon = DEWGONG,29
+#-------------------------------
+[HGSS_BOARDER,Gerardo]
+LoseText = OK. I’ll tell you Pryce’s secret.
+Pokemon = SHELLDER,25
+Pokemon = CLOYSTER,26
+Pokemon = SEEL,25
+#-------------------------------
+[HGSS_LEADER_Pryce,Pryce]
+Items = HYPERPOTION,FULLRESTORE
+LoseText = Hmm. Seems as if my luck has run out.
+Pokemon = SEEL,30
+	Moves = ICYWIND,REST,SNORE,HAIL
+Pokemon = DEWGONG,32
+	Moves = AURORABEAM,REST,SLEEPTALK,ICESHARD
+Pokemon = PILOSWINE,34
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = BLIZZARD,ICEFANG,MUDBOMB,HAIL
+#-------------------------------
+# Team Rocket HQ
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,17]
+LoseText = Kaboom!
+Pokemon = RATTATA,16
+Pokemon = RATTATA,16
+Pokemon = RATTATA,16
+Pokemon = RATTATA,16
+#-------------------------------
+[HGSS_SCIENTIST,Gregg]
+LoseText = I see...
+Pokemon = MAGNEMITE,20
+Pokemon = MAGNEMITE,20
+Pokemon = MAGNEMITE,20
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,18]
+# Guard 1
+LoseText = Grr... I failed...
+Pokemon = DROWZEE,17
+Pokemon = ZUBAT,19
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,19]
+# Guard 2
+LoseText = Surveillance cams are in the Pokémon statues. We’ll keep appearing until you trip a secret switch.
+Pokemon = ZUBAT,16
+Pokemon = GRIMER,17
+Pokemon = RATTATA,18
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,20]
+LoseText = Grrr...
+Pokemon = VENONAT,18
+Pokemon = VENONAT,18
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,21]
+LoseText = What? I lost?
+Pokemon = GOLBAT,18
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,22]
+LoseText = I knew I’d lose...
+Pokemon = RATTATA,17
+Pokemon = RATTATA,17
+Pokemon = ZUBAT,17
+#-------------------------------
+[HGSS_PKMNTR_Lance,Lance]
+# Battles alongside player vs. Ariana and Grunt
+LoseText = We'll get 'em next time!
+Pokemon = DRAGONITE,40
+	Moves = FLY,TWISTER,THUNDER,HYPERBEAM
+#-------------------------------
+[HGSS_ROCKETADMIN_Ariana,Ariana]
+# Double Battle with Grunt
+LoseText = Tch, you really are strong. It’s too bad. If you were to join Team Rocket, you could become an Executive.
+Pokemon = ARBOK,25
+	Moves = GLARE,CRUNCH,WRAP,POISONSTING
+Pokemon = GLOOM,25
+	Moves = SWEETSCENT,MEGADRAIN,ACID,SLEEPPOWDER
+Pokemon = MURKROW,27
+	Moves = NIGHTSHADE,WINGATTACK,ASTONISH,PURSUIT
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,23]
+# Double Battle with Ariana
+LoseText = ...
+Pokemon = DROWZEE,18
+	Moves = DISABLE,HEADBUTT,CONFUSION,POISONGAS
+Pokemon = GRIMER,20
+	Moves = MUDSLAP,DISABLE,MINIMIZE,SLUDGE
+#-------------------------------
+[HGSS_SCIENTIST,Ross]
+LoseText = A mere tactical error cost me...
+Pokemon = KOFFING,22
+Pokemon = KOFFING,22
+#-------------------------------
+[HGSS_TEAMROCKET_F,Grunt,4]
+LoseText = The password for the boss’s door-- SLOWPOKETAIL.
+Pokemon = EKANS,18
+Pokemon = GLOOM,18
+#-------------------------------
+[HGSS_SCIENTIST,Mitch]
+LoseText = Thinking is my strong suit, not battling.
+Pokemon = DITTO,24 
+#-------------------------------
+[HGSS_TEAMROCKET_M,Grunt,24]
+LoseText = The password for the boss’s door-- RATICATETAIL.
+Pokemon = RATICATE,19 
+#-------------------------------
+[HGSS_ROCKETADMIN_Petrel,Petrel]
+LoseText = 
+Pokemon = ZUBAT,22
+	Moves = ASTONISH,BITE,WINGATTACK,CONFUSERAY
+Pokemon = KOFFING,22
+	Moves = SMOG,SMOKESCREEN,ASSURANCE,SELFDESTRUCT
+Pokemon = RATICATE,24
+	Moves = HYPERFANG,SUCKERPUNCH,SCARYFACE,CRUNCH
+#-------------------------------
+# Route 43
+#-------------------------------
+[HGSS_CAMPER,Spencer]
+LoseText = Losing isn’t fun at all...
+Pokemon = SANDSHREW,18
+Pokemon = SANDSLASH,18
+Pokemon = ZUBAT,20
+#-------------------------------
+[HGSS_PICNICKER,Tiffany]
+LoseText = I played too much!
+Pokemon = CLEFAIRY,21
+#-------------------------------
+[HGSS_PICNICKER,Tiffany,1]
+LoseText = I played too much!
+Pokemon = CLEFAIRY,34
+#-------------------------------
+[HGSS_PICNICKER,Tiffany,2]
+LoseText = I played too much!
+Pokemon = CLEFABLE,41
+#-------------------------------
+[HGSS_PICNICKER,Tiffany,3]
+LoseText = I played too much!
+Pokemon = CLEFABLE,61 
+#-------------------------------
+[HGSS_POKEMANIAC,Brent]
+LoseText = Oh, my poor Pokémon! Darlings!
+Pokemon = NIDORINA,20
+Pokemon = NIDORINO,24
+#-------------------------------
+[HGSS_POKEMANIAC,Brent,1]
+LoseText = Oh, my poor Pokémon! Darlings!
+Pokemon = NIDORINA,32
+Pokemon = NIODRINO,34
+Pokemon = GYARADOS,32
+#-------------------------------
+[HGSS_POKEMANIAC,Brent,2]
+LoseText = Oh, my poor Pokémon! Darlings!
+Pokemon = GYARADOS,41
+Pokemon = LICKITUNG,38
+Pokemon = NIDORINA,38
+Pokemon = NIDORINO,43
+#-------------------------------
+[HGSS_POKEMANIAC,Brent,3]
+LoseText = Oh, my poor Pokémon! Darlings!
+Pokemon = GYARADOS,48
+Pokemon = LICKTUNG,40
+Pokemon = NIDOQUEEN,58
+Pokemon = NIDOKING,58
+#-------------------------------
+[HGSS_POKEMANIAC,Beckett]
+LoseText = How could you do this to me?
+Pokemon = SLOWBRO,20 
+#-------------------------------
+[HGSS_POKEMANIAC,Ron]
+LoseText = My NIDOKING was outstanding!
+Pokemon = NIDOKING,20 
+#-------------------------------
+[HGSS_FISHERMAN,Marvin]
+LoseText = I lost, but I feel better anyway.
+Pokemon = MAGIKARP,20
+Pokemon = GYARADOS,20
+Pokemon = MAGIKARP,15
+#-------------------------------
+# Lake of Rage
+#-------------------------------
+[HGSS_FISHERMAN,Andre]
+LoseText = I might be an expert angler, but I stink as a Pokémon Trainer...
+Pokemon = GYARADOS,27 
+#-------------------------------
+[HGSS_FISHERMAN,Raymond]
+LoseText = My line’s all tangled up...
+Pokemon = MAGIKARP,22
+Pokemon = MAGIKARP,22
+Pokemon = MAGIKARP,22
+Pokemon = MAGIKARP,22
+#-------------------------------
+[HGSS_ACETRAINER_F,Lois]
+LoseText = Good going!
+Pokemon = MAREEP,25
+Pokemon = NINETALES,25
+#-------------------------------
+[HGSS_ACETRAINER_M,Alton]
+LoseText = Whew... Good battle.
+Pokemon = IVYSAUR,24
+Pokemon = CHARMELEON,24
+Pokemon = WARTORTLE,24
+#-------------------------------
+# Route 44
+#-------------------------------
+[HGSS_PSYCHIC,Phil]
+LoseText = I’m gonna win for sure!
+Pokemon = NATU,27
+Pokemon = KADABRA,29
+#-------------------------------
+[HGSS_FISHERMAN,Edgar]
+LoseText = Hmmmm... This isn’t right.
+Pokemon = REMORAID,28
+Pokemon = REMORAID,28
+#-------------------------------
+[HGSS_ACETRAINER_F,Cybil]
+LoseText = You look strong. Good Trainers seek tough opponents instinctively.
+Pokemon = MAREEP,29
+Pokemon = BELLOSSOM,29
+#-------------------------------
+[HGSS_ACETRAINER_M,Allen]
+LoseText = Tch! It’s a total loss on my part.
+Pokemon = CHARMELEON,29
+Pokemon = MAGNEMITE,29
+#-------------------------------
+[HGSS_POKEMANIAC,Zach]
+LoseText = Oooh, your Pokémon are so appealing.
+Pokemon = RHYHORN,30 
+#-------------------------------
+[HGSS_FISHERMAN,Wilton]
+LoseText = Just forget about it.
+Pokemon = GOLDEEN,26
+Pokemon = GOLDEEN,26
+Pokemon = SEAKING,28
+#-------------------------------
+[HGSS_FISHERMAN,Wilton,1]
+LoseText = Just forget about it.
+Pokemon = GOLDEEN,32
+Pokemon = GOLDEEN,32
+Pokemon = SEAKING,36
+#-------------------------------
+[HGSS_FISHERMAN,Wilton,2]
+LoseText = Just forget about it.
+Pokemon = GOLDEEN,32
+Pokemon = SEAKING,36
+Pokemon = SEAKING,40
+#-------------------------------
+[HGSS_FISHERMAN,Wilton,3]
+LoseText = Just forget about it.
+Pokemon = SEAKING,42
+Pokemon = SEAKING,46
+Pokemon = SEAKING,63
+#-------------------------------
+[HGSS_BIRDKEEPER,Vance]
+LoseText = Whew! You’re hot stuff.
+Pokemon = HOOTHOOT,28
+Pokemon = PIDGEOTTO,28
+#-------------------------------
+[HGSS_BIRDKEEPER,Vance,1]
+LoseText = Whew! You’re hot stuff.
+Pokemon = HOOTHOOT,33
+Pokemon = PIDGEOTTO,32
+#-------------------------------
+[HGSS_BIRDKEEPER,Vance,2]
+LoseText = Whew! You’re hot stuff.
+Pokemon = PIDGEOTTO,37
+Pokemon = PIDGEOT,38
+Pokemon = NOCTOWL,42
+#-------------------------------
+[HGSS_BIRDKEEPER,Vance,3]
+LoseText = Whew! You’re hot stuff.
+Pokemon = PIDGEOT,56
+Pokemon = PIDGEOT,44
+Pokemon = NOCTOWL,54
+#-------------------------------
+# Ice Path [No Trainers]
+#-------------------------------
+# Blackthorn City
+#-------------------------------
+# Blackthorn City Gym
+#-------------------------------
+[HGSS_ACETRAINER_M,Paulo]
+LoseText = That’s too bad.
+Pokemon = DRATINI,35
+Pokemon = DRATINI,35
+Pokemon = SEADRA,35
+#-------------------------------
+[HGSS_ACETRAINER_F,Lola]
+LoseText = Way to go!
+Pokemon = DRATINI,35
+Pokemon = DRAGONAIR,37
+#-------------------------------
+[HGSS_ACETRAINER_M,Cody]
+LoseText = Just what I expected.
+Pokemon = HORSEA,35
+Pokemon = SEADRA,37
+#-------------------------------
+[HGSS_ACETRAINER_F,Fran]
+LoseText = ...Oh, that’s disappointing!
+Pokemon = SEADRA,38 
+#-------------------------------
+[HGSS_ACETRAINER_M,Mike]
+LoseText = That’s odd.
+Pokemon = DRAGONAIR,38 
+#-------------------------------
+[HGSS_LEADER_Clair,Clair]
+Items = HYPERPOTION,FULLRESTORE
+LoseText = I lost? ...
+Pokemon = GYARADOS,38
+	Moves = BITE,TWISTER,DRAGONRAGE,DRAGONPULSE
+Pokemon = DRAGONAIR,38
+	Moves = THUNDERWAVE,SLAM,AQUATAIL,DRAGONPULSE
+Pokemon = DRAGONAIR,38
+	Moves = THUNDERWAVE,SLAM,FIREBLAST,DRAGONPULSE
+Pokemon = KINGDRA,41
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = HYDROPUMP,SMOKESCREEN,HYPERBEAM,DRAGONPULSE
+#-------------------------------
+# Dragon's Den
+#-------------------------------
+[HGSS_ACETRAINER_M,Kobe]
+LoseText = S-strong!
+Pokemon = DRAGONAIR,37 
+#-------------------------------
+[HGSS_ACETRAINER_F,Piper]
+LoseText = Oh yikes, I lost!
+Pokemon = HORSEA,33
+Pokemon = HORSEA,33
+Pokemon = SEADRA,35
+#-------------------------------
+[HGSS_TWINS,Clea & Gil]
+LoseText = Ouchies.    Meanie.
+Pokemon = DRATINI,35
+Pokemon = DRATINI,35
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,12]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Humph.
+Pokemon = MEGANIUM,60
+	Moves = SYNTHESIS,BODYSLAM,PETALDANCE,LIGHTSCREEN
+Pokemon = CROBAT,58
+	Moves = AIRCUTTER,BITE,TOXIC,CONFUSERAY
+Pokemon = GENGAR,56
+	Moves = DARKPULSE,CONFUSERAY,SLUDGEBOMB,SHADOWBALL
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,13]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Humph.
+Pokemon = TYPHLOSION,60
+	Moves = FLAMETHROWER,WILLOWISP,ROLLOUT,SWIFT
+Pokemon = CROBAT,58
+	Moves = AIRCUTTER,BITE,TOXIC,CONFUSERAY
+Pokemon = GENGAR,56
+	Moves = DARKPULSE,CONFUSERAY,SLUDGEBOMB,SHADOWBALL
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,14]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Humph.
+Pokemon = FERALIGATR,60
+	Moves = ICEFANG,SLASH,AQUATAIL,CRUNCH
+Pokemon = CROBAT,58
+	Moves = AIRCUTTER,BITE,TOXIC,CONFUSERAY
+Pokemon = GENGAR,56
+	Moves = DARKPULSE,CONFUSERAY,SLUDGEBOMB,SHADOWBALL
+#-------------------------------
+[HGSS_LEADER_Clair,Clair,2]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Oh, I see...
+Pokemon = DRAGONAIR,52
+	Moves = THUNDERWAVE,FLAMETHROWER,DRAGONRUSH,THUNDERBOLT
+Pokemon = KINGDRA,56
+	Moves = ICEBEAM,YAWN,DRAGONBREATH,HYDROPUMP
+Pokemon = DRAGONITE,60
+	Moves = PROTECT,THUNDER,DRAGONBREATH,HYPERBEAM
+#-------------------------------
+[HGSS_CHAMPION,Lance,2]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Did you see that, Clair?
+Pokemon = GYARADOS,68
+	Moves = THUNDERWAVE,DRAGONDANCE,ICEFANG,WATERFALL
+Pokemon = CHARIZARD,68
+	Moves = DRAGONCLAW,AIRSLASH,FLAMETHROWER,HYPERBEAM
+Pokemon = DRAGONITE,75
+	Moves = DRACOMETEOR,FIREPUNCH,SAFEGUARD,HYPERBEAM
+#-------------------------------
+# Route 45
+#-------------------------------
+[HGSS_HIKER,Erik]
+LoseText = Oh, I lost that!
+Pokemon = MACHOP,24
+Pokemon = GRAVELER,27
+Pokemon = MACHOP,27
+#-------------------------------
+[HGSS_ACETRAINER_M,Ryan]
+LoseText = You’ve won my respect.
+Pokemon = PIDGEOT,25
+Pokemon = ELECTABUZZ,27
+#-------------------------------
+[HGSS_ACETRAINER_F,Kelly]
+LoseText = Fine. I lost.
+Pokemon = MARILL,27
+Pokemon = WARTORTLE,24
+Pokemon = WARTORTLE,24
+#-------------------------------
+[HGSS_HIKER,Parry]
+LoseText = My Pokémon are power packed!
+Pokemon = ONIX,30 
+#-------------------------------
+[HGSS_HIKER,Parry,1]
+LoseText = My Pokémon are power packed!
+Pokemon = ONIX,38
+Pokemon = GRAVELER,35
+#-------------------------------
+[HGSS_HIKER,Parry,2]
+LoseText = My Pokémon are power packed!
+Pokemon = STEELIX,41
+Pokemon = GRAVELER,37
+#-------------------------------
+[HGSS_HIKER,Parry,3]
+LoseText = My Pokémon are power packed!
+Pokemon = STEELIX,56
+Pokemon = GOLEM,52
+#-------------------------------
+[HGSS_BLACKBELT,Kenji]
+LoseText = Waaaargh!
+Pokemon = MACHOKE,28
+#-------------------------------
+[HGSS_BLACKBELT,Kenji,1]
+LoseText = Waaaargh!
+Pokemon = ONIX,27
+Pokemon = HITMONLEE,32
+Pokemon = ONIX,27
+Pokemon = MACHOKE,32
+#-------------------------------
+[HGSS_BLACKBELT,Kenji,2]
+LoseText = Waaaargh!
+Pokemon = ONIX,30
+Pokemon = HITMONLEE,41
+Pokemon = ONIX,33
+Pokemon = MACHAMP,37
+#-------------------------------
+[HGSS_BLACKBELT,Kenji,3]
+LoseText = Waaaargh!
+Pokemon = ONIX,41
+Pokemon = HITMONLEE, 53
+Pokemon = ONIX,49
+Pokemon = MACHAMP,53
+#-------------------------------
+[HGSS_HIKER,Timothy]
+LoseText = Losses... They’re there, too!
+Pokemon = DIGLETT,27
+Pokemon = DUGTRIO,27
+#-------------------------------
+[HGSS_HIKER,Michael]
+LoseText = Yo! You’re tough! But you know what? When it comes to sheer toughness, I’m the man!
+Pokemon = GEODUDE,25
+Pokemon = GRAVELER,25
+Pokemon = GOLEM,25
+#-------------------------------
+# Route 46
+#-------------------------------
+[HGSS_CAMPER,Ted]
+LoseText = Wha...?
+Pokemon = MANKEY,17 
+#-------------------------------
+[HGSS_PICNICKER,Erin]
+LoseText = Oh, bleah!
+Pokemon = PONYTA,17
+Pokemon = ODDISH,14
+#-------------------------------
+[HGSS_PICNICKER,Erin,1]
+LoseText = Oh, bleah!
+Pokemon = GLOOM,32
+Pokemon = RAPIDASH,41
+#-------------------------------
+[HGSS_PICNICKER,Erin,2]
+LoseText = Oh, bleah!
+Pokemon = BELLOSSOM,46
+Pokemon = RAPIDASH,48
+Pokemon = SUNFLORA,39
+#-------------------------------
+[HGSS_PICNICKER,Erin,3]
+LoseText = Oh, bleah!
+Pokemon = CHERRIM,42
+Pokemon = SUNFLORA,46
+Pokemon = RAPIDASH,53
+Pokemon = BELLOSSOM,49
+#-------------------------------
+[HGSS_HIKER,Bailey]
+LoseText = Mercy! You showed me your power!
+Pokemon = GEODUDE,13
+Pokemon = GEODUDE,13
+Pokemon = GEODUDE,13
+Pokemon = GEODUDE,13
+Pokemon = GEODUDE,13
+#-------------------------------
+# Route 27
+#-------------------------------
+[HGSS_ACETRAINER_F,Megan]
+LoseText = Oh! You’re really strong!
+Pokemon = BULBASAUR,32
+Pokemon = IVYSAUR,32
+Pokemon = VENUSAUR,32
+#-------------------------------
+[HGSS_ACETRAINER_M,Blake]
+LoseText = ...!
+Pokemon = MAGNETON,33
+Pokemon = QUAGSIRE,31
+Pokemon = EXEGGCUTE,31
+#-------------------------------
+[HGSS_BIRDKEEPER,Jose]
+LoseText = Tweet!
+Pokemon = FARFETCHD,40
+#-------------------------------
+[HGSS_BIRDKEEPER,Jose,1]
+LoseText = Tweet!
+Pokemon = FARFETCHD,44 
+#-------------------------------
+[HGSS_BIRDKEEPER,Jose,2]
+LoseText = Tweet!
+Pokemon = FARFETCHD,38
+Pokemon = FARFETCHD,45
+#-------------------------------
+[HGSS_BIRDKEEPER,Jose,3]
+LoseText = Tweet!
+Pokemon = FARFETCHD,50
+Pokemon = FARFETCHD,52
+Pokemon = FARFETCHD,53
+#-------------------------------
+[HGSS_ACETRAINER_M,Brian]
+LoseText = Just as I thought!
+Pokemon = MAREEP,35 
+#-------------------------------
+[HGSS_PSYCHIC,Eli]
+LoseText = You’re too much!
+Pokemon = STARMIE,30
+Pokemon = EXEGGCUTE,30
+Pokemon = GIRAFARIG,34
+#-------------------------------
+[HGSS_ACETRAINER_F,Reena]
+LoseText = Oh! You’re much too strong!
+Pokemon = GROWLITHE,36
+Pokemon = NIDORINA,33
+Pokemon = STARYU,36
+#-------------------------------
+[HGSS_ACETRAINER_F,Reena,1]
+LoseText = Oh! You’re much too strong!
+Pokemon = GROWLITHE,38
+Pokemon = NIDORINA,36
+Pokemon = STARYU,38
+#-------------------------------
+[HGSS_ACETRAINER_F,Reena,2]
+LoseText = Oh! You’re much too strong!
+Pokemon = ARCANINE,47
+Pokemon = NIDOQUEEN,43
+Pokemon = STARMIE,47
+#-------------------------------
+[HGSS_ACETRAINER_F,Reena,3]
+LoseText = Oh! You’re much too strong!
+Pokemon = ARCANINE,47
+Pokemon = NIDOQUEEN,43
+Pokemon = STARMIE,47
+#-------------------------------
+# Tohjo Falls 
+#-------------------------------
+[HGSS_ROCKETBOSS,Giovanni]
+Items = FULLRESTORE
+LoseText = What in the world are you?
+Pokemon = NIDOKING,42
+	Moves = SHADOWCLAW,FOCUSENERGY,FURYATTACK,DOUBLEKICK
+Pokemon = HONCHKROW,43
+	AbilityIndex = 1
+	Moves = NASTYPLOT,SWAGGER,DARKPULSE,SHADOWBALL
+Pokemon = NIDOQUEEN,46
+	Moves = CRUNCH,ROAR,EARTHPOWER,SUPERPOWER
+Pokemon = KANGASKHAN,40
+	AbilityIndex = 1
+	Moves = OUTRAGE,LEER,SUCKERPUNCH,DIZZYPUNCH
+#-------------------------------
+# Route 26
+#-------------------------------
+[HGSS_FISHERMAN,Scott]
+LoseText = No! Not in this battle!
+Pokemon = QWILFISH,30
+Pokemon = QWILFISH,30
+Pokemon = SEAKING,34
+#-------------------------------
+[HGSS_PSYCHIC,Vernon]
+LoseText = Good battle!
+Pokemon = ESPEON,36 
+#-------------------------------
+[HGSS_ACETRAINER_F,Joyce]
+LoseText = No! I don’t believe this!
+Pokemon = PIKACHU,36
+Pokemon = BLASTOISE,36
+#-------------------------------
+[HGSS_ACETRAINER_M,Gaven]
+LoseText = Gah! Life is even tougher!
+Pokemon = VICTREEBEL,32
+Pokemon = KINGLER,32
+Pokemon = FLAREON,32
+#-------------------------------
+[HGSS_ACETRAINER_M,Gaven,1]
+LoseText = Gah! Life is even tougher!
+Pokemon = VICTREEBEL,34
+Pokemon = KINGLER,34
+Pokemon = FLAREON,34
+#-------------------------------
+[HGSS_ACETRAINER_M,Gaven,2]
+LoseText = Gah! Life is even tougher!
+Pokemon = VICTREEBEL,38
+Pokemon = KINGLER,39
+Pokemon = FLAREON,38
+#-------------------------------
+[HGSS_ACETRAINER_M,Gaven,3]
+LoseText = Gah! Life is even tougher!
+Pokemon = VICTREEBEL,52
+Pokemon = KINGLER,49
+Pokemon = FLAREON,50
+#-------------------------------
+[HGSS_ACETRAINER_M,Jake]
+LoseText = I blew it!
+Pokemon = PARASECT,33
+Pokemon = GOLDUCK,35
+Pokemon = VAPOREON,33
+#-------------------------------
+[HGSS_ACETRAINER_F,Jamie]
+LoseText = Pokémon aren’t tools of war.
+Pokemon = RAPIDASH,36
+Pokemon = FLAAFFY,31
+#-------------------------------
+[HGSS_ACETRAINER_F,Jamie,1]
+LoseText = Pokémon aren’t tools of war.
+Pokemon = RAPIDASH,38
+Pokemon = AMPHAROS,37
+#-------------------------------
+[HGSS_ACETRAINER_F,Jamie,2]
+LoseText = Pokémon aren’t tools of war.
+Pokemon = RAPIDASH,42
+Pokemon = AMPHAROS,40
+#-------------------------------
+[HGSS_ACETRAINER_F,Jamie,3]
+LoseText = Pokémon aren’t tools of war.
+Pokemon = RAPIDASH,56
+Pokemon = AMPHAROS,59
+#-------------------------------
+# Victory Road
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,9]
+LoseText = ...I couldn't win...
+Pokemon = SNEASEL,36
+	Moves = FAINTATTACK,ICYWIND,FURYSWIPES,QUICKATTACK
+Pokemon = GOLBAT,38
+	Moves = BITE,CONFUSERAY,AIRCUTTER,ASTONISH
+Pokemon = MAGNETON,37
+	Moves = SPARK,THUNDERWAVE,SUPERSONIC,MAGNETBOMB
+Pokemon = KADABRA,37
+	Moves = REFLECT,DISABLE,PSYBEAM,RECOVER
+Pokemon = HAUNTER,37
+	Moves = CURSE,MEANLOOK,CONFUSERAY,SHADOWBALL
+Pokemon = MEGANIUM,40
+	Moves = REFLECT,PETALDANCE,POISONPOWDER,SYNTHESIS
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,10]
+LoseText = ...I couldn't win...
+Pokemon = SNEASEL,36
+	Moves = FAINTATTACK,ICYWIND,FURYSWIPES,QUICKATTACK
+Pokemon = GOLBAT,38
+	Moves = BITE,CONFUSERAY,AIRCUTTER,ASTONISH
+Pokemon = MAGNETON,37
+	Moves = SPARK,THUNDERWAVE,SUPERSONIC,MAGNETBOMB
+Pokemon = KADABRA,37
+	Moves = REFLECT,DISABLE,PSYBEAM,RECOVER
+Pokemon = HAUNTER,37
+	Moves = CURSE,MEANLOOK,CONFUSERAY,SHADOWBALL
+Pokemon = TYPHLOSION,40
+	Moves = LAVAPLUME,SWIFT,FLAMEWHEEL,QUICKATTACK
+#-------------------------------
+[HGSS_PKMNTR_Silver,Silver,11]
+LoseText = ...I couldn't win...
+Pokemon = SNEASEL,36
+	Moves = FAINTATTACK,ICYWIND,FURYSWIPES,QUICKATTACK
+Pokemon = GOLBAT,38
+	Moves = BITE,CONFUSERAY,AIRCUTTER,ASTONISH
+Pokemon = MAGNETON,37
+	Moves = SPARK,THUNDERWAVE,SUPERSONIC,MAGNETBOMB
+Pokemon = KADABRA,37
+	Moves = REFLECT,DISABLE,PSYBEAM,RECOVER
+Pokemon = HAUNTER,37
+	Moves = CURSE,MEANLOOK,CONFUSERAY,SHADOWBALL
+Pokemon = FERALIGATR,40
+	Moves = WATERFALL,SLASH,ICEFANG,CRUNCH
+#-------------------------------
+# Pokemon League
+#-------------------------------
+[HGSS_ELITEFOUR_Will,Will]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = I... I can't...believe it...
+Pokemon = XATU,40
+	Moves = UTURN,MEFIRST,PSYCHIC,CONFUSERAY
+Pokemon = JYNX,41
+	Moves = PSYCHIC,LOVELYKISS,ICEPUNCH,DOUBLESLAP
+Pokemon = SLOWBRO,41
+	AbilityIndex = 1
+	Moves = CURSE,AMNESIA,WATERPULSE,PSYCHIC
+Pokemon = EXEGGUTOR,41
+	Moves = REFLECT,PSYCHIC,EGGBOMB,HYPNOSIS
+Pokemon = XATU,42
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = PSYCHIC,CONFUSERAY,OMINOUSWIND,AERIALACE
+#-------------------------------
+[HGSS_ELITEFOUR_Koga,Koga]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Ah! 		You have proven your worth!
+Pokemon = ARIADOS,40
+	AbilityIndex = 1
+	Moves = SPIDERWEB,BATONPASS,GIGADRAIN,POISONJAB
+Pokemon = FORRETRESS,43
+	AbilityIndex = 1
+	Moves = SWIFT,EXPLOSION,PROTECT,TOXICSPIKES
+Pokemon = MUK,42
+	AbilityIndex = 1
+	Item = BLACKSLUDGE
+	Moves = GUNKSHOT,MINIMIZE,SCREECH,TOXIC
+Pokemon = VENOMOTH,41
+	Moves = PSYCHIC,GUST,SUPERSONIC,TOXIC
+Pokemon = CROBAT,44
+	Item = SITRUSBERRY
+	Moves = QUICKATTACK,WINGATTACK,DOUBLETEAM,POISONFANG
+#-------------------------------
+[HGSS_ELITEFOUR_Bruno,Bruno]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Why?!	 ...How could we lose?
+Pokemon = HITMONTOP,42
+	AbilityIndex = 1
+	Moves = DIG,QUICKATTACK,COUNTER,TRIPLEKICK
+Pokemon = HITMONLEE,42
+	AbilityIndex = 1
+	Moves = BLAZEKICK,FOCUSENERGY,HIGHJUMPKICK,SWAGGER
+Pokemon = HITMONCHAN,42
+	AbilityIndex = 1
+	Moves = ICEPUNCH,THUNDERPUNCH,FIREPUNCH,BULLETPUNCH
+Pokemon = ONIX,43
+	AbilityIndex = 1
+	Moves = SANDSTORM,EARTHQUAKE,ROCKSLIDE,DRAGONBREATH
+Pokemon = MACHAMP,46
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = ROCKSLIDE,CROSSCHOP,REVENGE,FORESIGHT
+#-------------------------------
+[HGSS_ELITEFOUR_Karen,Karen]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Well, aren’t you good. I like that in a Trainer.
+Pokemon = UMBREON,42
+	Moves = DOUBLETEAM,CONFUSERAY,FAINTATTACK,PAYBACK
+Pokemon = VILEPLUME,42
+	Moves = STUNSPORE,PETALDANCE,ACID,MOONLIGHT
+Pokemon = GENGAR,45
+	Moves = FOCUSBLAST,DESTINYBOND,SPITE,LICK
+Pokemon = MURKROW,44
+	AbilityIndex = 1
+	Moves = SUCKERPUNCH,FAINTATTACK,PLUCK,WHIRLWIND
+Pokemon = HOUNDOOM,47
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = NASTYPLOT,DARKPULSE,FLAMETHROWER,CRUNCH
+#-------------------------------
+[HGSS_CHAMPION,Lance]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = ...It's over.
+Pokemon = GYARADOS,46
+	Moves = DRAGONPULSE,FLAIL,WATERFALL,ICEFANG
+Pokemon = DRAGONITE,49
+	Moves = THUNDERWAVE,HYPERBEAM,THUNDER,DRAGONRUSH
+Pokemon = DRAGONITE,49
+	Moves = THUNDERWAVE,HYPERBEAM,BLIZZARD,DRAGONRUSH
+Pokemon = AERODACTYL,48
+	Moves = THUNDERFANG,ROCKSLIDE,AERIALACE,CRUNCH
+Pokemon = CHARIZARD,48
+	Moves = AIRSLASH,FIREFANG,SHADOWCLAW,DRAGONCLAW
+Pokemon = DRAGONITE,50
+	Item = SITRUSBERRY
+	Moves = SAFEGUARD,OUTRAGE,FIREBLAST,HYPERBEAM
+#-------------------------------
+# Gym Leader/E4 Rematches
+#-------------------------------
+[HGSS_LEADER_Falkner,Falkner,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = 
+Pokemon = STARAPTOR,50
+	Moves = UTURN,CLOSECOMBAT,BRAVEBIRD,ATTRACT
+Pokemon = NOCTOWL,52
+	Moves = AIRSLASH,SHADOWBALL,FEATHERDANCE,ROOST
+Pokemon = SWELLOW,52
+	Item = FLAMEORB
+	Moves = PROTECT,DOUBLETEAM,FACADE,ENDEAVOR
+Pokemon = HONCHKROW,54
+	Moves = DARKPULSE,NIGHTSLASH,SUCKERPUNCH,THUNDERWAVE
+Pokemon = PELIPPER,48
+	IV = 20,20,20,20,20,20
+	Moves = SURF,ICEBEAM,HIDDENPOWER,TAILWIND
+Pokemon = PIDGEOT,56
+	Moves = RETURN,DOUBLETEAM,SWAGGER,ROOST
+#-------------------------------
+[HGSS_LEADER_Bugsy,Bugsy,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = Aw, that's the end of it...
+Pokemon = SCIZOR,56
+	Item = SITRUSBERRY
+	AbilityIndex = 1
+	Moves = XSCISSOR,SWORDSDANCE,BULLETPUNCH,SUPERPOWER
+Pokemon = SHEDINJA,48
+	Moves = XSCISSOR,SHADOWSNEAK,SWAGGER,TOXIC
+Pokemon = YANMEGA,52
+	AbilityIndex = 1
+	Moves = BUGBUZZ,AIRSLASH,DETECT,ANCIENTPOWER
+Pokemon = PINSIR,55
+	AbilityIndex = 1
+	Moves = XSCISSOR,ROCKTOMB,EARTHQUAKE,GUILLOTINE
+Pokemon = HERACROSS,54
+	AbilityIndex = 1
+	Moves = MEGAHORN,COUNTER,STONEEDGE,CLOSECOMBAT
+Pokemon = VESPIQUEN,52
+	Item = SITRUSBERRY
+	Moves = ATTACKORDER,DEFENDORDER,PROTECT,CONFUSERAY
+#-------------------------------
+[HGSS_LEADER_Whitney,Whitney,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = Ugh...
+Pokemon = GIRAFARIG,52
+	Moves = CALMMIND,BATONPASS,SHADOWBALL,PSYCHIC
+Pokemon = LICKILICKY,50
+	Moves = WRINGOUT,FLAMETHROWER,THUNDERBOLT,ICEBEAM
+Pokemon = BIBAREL,54
+	Moves = DOUBLETEAM,SURF,CHARGEBEAM,ICEBEAM
+Pokemon = DELCATTY,54
+	AbilityIndex = 1
+	Moves = FAKEOUT,BATONPASS,ASSIST,CALMMIND
+Pokemon = CLEFABLE,52
+	AbilityIndex = 1
+	Moves = CALMMIND,THUNDER,FIREBLAST,BLIZZARD
+Pokemon = MILTANK,58
+	AbilityIndex = 1
+	Item = LUMBERRY
+	Moves = BODYSLAM,ATTRACT,REST,SLEEPTALK
+#-------------------------------
+[HGSS_LEADER_Morty,Morty,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = How is this possible...
+Pokemon = DRIFBLIM,52
+	Item = SITRUSBERRY
+	AbilityIndex = 1
+	Moves = SHADOWBALL,SUBSTITUTE,THUNDERBOLT,DESTINYBOND
+Pokemon = DUSKNOIR,52
+	Moves = WILLOWISP,SUBSTITUTE,PAINSPLIT,PAYBACK
+Pokemon = SABLEYE,52
+	AbilityIndex = 1
+	Moves = FAKEOUT,ICEPUNCH,BRICKBREAK,SUCKERPUNCH
+Pokemon = MISMAGIUS,54
+	Moves = ASTONISH,MEANLOOK,PERISHSONG,CONFUSERAY
+Pokemon = GENGAR,57
+	Moves = SHADOWBALL,HYPNOSIS,FOCUSBLAST,CONFUSERAY
+Pokemon = GENGAR,57
+	Moves = SHADOWBALL,SUBSTITUTE,THUNDERBOLT,DESTINYBOND
+#-------------------------------
+[HGSS_LEADER_Jasmine,Jasmine,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = Well done...
+Pokemon = METAGROSS,52
+	Moves = METEORMASH,GRAVITY,BULLETPUNCH,EXPLOSION
+Pokemon = MAGNEZONE,56
+	AbilityIndex = 1
+	Moves = METALSOUND,MIRRORCOAT,LOCKON,ZAPCANNON
+Pokemon = SKARMORY,52
+	AbilityIndex = 1
+	Moves = STEELWING,NIGHTSLASH,AIRSLASH,SPIKES
+Pokemon = BRONZONG,50
+	AbilityIndex = 1
+	Moves = GYROBALL,GRAVITY,HYPNOSIS,DREAMEATER
+Pokemon = EMPOLEON,52
+	Moves = HYDROPUMP,BLIZZARD,AQUAJET,ROAR
+Pokemon = STEELIX,62
+	AbilityIndex = 1
+	Moves = IRONTAIL,STONEEDGE,STEALTHROCK,ROAR
+#-------------------------------
+[HGSS_LEADER_Chuck,Chuck,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = We...lost...
+Pokemon = MEDICHAM,54
+	Item = SITRUSBERRY
+	Moves = ATTRACT,PSYCHOCUT,THUNDERPUNCH,HIGHJUMPKICK
+Pokemon = HITMONCHAN,52
+	AbilityIndex = 1
+	Moves = SWAGGER,DOUBLETEAM,MACHPUNCH,FOCUSPUNCH
+Pokemon = HITMONLEE,55
+	Moves = FAKEOUT,BULKUP,BLAZEKICK,HIGHJUMPKICK
+	AbilityIndex = 1
+Pokemon = BRELOOM,54
+	AbilityIndex = 1
+	Item = TOXICORB
+	Moves = SUBSTITUTE,STONEEDGE,DRAINPUNCH,FOCUSPUNCH
+Pokemon = PRIMEAPE,56
+	AbilityIndex = 1
+	Moves = SWAGGER,PAYBACK,THUNDERPUNCH,CLOSECOMBAT
+Pokemon = POLIWRATH,60
+	Item = SITRUSBERRY
+	Moves = SUBSTITUTE,DOUBLETEAM,WATERFALL,FOCUSPUNCH
+#-------------------------------
+[HGSS_LEADER_Pryce,Pryce,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = Hmm. Seems as if my luck has run out.
+Pokemon = ABOMASNOW,56
+	Moves = ICESHARD,WOODHAMMER,EARTHQUAKE,BLIZZARD
+Pokemon = DEWGONG,58
+	Item = LUMBERRY
+	Moves = DIVE,REST,SLEEPTALK,SHEERCOLD
+Pokemon = GLALIE,52
+	Moves = TORMENT,PAYBACK,ATTRACT,BLIZZARD
+Pokemon = FROSLASS,52
+	Moves = ICESHARD,CONFUSERAY,ATTRACT,BLIZZARD
+Pokemon = WALREIN,54
+	AbilityIndex = 1
+	Moves = SWAGGER,HAIL,BODYSLAM,BLIZZARD
+Pokemon = MAMOSWINE,60
+	Item = SITRUSBERRY
+	AbilityIndex = 1
+	Moves = EARTHQUAKE,DOUBLETEAM,STONEEDGE,AVALANCHE
+#-------------------------------
+[HGSS_LEADER_Clair,Clair,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = I lost? ...
+Pokemon = GYARADOS,56
+	Item = WACANBERRY
+	Moves = DRAGONDANCE,WATERFALL,EARTHQUAKE,DRAGONPULSE
+Pokemon = DRAGONAIR,52
+	Moves = DRAGONRUSH,THUNDERWAVE,THUNDERBOLT,FLAMETHROWER
+Pokemon = AERODACTYL,52
+	Moves = ROCKSLIDE,THUNDERFANG,EARTHQUAKE,ROAR
+Pokemon = KINGDRA,56
+	AbilityIndex = 1
+	Moves = DRAGONBREATH,HYDROPUMP,ICEBEAM,YAWN
+Pokemon = CHARIZARD,52
+	Moves = DRAGONCLAW,SHADOWCLAW,FIREFANG,AIRSLASH
+Pokemon = DRAGONITE,60
+	Item = SITRUSBERRY
+	Moves = DRAGONBREATH,sAFEGUARD,THUNDER,HYPERBEAM
+#-------------------------------
+[HGSS_ELITEFOUR_Will,Will,1]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = I... I can't...beleive it...
+Pokemon = BRONZONG,58
+	AbilityIndex = 1
+	Moves = GRAVITY,REFLECT,PAYBACK,PSYCHIC
+Pokemon = JYNX,60
+	AbilityIndex = 1
+	Moves = FAKETEARS,LOVELYKISS,DREAMEATER,BLIZZARD
+Pokemon = GRUMPIG,59
+	AbilityIndex = 1
+	Moves = CONFUSERAY,SIGNALBEAM,POWERGEM,PSYCHIC
+Pokemon = SLOWBRO,60
+	AbilityIndex = 1
+	Moves = CURSE,AMENSIA,BODYSLAM,PSYCHIC
+Pokemon = GARDEVOIR,61
+	AbilityIndex = 1
+	Moves = CALMMIND,CHARGEBEAM,FOCUSBLAST,PSYCHIC
+Pokemon = XATU,62
+	AbilityIndex = 1
+	Item = SITRUSBERRY
+	Moves = CONFUSERAY,QUICKATTACK,SHADOWBALL,PSYCHIC
+#-------------------------------
+[HGSS_ELITEFOUR_Koga,Koga,1]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Ah! 		You have proven your worth!
+Pokemon = SKUNTANK,61
+	AbilityIndex = 1
+	Moves = TOXIC,DIG,SUCKERPUNCH,EXPLOSION
+Pokemon = VENOMOTH,63
+	AbilityIndex = 1
+	Moves = BATONPASS,SILVERWIND,DOUBLETEAM,PSYCHIC
+Pokemon = TOXICROAK,60
+	AbilityIndex = 1
+	Moves = SWAGGER,XSCISSOR,CROSSCHOP,GUNKSHOT
+Pokemon = SWALOT,62
+	Item = LEFTOVERS
+	AbilityIndex = 1
+	Moves = SLUDGEBOMB,AMNESIA,PAINSPLIT,YAWN
+Pokemon = CROBAT,64
+	Moves = FLY,CROSSPOISON,MEANLOOK,TOXIC
+Pokemon = MUK,62
+	AbilityIndex = 1
+	Item = BLACKSLUDGE
+	Moves = MINIMIZE,SCREECH,SWAGGER,TOXIC
+#-------------------------------
+[HGSS_ELITEFOUR_Bruno,Bruno,1]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Why?!	 ...How could we lose?
+Pokemon = HITMONTOP,62
+	AbilityIndex = 1
+	Moves = CLOSECOMBAT,EARTHQUAKE,COUNTER,QUICKATTACK
+Pokemon = HITMONLEE,61
+	AbilityIndex = 1
+	Moves = CLOSECOMBAT,BLAZEKICK,REVERSAL,SWAGGER
+Pokemon = HITMONCHAN,61
+	AbilityIndex = 1
+	Moves = CLOSECOMBAT,DRAINPUNCH,BULLETPUNCH,SUBSTITUTE
+Pokemon = HARIYAMA,62
+	Item = SITRUSBERRY
+	AbilityIndex = 1
+	Moves = BULKUP,LOWKICK,PAYBACK,BULLETPUNCH
+Pokemon = MACHAMP,64
+	AbilityIndex = 1
+	Moves = DYNAMICPUNCH,STONEEDGE,BULLETPUNCH,FORESIGHT
+Pokemon = LUCARIO,64
+	AbilityIndex = 1
+	Moves = CLOSECOMBAT,IRONTAIL,COUNTER,EXTREMESPEED
+#-------------------------------
+[HGSS_ELITEFOUR_Karen,Karen,1]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Well, aren’t you good. I like that in a Trainer.
+Pokemon = WEAVILE,62
+	Moves = ICEPUNCH,NIGHTSLASH,LOWKICK,ICESHARD
+Pokemon = ABSOL,62
+	AbilityIndex = 1
+	Moves = DETECT,PERISHSONG,NIGHTSLASH,PSYCHOCUT
+Pokemon = SPIRITOMB,62
+	Moves = CURSE,CONFUSERAY,PAINSPLIT,SUCKERPUNCH
+Pokemon = HOUNDOOM,63
+	AbilityIndex = 1
+	Moves = NASTYPLOT,DARKPULSE,FLAMETHROWER,SLUDGEBOMB
+Pokemon = HONCHKROW,64
+	AbilityIndex = 1
+	Moves = THUNDERWAVE,WHIRLWIND,DRILLPECK,SUCKERPUNCH
+Pokemon = UMBREON,64
+	Item = SITRUSBERRY
+	Moves = CONFUSERAY,CURSE,PAYBACK,SUCKERPUNCH
+#-------------------------------
+[HGSS_CHAMPION,Lance,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE,FULLRESTORE
+LoseText = ...It's over.
+Pokemon = SALAMENCE,72
+	Moves = DRAGONCLAW,FLAMETHROWER,SHADOWCLAW,REST
+Pokemon = GYARADOS,68
+	Moves = DRAGONDANCE,WATERFALL,ICEFANG,THUNDERWAVE
+Pokemon = GARCHOMP,72
+	Moves = OUTRAGE,SWORDSDANCE,EARTHQUAKE,ROAR
+Pokemon = ALTARIA,73
+	Moves = DOUBLETEAM,DRAGONBREATH,PERISHSONG,HYPERBEAM
+Pokemon = CHARIZARD,68
+	Moves =	FLAMETHROWER,HYPERBEAM,DRAGONCLAW,AIRSLASH
+Pokemon = DRAGONITE,75
+	Item = SITRUSBERRY
+	Moves = DRACOMETEOR,SAFEGUARD,FIREBLAST,HYPERBEAM
+#-------------------------------
+# Gen2 Kanto Placeholder
+#-------------------------------
