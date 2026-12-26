@@ -103,3 +103,51 @@ Backtrace:
 [Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `each'
 [Tileset Rearranger] TilesetRearranger_load_and_save.rb:148:in `save_map_tile_data'
 [Tileset Rearranger] TilesetRearranger_load_and_save.rb:113:in `save_tileset'
+
+=================
+
+[2026-12-26 08:48:20 -0600]
+[Pokémon Essentials version 22]
+
+Exception: RuntimeError
+Message: Undefined value HGSS_PKMNTR_Silver in GameData::TrainerType.
+File PBS/trainers_region_02.txt, section HGSS_PKMNTR_Silver,Passerby Boy
+[HGSS_PKMNTR_Silver,Passerby Boy]
+
+
+
+Backtrace:
+422:Compiler:374:in `checkEnumField'
+422:Compiler:350:in `cast_csv_value'
+422:Compiler:443:in `block (2 levels) in get_csv_record'
+422:Compiler:429:in `each'
+422:Compiler:429:in `block in get_csv_record'
+422:Compiler:427:in `loop'
+422:Compiler:427:in `get_csv_record'
+423:Compiler_CompilePBS:1034:in `block (2 levels) in compile_trainers'
+422:Compiler:244:in `block (2 levels) in pbCompilerEachPreppedLine'
+422:Compiler:236:in `each_line'
+
+=================
+
+[2026-12-26 08:49:47 -0600]
+[Pokémon Essentials version 22]
+
+Exception: RuntimeError
+Message: Undefined value HGSS_PKMNTR_Silver in GameData::TrainerType.
+File PBS/trainers_region_02.txt, section HGSS_PKMNTR_Silver,Passerby Boy
+[HGSS_PKMNTR_Silver,Passerby Boy]
+
+
+
+Backtrace:
+422:Compiler:374:in `checkEnumField'
+422:Compiler:350:in `cast_csv_value'
+422:Compiler:443:in `block (2 levels) in get_csv_record'
+422:Compiler:429:in `each'
+422:Compiler:429:in `block in get_csv_record'
+422:Compiler:427:in `loop'
+422:Compiler:427:in `get_csv_record'
+423:Compiler_CompilePBS:1034:in `block (2 levels) in compile_trainers'
+422:Compiler:244:in `block (2 levels) in pbCompilerEachPreppedLine'
+422:Compiler:236:in `each_line'
