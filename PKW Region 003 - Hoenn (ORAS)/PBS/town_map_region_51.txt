@@ -1,0 +1,11 @@
+﻿# Table of Contents:
+# [LA] Hisui Town Map
+#-------------------------------#
+# [LA] Hisui Town Map
+#-------------------------------#
+[51]
+Name = Hisui
+Filename = mapRegion51
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#

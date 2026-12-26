@@ -1,0 +1,20 @@
+﻿# Table of Contents:
+# [ZA] Lumiose Town Map
+# [MD] Mega Dimension Town Map
+#-------------------------------#
+# [ZA] Lumiose Town Map
+#-------------------------------#
+[52]
+Name = Lumiose City
+Filename = mapRegion52
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
+# [MD] Mega Dimension Town Map
+#-------------------------------#
+[5201]
+Name = Hyperspace Lumiose
+Filename = mapRegion5201
+PointSize = 16,16
+Size = 30,20
+#-------------------------------#
