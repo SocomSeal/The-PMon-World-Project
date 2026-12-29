@@ -518,6 +518,7 @@ Habitat = Grassland
 Category = Mouse
 Pokedex = A Raticate's sturdy fangs grow steadily. To keep them ground down, it gnaws on rocks and logs. It may even chew on the walls of houses.
 Generation = 1
+WildItemCommon = ORANBERRY
 WildItemUncommon = CHILANBERRY
 #-------------------------------
 [SPEAROW]
@@ -625,6 +626,7 @@ Habitat = Grassland
 Category = Cobra
 Pokedex = This Pokémon has a terrifically strong constricting power. It can even flatten steel oil drums. Once it wraps its body around its foe, escaping is impossible.
 Generation = 1
+WildItemRare = POISONBARB
 #-------------------------------
 [PIKACHU]
 Name = Pikachu
@@ -650,6 +652,7 @@ Habitat = Forest
 Category = Mouse
 Pokedex = It stores electricity in the electric sacs on its cheeks. When it releases pent-up energy in a burst, the electric power is equal to a lightning bolt.
 Generation = 1
+WildItemCommon = ORANBERRY
 WildItemUncommon = LIGHTBALL
 Evolution = RAICHU,Item,THUNDERSTONE
 #-------------------------------
@@ -677,6 +680,7 @@ Habitat = Forest
 Category = Mouse
 Pokedex = If it stores too much electricity, its behavior turns aggressive. To avoid this, it occasionally discharges excess energy and calms itself down.
 Generation = 1
+WildItemUncommon = ORANBERRY
 #-------------------------------
 [SANDSHREW]
 Name = Sandshrew
@@ -703,7 +707,7 @@ Habitat = RoughTerrain
 Category = Mouse
 Pokedex = When it curls up in a ball, it can make any attack bounce off harmlessly. Its hide has turned tough and solid as a result of living in the desert.
 Generation = 1
-WildItemUncommon = GRIPCLAW
+WildItemUncommon = QUICKCLAW
 Evolution = SANDSLASH,Level,22
 #-------------------------------
 [SANDSLASH]
@@ -730,7 +734,7 @@ Habitat = RoughTerrain
 Category = Mouse
 Pokedex = It curls up in a ball to protect itself from enemy attacks. It also curls up to prevent heatstroke during the daytime when temperatures rise sharply.
 Generation = 1
-WildItemUncommon = GRIPCLAW
+WildItemUncommon = QUICKCLAW
 #-------------------------------
 [NIDORANfE]
 Name = Nidoran♀
@@ -914,7 +918,9 @@ Habitat = Mountain
 Category = Fairy
 Pokedex = On every night of a full moon, they come out to play. When dawn arrives, the tired Clefairy go to sleep nestled up against each other in deep and quiet mountains.
 Generation = 1
+WildItemCommon = LEPPABERRY
 WildItemUncommon = MOONSTONE
+WildItemRare = COMETSHARD
 Evolution = CLEFABLE,Item,MOONSTONE
 #-------------------------------
 [CLEFABLE]
@@ -941,7 +947,9 @@ Habitat = Mountain
 Category = Fairy
 Pokedex = A Clefable uses its wings to skip lightly as if it were flying. Its bouncy step lets it even walk on water. On quiet, moonlit nights, it strolls on lakes.
 Generation = 1
+WildItemCommon = LEPPABERRY
 WildItemUncommon = MOONSTONE
+WildItemRare = COMETSHARD
 #-------------------------------
 [VULPIX]
 Name = Vulpix
@@ -968,6 +976,7 @@ Habitat = Grassland
 Category = Fox
 Pokedex = It can freely control fire, making fiery orbs fly like will-o'-the-wisps. Just before evolution, its six tails grow hot as if on fire.
 Generation = 1
+WildItemCommon = RAWSTBERRY
 WildItemUncommon = CHARCOAL
 Evolution = NINETALES,Item,FIRESTONE
 #-------------------------------
@@ -995,6 +1004,7 @@ Habitat = Grassland
 Category = Fox
 Pokedex = It has long been said that each of the nine tails embody an enchanted power. A long-lived Ninetales will have fur that shines like gold.
 Generation = 1
+WildItemCommon = RAWSTBERRY
 WildItemUncommon = CHARCOAL
 #-------------------------------
 [JIGGLYPUFF]
@@ -1021,6 +1031,7 @@ Habitat = Grassland
 Category = Balloon
 Pokedex = Nothing can avoid falling asleep hearing a Jigglypuff's song. The sound waves of its singing voice match the brain waves of someone in a deep sleep.
 Generation = 1
+WildItemCommon = ORANBERRY
 WildItemUncommon = MOONSTONE
 Evolution = WIGGLYTUFF,Item,MOONSTONE
 #-------------------------------
@@ -1048,6 +1059,7 @@ Habitat = Grassland
 Category = Balloon
 Pokedex = Its fur is the ultimate in luxuriousness. Sleeping alongside a Wigglytuff is simply divine. Its body expands seemingly without end when it inhales.
 Generation = 1
+WildItemCommon = ORANBERRY
 WildItemUncommon = MOONSTONE
 #-------------------------------
 [ZUBAT]
@@ -1212,6 +1224,7 @@ Pokedex = A Paras has parasitic tochukaso mushrooms growing on its back. They gr
 Generation = 1
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = BALMMUSHROOM
 Evolution = PARASECT,Level,24
 #-------------------------------
 [PARASECT]
@@ -1240,6 +1253,7 @@ Pokedex = Parasect are known to infest the roots of large trees en masse and dra
 Generation = 1
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = BALMMUSHROOM
 #-------------------------------
 [VENONAT]
 Name = Venonat
@@ -1293,6 +1307,7 @@ Category = Poison Moth
 Pokedex = Venomoth are nocturnal--they only are active at night. Their favorite prey are insects that gather around streetlights, attracted by the light in the darkness.
 Generation = 1
 WildItemUncommon = SHEDSHELL
+WildItemRare = SILVERPOWDER
 #-------------------------------
 [DIGLETT]
 Name = Diglett
@@ -1374,6 +1389,7 @@ Category = Scratch Cat
 Pokedex = Meowth withdraw their sharp claws into their paws to silently sneak about. For some reason, this Pokémon loves shiny coins that glitter with light.
 Generation = 1
 WildItemUncommon = QUICKCLAW
+WildItemRare = NUGGET
 Evolution = PERSIAN,Level,28
 Evolution = PERRSERKER,None
 #-------------------------------
@@ -1481,6 +1497,7 @@ Category = Pig Monkey
 Pokedex = When it starts shaking and its nasal breathing turns rough, it's a sure sign of anger. However, since this happens instantly, there is no time to flee.
 Generation = 1
 Evolution = PRIMEAPE,Level,28
+WildItemUncommon = PAYAPABERRY
 #-------------------------------
 [PRIMEAPE]
 Name = Primeape
@@ -1507,6 +1524,7 @@ Category = Pig Monkey
 Pokedex = When it becomes furious, its blood circulation becomes more robust, and its muscles are made stronger. But it also becomes much less intelligent.
 Generation = 1
 Evolution = ANNIHILAPE,Counter,20
+WildItemUncommon = PAYAPABERRY
 #-------------------------------
 [GROWLITHE]
 Name = Growlithe
@@ -1534,6 +1552,7 @@ Category = Puppy
 Pokedex = Its superb sense of smell ensures that this Pokémon won't forget any scent, no matter what. It uses its sense of smell to detect the emotions of others.
 Generation = 1
 Evolution = ARCANINE,Item,FIRESTONE
+WildItemCommon = RAWSTBERRY
 #-------------------------------
 [ARCANINE]
 Name = Arcanine
@@ -1559,6 +1578,7 @@ Habitat = Grassland
 Category = Legendary
 Pokedex = This fleet-footed Pokémon is said to run over 6,200 miles in a single day and night. The fire that blazes wildly within its body is its source of power.
 Generation = 1
+WildItemCommon = RAWSTBERRY
 #-------------------------------
 [POLIWAG]
 Name = Poliwag
@@ -1988,6 +2008,7 @@ Category = Rock
 Pokedex = They descend from mountains by tumbling down steep slopes. They are so brutal, they smash aside obstructing trees and huge boulders with thunderous tackles.
 Generation = 1
 WildItemUncommon = EVERSTONE
+WildItemRare = HARDSTONE
 Evolution = GOLEM,Trade
 #-------------------------------
 [GOLEM]
@@ -2015,6 +2036,7 @@ Category = Megaton
 Pokedex = It is said to live in volcanic craters on mountain peaks. Once a year, it sheds its hide and grows larger. The shed hide crumbles and returns to the soil.
 Generation = 1
 WildItemUncommon = EVERSTONE
+WildItemRare = HARDSTONE
 #-------------------------------
 [PONYTA]
 Name = Ponyta
@@ -2042,6 +2064,7 @@ Category = Fire Horse
 Pokedex = A Ponyta is very weak at birth. It can barely stand up. Its legs become stronger as it stumbles and falls while trying to keep up with its parent.
 Generation = 1
 Evolution = RAPIDASH,Level,40
+WildItemUncommon = SHUCABERRY
 #-------------------------------
 [RAPIDASH]
 Name = Rapidash
@@ -2067,6 +2090,7 @@ Habitat = Grassland
 Category = Fire Horse
 Pokedex = It usually canters casually in the fields and plains. But once a Rapidash turns serious, its fiery manes flare and blaze as it gallops its way up to 150 mph.
 Generation = 1
+WildItemUncommon = SHUCABERRY
 #-------------------------------
 [SLOWPOKE]
 Name = Slowpoke
@@ -2094,6 +2118,7 @@ Category = Dopey
 Pokedex = It catches prey by dipping its tail in water at the side of a river. But it often forgets what it is doing and spends whole days just loafing at the water's edge.
 Generation = 1
 WildItemUncommon = LAGGINGTAIL
+WildItemRare = KINGSROCK
 Evolution = SLOWBRO,Level,37
 Evolution = SLOWKING,TradeItem,KINGSROCK
 #-------------------------------
@@ -2176,6 +2201,7 @@ Category = Magnet
 Pokedex = It is actually three Magnemite linked by magnetism. It generates powerful radio waves that raise temperatures by 3.6 degrees F within a 3,300-foot radius.
 Generation = 1
 WildItemUncommon = METALCOAT
+WildItemRare = MAGNET
 Evolution = MAGNEZONE,Item,THUNDERSTONE
 Evolution = MAGNEZONE,LocationFlag,Magnetic
 #-------------------------------
@@ -2287,6 +2313,7 @@ Category = Sea Lion
 Pokedex = Seel hunt for prey in frigid, ice-covered seas. When it needs to breathe, it punches a hole through the ice with the sharply protruding section of its head.
 Generation = 1
 Evolution = DEWGONG,Level,34
+WildItemRare = ASPEARBERRY
 #-------------------------------
 [DEWGONG]
 Name = Dewgong
@@ -2312,6 +2339,7 @@ Habitat = Sea
 Category = Sea Lion
 Pokedex = It loves to snooze on bitterly cold ice. The sight of this Pokémon sleeping on a glacier was mistakenly thought to be a mermaid by a mariner long ago.
 Generation = 1
+WildItemRare = ASPEARBERRY,NEVERMELTICE
 #-------------------------------
 [GRIMER]
 Name = Grimer
@@ -2339,6 +2367,7 @@ Category = Sludge
 Pokedex = Born from polluted sludge in the sea, Grimer's favorite food is anything filthy. They feed on wastewater pumped out from factories.
 Generation = 1
 WildItemUncommon = BLACKSLUDGE
+WildItemRare = NUGGET
 Evolution = MUK,Level,38
 #-------------------------------
 [MUK]
@@ -2366,6 +2395,8 @@ Category = Sludge
 Pokedex = It prefers warm and humid habitats. In the summertime, the toxic substances in its body intensify, making Muk reek like putrid kitchen garbage.
 Generation = 1
 WildItemCommon = BLACKSLUDGE
+WildItemUncommon = NUGGET
+WildItemRare = TOXICORB
 #-------------------------------
 [SHELLDER]
 Name = Shellder
@@ -2473,6 +2504,7 @@ Category = Gas
 Pokedex = If a Haunter beckons you while it is floating in darkness, don't approach it. This Pokémon will try to lick you with its tongue and steal your life away.
 Generation = 1
 Evolution = GENGAR,Trade
+WildItemRare = SPELLTAG
 #-------------------------------
 [GENGAR]
 Name = Gengar
@@ -2497,6 +2529,7 @@ Habitat = Cave
 Category = Shadow
 Pokedex = Deep in the night, your shadow cast by a streetlight may suddenly overtake you. It is actually a Gengar running past you, pretending to be your shadow.
 Generation = 1
+WildItemRare = SPELLTAG
 #-------------------------------
 [ONIX]
 Name = Onix
@@ -2524,6 +2557,7 @@ Category = Rock Snake
 Pokedex = There is a magnet in its brain that prevents an Onix from losing direction while tunneling. As it grows older, its body becomes steadily rounder and smoother.
 Generation = 1
 Evolution = STEELIX,TradeItem,METALCOAT
+WildItemRare = HARDSTONE
 #-------------------------------
 [DROWZEE]
 Name = Drowzee
@@ -2999,6 +3033,8 @@ Category = Egg
 Pokedex = Chansey lay nutritionally excellent eggs every day. The eggs are so delicious, they are eagerly devoured by even those who have lost their appetite.
 Generation = 1
 WildItemCommon = LUCKYPUNCH
+WildItemUncommon = OVALSTONE
+WildItemRare = LUCKYEGG
 Evolution = BLISSEY,Happiness
 #-------------------------------
 [TANGELA]
@@ -3244,6 +3280,7 @@ Category = Barrier
 Pokedex = A Mr. Mime is a master of pantomime. It can convince others that something unseeable actually exists. Once believed, the imaginary object does become real.
 Generation = 1
 Evolution = MRRIME,None
+WildItemUncommon = LEPPABERRY
 #-------------------------------
 [SCYTHER]
 Name = Scyther
@@ -3297,6 +3334,9 @@ Habitat = Urban
 Category = Human Shape
 Pokedex = A Jynx sashays rhythmically as if it were dancing. Its motions are so bouncingly alluring, people seeing it are compelled to shake their hips without noticing.
 Generation = 1
+WildItemCommon = ASPEARBERRY
+WildItemUncommon = ASPEARBERRY
+WildItemRare = ASPEARBERRY
 #-------------------------------
 [ELECTABUZZ]
 Name = Electabuzz
@@ -3349,6 +3389,7 @@ Habitat = Mountain
 Category = Spitfire
 Pokedex = In battle, it blows out intense flames from all over its body to intimidate its foe. These fiery bursts create heat waves that ignite grass and trees.
 Generation = 1
+WildItemCommon = RAWSTBERRY
 WildItemUncommon = MAGMARIZER
 Evolution = MAGMORTAR,TradeItem,MAGMARIZER
 #-------------------------------
@@ -3937,6 +3978,7 @@ Category = Dragon
 Pokedex = A Dragonair stores an enormous amount of energy inside its body. It is said to alter the weather around it by loosing energy from the crystals on its neck and tail.
 Generation = 1
 WildItemUncommon = DRAGONSCALE
+WildItemRare = DRAGONFANG
 Evolution = DRAGONITE,Level,55
 #-------------------------------
 [DRAGONITE]
@@ -3964,6 +4006,7 @@ Category = Dragon
 Pokedex = It can circle the globe in just 16 hours. It is a kindhearted Pokémon that leads lost and foundering ships in a storm to the safety of land.
 Generation = 1
 WildItemUncommon = DRAGONSCALE
+WildItemRare = DRAGONFANG
 #-------------------------------
 [MEWTWO]
 Name = Mewtwo
@@ -4279,6 +4322,7 @@ Category = Scout
 Pokedex = They take turns standing guard when it is time to sleep. The sentry awakens the others if it senses danger. If one gets separated, it turns sleepless with fear.
 Generation = 2
 Evolution = FURRET,Level,15
+WildItemUncommon = ORANBERRY
 #-------------------------------
 [FURRET]
 Name = Furret
@@ -4304,6 +4348,8 @@ Habitat = Grassland
 Category = Long Body
 Pokedex = A Furret has a very slim build. When under attack, it can squirm through narrow spaces and get away. In spite of its short limbs, it is very nimble and fleet.
 Generation = 2
+WildItemCommon = ORANBERRY
+WildItemUncommon = SITRUSBERRY
 #-------------------------------
 [HOOTHOOT]
 Name = Hoothoot
@@ -4512,6 +4558,7 @@ Category = Angler
 Pokedex = When it senses danger, it discharges positive and negative electricity from its two antennae. It lives in depths beyond sunlight's reach.
 Generation = 2
 WildItemUncommon = DEEPSEASCALE
+WildItemRare = YELLOWSHARD
 Evolution = LANTURN,Level,27
 #-------------------------------
 [LANTURN]
@@ -4539,6 +4586,7 @@ Category = Light
 Pokedex = The light-emitting orbs on its back are very bright. They are formed from a part of its dorsal fin. This Pokémon illuminates the inky darkness of deep seas.
 Generation = 2
 WildItemUncommon = DEEPSEASCALE
+WildItemRare = YELLOWSHARD
 #-------------------------------
 [PICHU]
 Name = Pichu
@@ -4566,6 +4614,7 @@ Category = Tiny Mouse
 Pokedex = It is still inept at retaining electricity. When it is startled, it discharges power accidentally. It gets better at holding power as it grows older.
 Generation = 2
 Evolution = PIKACHU,Happiness
+WildItemUncommon = ORANBERRY
 #-------------------------------
 [CLEFFA]
 Name = Cleffa
@@ -4592,7 +4641,9 @@ Habitat = Mountain
 Category = Star Shape
 Pokedex = On nights with many shooting stars, Cleffa can be seen dancing in a ring. They dance until daybreak, when they quench their thirst with the morning dew.
 Generation = 2
+WildItemCommon = LEPPABERRY
 WildItemUncommon = MOONSTONE
+WildItemRare = COMETSHARD
 Evolution = CLEFAIRY,Happiness
 #-------------------------------
 [IGGLYBUFF]
@@ -4621,6 +4672,7 @@ Category = Balloon
 Pokedex = Its soft and pliable body is very bouncy. When it sings continuously with all its might, its body steadily turns a deepening pink color.
 Generation = 2
 Evolution = JIGGLYPUFF,Happiness
+WildItemRare = ORANBERRY
 #-------------------------------
 [TOGEPI]
 Name = Togepi
@@ -5064,6 +5116,7 @@ Category = Seed
 Pokedex = Sunkern try to minimize movement to conserve the nutrients they have stored in their bodies for evolution. They will not eat, subsisting only on morning dew.
 Generation = 2
 Evolution = SUNFLORA,Item,SUNSTONE
+WildItemUncommon = COBABERRY
 #-------------------------------
 [SUNFLORA]
 Name = Sunflora
@@ -5299,6 +5352,7 @@ Category = Screech
 Pokedex = A Misdreavus frightens people with a creepy, sobbing cry. It apparently uses its red spheres to absorb the fear of foes as its nutrition.
 Generation = 2
 Evolution = MISMAGIUS,Item,DUSKSTONE
+WildItemRare = SPELLTAG
 #-------------------------------
 [UNOWN]
 Name = Unown
@@ -5376,6 +5430,7 @@ Category = Long Neck
 Pokedex = A Girafarig is an herbivore--it eats grass and tree shoots. While it is eating, its tail makes chewing and swallowing motions as if it were also eating.
 Generation = 2
 Evolution = FARIGIRAF,HasMove,TWINBEAM
+WildItemUncommon = PERSIMBERRY
 #-------------------------------
 [PINECO]
 Name = Pineco
@@ -5694,6 +5749,7 @@ Habitat = Forest
 Category = Sharp Claw
 Pokedex = A Sneasel scales trees by punching its hooked claws into the bark. It seeks out unguarded nests and steals eggs for food while the parents are away.
 Generation = 2
+WildItemCommon = GRIPCLAW
 WildItemUncommon = QUICKCLAW
 Evolution = WEAVILE,NightHoldItem,RAZORCLAW
 Evolution = SNEASLER,None
@@ -5724,6 +5780,8 @@ Category = Little Bear
 Pokedex = It licks its palms that are sweetened by being soaked in honey. A Teddiursa makes its own honey by blending fruits and pollen collected by Beedrill.
 Generation = 2
 Evolution = URSARING,Level,30
+WildItemUncommon = HONEY
+WildItemRare = ORANBERRY,SITRUSBERRY
 #-------------------------------
 [URSARING]
 Name = Ursaring
@@ -5750,6 +5808,7 @@ Category = Hibernator
 Pokedex = In forests, it is said that there are many streams and towering trees where an Ursaring gathers food. It walks through its forest collecting food every day.
 Generation = 2
 Evolution = URSALUNA,ItemNight,PEATBLOCK
+WildItemRare = ORANBERRY,SITRUSBERRY
 #-------------------------------
 [SLUGMA]
 Name = Slugma
@@ -5829,6 +5888,7 @@ Category = Pig
 Pokedex = It roots for food by rubbing its snout against the ground. Its favorite food is a mushroom that grows under dried grass. It occasionally roots out hot springs.
 Generation = 2
 Evolution = PILOSWINE,Level,33
+WildItemRare = ASPEARBERRY
 #-------------------------------
 [PILOSWINE]
 Name = Piloswine
@@ -5855,6 +5915,7 @@ Category = Swine
 Pokedex = A Piloswine is covered by a thick coat of long hair for enduring freezing cold. It uses its tusks to dig up food that has been buried under ice.
 Generation = 2
 Evolution = MAMOSWINE,HasMove,ANCIENTPOWER
+WildItemRare = ASPEARBERRY,NEVERMELTICE
 #-------------------------------
 [CORSOLA]
 Name = Corsola
@@ -5882,6 +5943,7 @@ Category = Coral
 Pokedex = Corsola live in warm southern seas. If the sea becomes polluted, the beautiful coral stalks become discolored and crumble away in tatters.
 Generation = 2
 WildItemUncommon = LUMINOUSMOSS
+WildItemRare = HARDSTONE,REDSHARD
 Evolution = CURSOLA,None
 #-------------------------------
 [REMORAID]
@@ -6014,6 +6076,7 @@ Category = Armor Bird
 Pokedex = A Pokémon that has a body and wings of steel. People in the past used feathers fallen from Skarmory to make swords and knives.
 Generation = 2
 WildItemUncommon = METALCOAT
+WildItemRare = SHARPBEAK
 #-------------------------------
 [HOUNDOUR]
 Name = Houndour
@@ -6119,6 +6182,7 @@ Category = Long Nose
 Pokedex = Phanpy's big ears serve as broad fans. When it becomes hot, it flaps the ears busily to cool down. Even the young are very strong.
 Generation = 2
 Evolution = DONPHAN,Level,25
+WildItemUncommon = PASSHOBERRY
 #-------------------------------
 [DONPHAN]
 Name = Donphan
@@ -6144,6 +6208,7 @@ Habitat = RoughTerrain
 Category = Armor
 Pokedex = A Donphan is so strong it can easily haul a dump truck. Its hide has toughened to a rock-hard state. An ordinary sort of attack won't even leave a scratch.
 Generation = 2
+WildItemUncommon = PASSHOBERRY
 #-------------------------------
 [PORYGON2]
 Name = Porygon2
@@ -6170,6 +6235,7 @@ Category = Virtual
 Pokedex = It was created by humans using the power of science. It has been given artificial intelligence that enables it to learn new gestures and emotions on its own.
 Generation = 2
 Evolution = PORYGONZ,TradeItem,DUBIOUSDISC
+WildItemRare = UPGRADE
 #-------------------------------
 [STANTLER]
 Name = Stantler
@@ -6302,6 +6368,9 @@ Category = Kiss
 Pokedex = It actively runs about, but also falls often. Whenever it falls, it will check its reflection on a lake's surface to make sure its face hasn't become dirty.
 Generation = 2
 Evolution = JYNX,Level,30
+WildItemCommon = ASPEARBERRY
+WildItemUncommon = ASPEARBERRY
+WildItemRare = ASPEARBERRY
 #-------------------------------
 [ELEKID]
 Name = Elekid
@@ -6356,6 +6425,7 @@ Habitat = Mountain
 Category = Live Coal
 Pokedex = If a Magby is spouting yellow flames from its mouth, it is in good health. When it is fatigued, black smoke will be mixed in with the flames.
 Generation = 2
+WildItemCommon = RAWSTBERRY
 WildItemUncommon = MAGMARIZER
 Evolution = MAGMAR,Level,30
 #-------------------------------
@@ -6914,6 +6984,7 @@ Category = Bite
 Pokedex = It savagely threatens foes with bared fangs. It chases after fleeing targets tenaciously. It turns tail and runs, however, if the foe strikes back.
 Generation = 3
 Evolution = MIGHTYENA,Level,18
+WildItemUncommon = PECHABERRY
 #-------------------------------
 [MIGHTYENA]
 Name = Mightyena
@@ -6939,6 +7010,7 @@ Habitat = Grassland
 Category = Bite
 Pokedex = In the wild, Mightyena live in a pack. They never defy their leader's orders. They defeat foes with perfectly coordinated teamwork.
 Generation = 3
+WildItemUncommon = PECHABERRY
 #-------------------------------
 [ZIGZAGOON]
 Name = Zigzagoon
@@ -7076,6 +7148,7 @@ Category = Butterfly
 Pokedex = Its colorfully patterned wings are its most prominent feature. It flies through flower-covered fields collecting pollen. It attacks ferociously when angered.
 Generation = 3
 WildItemUncommon = SHEDSHELL
+WildItemRare = SILVERPOWDER
 #-------------------------------
 [CASCOON]
 Name = Cascoon
@@ -7127,6 +7200,7 @@ Category = Poison Moth
 Pokedex = It is a nocturnal Pokémon that flies from fields and mountains to the attraction of streetlights at night. It looses highly toxic powder from its wings.
 Generation = 3
 WildItemUncommon = SHEDSHELL
+WildItemRare = SILVERPOWDER
 #-------------------------------
 [LOTAD]
 Name = Lotad
@@ -7316,6 +7390,7 @@ Category = Tiny Swallow
 Pokedex = Although it is small, it is very courageous. It will take on a larger Skarmory on an equal footing. However, its will weakens if it becomes hungry.
 Generation = 3
 Evolution = SWELLOW,Level,22
+WildItemUncommon = CHARTIBERRY
 #-------------------------------
 [SWELLOW]
 Name = Swellow
@@ -7341,6 +7416,7 @@ Habitat = Grassland
 Category = Swallow
 Pokedex = A Swellow dives upon prey from far above. It never misses its targets. It takes to the skies in search of lands with a warm climate.
 Generation = 3
+WildItemUncommon = CHARTIBERRY
 #-------------------------------
 [WINGULL]
 Name = Wingull
@@ -7395,6 +7471,7 @@ Category = Water Bird
 Pokedex = It skims the tops of waves as it flies. When it spots prey, it uses its large beak to scoop up the victim with water. It protects its eggs in its beak.
 Generation = 3
 WildItemCommon = PRETTYFEATHER
+WildItemRare = LUCKYEGG
 #-------------------------------
 [RALTS]
 Name = Ralts
@@ -7500,7 +7577,7 @@ Habitat = WatersEdge
 Category = Pond Skater
 Pokedex = They gather on puddles after evening downpours, gliding across the surface of water as if sliding. It secretes honey with a sweet aroma from its head.
 Generation = 3
-WildItemCommon = HONEY
+WildItemUncommon = HONEY
 Evolution = MASQUERAIN,Level,22
 #-------------------------------
 [MASQUERAIN]
@@ -7556,6 +7633,7 @@ Pokedex = It loves to eat damp, composted soil in forests. If you enter a forest
 Generation = 3
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = KEBIABERRY
 Evolution = BRELOOM,Level,23
 #-------------------------------
 [BRELOOM]
@@ -7584,6 +7662,7 @@ Pokedex = It scatters spores from holes in the cap on its head. It loves warm an
 Generation = 3
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = KEBIABERRY
 #-------------------------------
 [SLAKOTH]
 Name = Slakoth
@@ -7764,6 +7843,7 @@ Category = Whisper
 Pokedex = Its cries equal a jet plane in volume. It inhales through its ear canals. Because of this system, it can cry continually without having to catch its breath.
 Generation = 3
 Evolution = LOUDRED,Level,20
+WildItemUncommon = CHESTOBERRY
 #-------------------------------
 [LOUDRED]
 Name = Loudred
@@ -7790,6 +7870,7 @@ Category = Big Voice
 Pokedex = It positions the round speakers on its head to assail foes with ultrasonic waves at massive volume. It builds power by stomping the ground.
 Generation = 3
 Evolution = EXPLOUD,Level,40
+WildItemUncommon = CHESTOBERRY
 #-------------------------------
 [EXPLOUD]
 Name = Exploud
@@ -7815,6 +7896,7 @@ Habitat = Cave
 Category = Loud Noise
 Pokedex = It has sound-generating organs all over its body. It communicates with others by adjusting the tone and volume of the cries it emits.
 Generation = 3
+WildItemUncommon = CHESTOBERRY
 #-------------------------------
 [MAKUHITA]
 Name = Makuhita
@@ -7922,7 +8004,7 @@ Habitat = Cave
 Category = Compass
 Pokedex = Its body emits a powerful magnetism. It feeds on prey that is pulled in by the force. Its magnetism is stronger in cold seasons.
 Generation = 3
-WildItemUncommon = MAGNET
+WildItemUncommon = MAGNET,HARDSTONE
 Evolution = PROBOPASS,LocationFlag,Magnetic
 Evolution = PROBOPASS,Item,THUNDERSTONE
 #-------------------------------
@@ -7952,6 +8034,8 @@ Category = Kitten
 Pokedex = A Skitty's adorably cute behavior makes it highly popular. In battle, it makes its tail puff out. It threatens foes with a sharp growl.
 Generation = 3
 Evolution = DELCATTY,Item,MOONSTONE
+WildItemCommon = PECHABERRY
+WildItemUncommon = LEPPABERRY
 #-------------------------------
 [DELCATTY]
 Name = Delcatty
@@ -7977,6 +8061,8 @@ Habitat = Forest
 Category = Prim
 Pokedex = Rather than keeping a permanent lair, it habitually seeks comfortable spots and sleeps there. It is nocturnal and becomes active at dusk.
 Generation = 3
+WildItemCommon = PECHABERRY
+WildItemUncommon = LEPPABERRY
 #-------------------------------
 [SABLEYE]
 Name = Sableye
@@ -8030,7 +8116,7 @@ Habitat = Cave
 Category = Deceiver
 Pokedex = Its giant jaws are actually steel horns that transformed. It fools foes into complacency with its adorable gestures, then chomps them with its huge jaws.
 Generation = 3
-WildItemUncommon = IRONBALL
+WildItemUncommon = IRONBALL,OCCABERRY
 #-------------------------------
 [ARON]
 Name = Aron
@@ -8353,6 +8439,7 @@ Category = Thorn
 Pokedex = A Roselia that drinks nutritionally rich springwater blooms with lovely flowers. The fragrance of its flowers has the effect of making its foes careless.
 Generation = 3
 WildItemUncommon = POISONBARB
+WildItemRare = ABSORBBULB
 Evolution = ROSERADE,Item,SHINYSTONE
 #-------------------------------
 [GULPIN]
@@ -8382,6 +8469,7 @@ Pokedex = This Pokémon's stomach fluid can even digest scrap iron. In one gulp,
 Generation = 3
 WildItemCommon = ORANBERRY
 WildItemUncommon = SITRUSBERRY
+WildItemRare = BIGPEARL
 Evolution = SWALOT,Level,26
 #-------------------------------
 [SWALOT]
@@ -8410,6 +8498,7 @@ Pokedex = Its powerful stomach acid is capable of digesting almost anything. The
 Generation = 3
 WildItemCommon = ORANBERRY
 WildItemUncommon = SITRUSBERRY
+WildItemRare = BIGPEARL
 #-------------------------------
 [CARVANHA]
 Name = Carvanha
@@ -8543,6 +8632,9 @@ Category = Numb
 Pokedex = A Numel stores boiling magma in the hump on its back. It is a hardy Pokémon that can transport a 220-pound load. It has served humans at work since long ago.
 Generation = 3
 Evolution = CAMERUPT,Level,33
+WildItemCommon = RAWSTBERRY
+WildItemUncommon = RAWSTBERRY
+WildItemRare = RAWSTBERRY
 #-------------------------------
 [CAMERUPT]
 Name = Camerupt
@@ -8568,6 +8660,9 @@ Habitat = Mountain
 Category = Eruption
 Pokedex = A Pokémon that lives in the crater of a volcano. Every 10 years, the volcanoes on its back erupt violently. Research is under way on the cause of eruption.
 Generation = 3
+WildItemCommon = RAWSTBERRY
+WildItemUncommon = RAWSTBERRY
+WildItemRare = RAWSTBERRY
 #-------------------------------
 [TORKOAL]
 Name = Torkoal
@@ -8622,6 +8717,8 @@ Category = Bounce
 Pokedex = A Pokémon that manipulates psychic power at will. It doesn't stop bouncing even when it is asleep. It loves eating mushrooms that grow underground.
 Generation = 3
 Evolution = GRUMPIG,Level,32
+WildItemCommon = PERSIMBERRY
+WildItemUncommon = TANGABERRY
 #-------------------------------
 [GRUMPIG]
 Name = Grumpig
@@ -8647,6 +8744,8 @@ Habitat = Mountain
 Category = Manipulate
 Pokedex = It stores power in the black pearls on its forehead. When it uses psychic power, it performs an odd dance step. Its style of dancing became hugely popular overseas.
 Generation = 3
+WildItemCommon = PERSIMBERRY
+WildItemUncommon = TANGABERRY
 #-------------------------------
 [SPINDA]
 Name = Spinda
@@ -8673,6 +8772,7 @@ Habitat = Mountain
 Category = Spot Panda
 Pokedex = It is distinguished by a pattern of spots that is always different. Its unsteady, tottering walk has the effect of fouling its foe's aim.
 Generation = 3
+WildItemUncommon = CHESTOBERRY
 #-------------------------------
 [TRAPINCH]
 Name = Trapinch
@@ -8777,6 +8877,7 @@ Category = Cactus
 Pokedex = Cacnea live in deserts with virtually no rainfall. It battles by swinging its thick, spiked arms. Once a year, a yellow flower blooms.
 Generation = 3
 WildItemUncommon = STICKYBARB
+WildItemRare = POISONBARB
 Evolution = CACTURNE,Level,32
 #-------------------------------
 [CACTURNE]
@@ -8804,6 +8905,7 @@ Category = Scarecrow
 Pokedex = After spending thousands of years in harsh deserts, its blood transformed into the same substances as sand. It is nocturnal, so it hunts at night.
 Generation = 3
 WildItemUncommon = STICKYBARB
+WildItemRare = POISONBARB
 #-------------------------------
 [SWABLU]
 Name = Swablu
@@ -8910,6 +9012,7 @@ Category = Fang Snake
 Pokedex = Seviper and Zangoose are eternal rivals. It counters a Zangoose's dazzling agility with its swordlike tail, which also oozes a horrible poison.
 Generation = 3
 WildItemUncommon = SHEDSHELL
+WildItemRare = PERSIMBERRY
 #-------------------------------
 [LUNATONE]
 Name = Lunatone
@@ -8936,6 +9039,7 @@ Pokedex = It becomes very active on the night of a full moon. This Pokémon was 
 Generation = 3
 WildItemCommon = STARDUST
 WildItemUncommon = MOONSTONE
+WildItemRare = COMETSHARD
 #-------------------------------
 [SOLROCK]
 Name = Solrock
@@ -8962,6 +9066,7 @@ Pokedex = Solar energy is the source of this Pokémon's power. On sunny days, gr
 Generation = 3
 WildItemCommon = STARDUST
 WildItemUncommon = SUNSTONE
+WildItemRare = COMETSHARD
 #-------------------------------
 [BARBOACH]
 Name = Barboach
@@ -9331,6 +9436,7 @@ Habitat = Forest
 Category = Color Swap
 Pokedex = A Pokémon that has the ability to alter its body colors to match its surroundings. A Kecleon reverts to its original colors if it is startled.
 Generation = 3
+WildItemUncommon = PERSIMBERRY
 #-------------------------------
 [SHUPPET]
 Name = Shuppet
@@ -9412,6 +9518,7 @@ Category = Requiem
 Pokedex = A glare from its single scarlet eye makes even burly grown-ups freeze in utter fear. It is a nocturnal Pokémon that roams about under the cloak of darkness.
 Generation = 3
 WildItemUncommon = SPELLTAG
+WildItemRare = KASIBBERRY
 Evolution = DUSCLOPS,Level,37
 #-------------------------------
 [DUSCLOPS]
@@ -9439,6 +9546,7 @@ Category = Beckon
 Pokedex = It is thought that its body is hollow with only a spectral ball of fire burning inside. However, no one has been able to confirm this theory as fact.
 Generation = 3
 WildItemUncommon = SPELLTAG
+WildItemRare = KASIBBERRY
 Evolution = DUSKNOIR,TradeItem,REAPERCLOTH
 #-------------------------------
 [TROPIUS]
@@ -9492,6 +9600,7 @@ Category = Wind Chime
 Pokedex = They fly about very actively when the hot season arrives. They communicate among themselves using seven different and distinguishing cries.
 Generation = 3
 WildItemUncommon = CLEANSETAG
+WildItemRare = COLBURBERRY
 #-------------------------------
 [ABSOL]
 Name = Absol
@@ -9518,6 +9627,7 @@ Habitat = Mountain
 Category = Disaster
 Pokedex = It sharply senses even subtle changes in the sky and the land to predict natural disasters. It is a long-lived Pokémon that has a life-span of 100 years.
 Generation = 3
+WildItemRare = LIFEORB
 #-------------------------------
 [WYNAUT]
 Name = Wynaut
@@ -9570,7 +9680,7 @@ Habitat = Cave
 Category = Snow Hat
 Pokedex = They tend to move about in groups of around five Snorunt. In snowy regions, it is said that when they are seen late at night, snowfall will arrive by morning.
 Generation = 3
-WildItemUncommon = SNOWBALL
+WildItemUncommon = SNOWBALL,BABIRIBERRY
 Evolution = GLALIE,Level,42
 Evolution = FROSLASS,ItemFemale,DAWNSTONE
 #-------------------------------
@@ -9598,6 +9708,8 @@ Habitat = Cave
 Category = Face
 Pokedex = A Glalie has the power to instantaneously freeze moisture in the atmosphere. A dazzling cloud of diamondlike ice crystals forms around its body.
 Generation = 3
+WildItemUncommon = BABIRIBERRY
+WildItemRare = NEVERMELTICE
 #-------------------------------
 [SPHEAL]
 Name = Spheal
@@ -9704,6 +9816,7 @@ Pokedex = A Clamperl slams its shell closed on prey to prevent escape. The pearl
 Generation = 3
 WildItemCommon = PEARL
 WildItemUncommon = BIGPEARL
+WildItemRare = BLUESHARD
 Evolution = HUNTAIL,TradeItem,DEEPSEATOOTH
 Evolution = GOREBYSS,TradeItem,DEEPSEASCALE
 #-------------------------------
@@ -9785,6 +9898,7 @@ Category = Longevity
 Pokedex = A Pokémon that was once believed to be extinct. The species has not changed its form for 100 million years. It walks on the seafloor using its pectoral fins.
 Generation = 3
 WildItemUncommon = DEEPSEASCALE
+WildItemRare = GREENSHARD
 #-------------------------------
 [LUVDISC]
 Name = Luvdisc
@@ -9839,6 +9953,7 @@ Category = Rock Head
 Pokedex = Although it is small, this Pokémon is very powerful because its body is a bundle of muscles. It launches head-butts with its ironlike skull.
 Generation = 3
 WildItemUncommon = DRAGONFANG
+WildItemRare = DRAGONSCALE
 Evolution = SHELGON,Level,30
 #-------------------------------
 [SHELGON]
@@ -9866,6 +9981,7 @@ Category = Endurance
 Pokedex = It hardly eats while it awaits evolution. It becomes hardier by enduring hunger. Its shell peels off the instant it begins to evolve.
 Generation = 3
 WildItemUncommon = DRAGONFANG
+WildItemRare = DRAGONSCALE
 Evolution = SALAMENCE,Level,50
 #-------------------------------
 [SALAMENCE]
@@ -9893,6 +10009,7 @@ Category = Dragon
 Pokedex = After many long years, its cellular structure underwent a sudden mutation to grow wings. When angered, it loses all thought and rampages out of control.
 Generation = 3
 WildItemUncommon = DRAGONFANG
+WildItemRare = DRAGONSCALE
 #-------------------------------
 [BELDUM]
 Name = Beldum
@@ -10481,6 +10598,7 @@ Category = Starling
 Pokedex = They flock in great numbers. Though small, they flap their wings with great power.
 Generation = 4
 Evolution = STARAVIA,Level,14
+WildItemUncommon = YACHEBERRY
 #-------------------------------
 [STARAVIA]
 Name = Staravia
@@ -10506,6 +10624,7 @@ Category = Starling
 Pokedex = It flies around forests and fields in search of bug Pokémon. It stays within a huge flock.
 Generation = 4
 Evolution = STARAPTOR,Level,34
+WildItemUncommon = YACHEBERRY
 #-------------------------------
 [STARAPTOR]
 Name = Staraptor
@@ -10530,6 +10649,7 @@ Shape = Winged
 Category = Predator
 Pokedex = It has a savage nature. It will courageously challenge foes that are much larger.
 Generation = 4
+WildItemUncommon = YACHEBERRY
 #-------------------------------
 [BIDOOF]
 Name = Bidoof
@@ -10580,6 +10700,8 @@ Shape = BipedalTail
 Category = Beaver
 Pokedex = It makes its nest by damming streams with bark and mud. It is known as an industrious worker.
 Generation = 4
+WildItemCommon = ORANBERRY
+WildItemUncommon = SITRUSBERRY
 #-------------------------------
 [KRICKETOT]
 Name = Kricketot
@@ -10758,6 +10880,7 @@ Category = Bouquet
 Pokedex = It attracts prey with a sweet aroma, then downs it with thorny whips hidden in its arms.
 Generation = 4
 WildItemUncommon = POISONBARB
+WildItemRare = ABSORBBULB
 #-------------------------------
 [CRANIDOS]
 Name = Cranidos
@@ -10963,7 +11086,7 @@ Shape = MultiBody
 Category = Tiny Bee
 Pokedex = A Pokémon formed by three others. It busily carries sweet floral honey to Vespiquen.
 Generation = 4
-WildItemUncommon = HONEY
+WildItemCommon = HONEY
 Evolution = VESPIQUEN,LevelFemale,21
 #-------------------------------
 [VESPIQUEN]
@@ -11041,6 +11164,7 @@ Category = Sea Weasel
 Pokedex = It has a flotation sac that is like an inflatable collar. It floats on water with its head out.
 Generation = 4
 Evolution = FLOATZEL,Level,26
+WildItemUncommon = WACANBERRY
 #-------------------------------
 [FLOATZEL]
 Name = Floatzel
@@ -11065,6 +11189,7 @@ Shape = Quadruped
 Category = Sea Weasel
 Pokedex = It floats using its well-developed flotation sac. It assists in the rescues of drowning people.
 Generation = 4
+WildItemUncommon = WACANBERRY
 #-------------------------------
 [CHERUBI]
 Name = Cherubi
@@ -11244,6 +11369,7 @@ Shape = HeadArms
 Category = Blimp
 Pokedex = It's drowzy in daytime, but flies off in the evening in big groups. No one knows where they go.
 Generation = 4
+WildItemRare = AIRBALLOON
 #-------------------------------
 [BUNEARY]
 Name = Buneary
@@ -11270,6 +11396,8 @@ Category = Rabbit
 Pokedex = It slams foes by sharply uncoiling its rolled ears. It stings enough to make a grown-up cry in pain.
 Generation = 4
 Evolution = LOPUNNY,Happiness
+WildItemCommon = PECHABERRY
+WildItemUncommon = CHOPLEBERRY
 #-------------------------------
 [LOPUNNY]
 Name = Lopunny
@@ -11294,6 +11422,8 @@ Shape = BipedalTail
 Category = Rabbit
 Pokedex = An extremely cautious Pokémon. It cloaks its body with its fluffy ear fur when it senses danger.
 Generation = 4
+WildItemCommon = PECHABERRY
+WildItemUncommon = CHOPLEBERRY
 #-------------------------------
 [MISMAGIUS]
 Name = Mismagius
@@ -11367,6 +11497,7 @@ Category = Catty
 Pokedex = It claws if displeased and purrs when affectionate. Its fickleness is very popular among some.
 Generation = 4
 Evolution = PURUGLY,Level,38
+WildItemUncommon = CHERIBERRY
 #-------------------------------
 [PURUGLY]
 Name = Purugly
@@ -11391,6 +11522,7 @@ Shape = Quadruped
 Category = Tiger Cat
 Pokedex = It is a brazen brute that barges its way into another Pokémon's nest and claims it as its own.
 Generation = 4
+WildItemUncommon = CHERIBERRY
 #-------------------------------
 [CHINGLING]
 Name = Chingling
@@ -11416,6 +11548,7 @@ Category = Bell
 Pokedex = It emits cries by agitating an orb at the back of its throat. It moves with flouncing hops.
 Generation = 4
 WildItemUncommon = CLEANSETAG
+WildItemRare = COLBURBERRY
 Evolution = CHIMECHO,HappinessNight
 #-------------------------------
 [STUNKY]
@@ -11443,6 +11576,7 @@ Category = Skunk
 Pokedex = It protects itself by spraying a noxious fluid from its rear. The stench lingers for 24 hours.
 Generation = 4
 Evolution = SKUNTANK,Level,34
+WildItemUncommon = PECHABERRY
 #-------------------------------
 [SKUNTANK]
 Name = Skuntank
@@ -11467,6 +11601,7 @@ Shape = Quadruped
 Category = Skunk
 Pokedex = It sprays a vile-smelling fluid from the tip of its tail to attack. Its range is over 160 feet.
 Generation = 4
+WildItemUncommon = PECHABERRY
 #-------------------------------
 [BRONZOR]
 Name = Bronzor
@@ -11571,6 +11706,7 @@ Category = Mime
 Pokedex = It habitually mimics foes. Once mimicked, the foe cannot take its eyes off this Pokémon.
 Generation = 4
 Evolution = MRMIME,HasMove,MIMIC
+WildItemUncommon = LEPPABERRY
 #-------------------------------
 [HAPPINY]
 Name = Happiny
@@ -11597,6 +11733,7 @@ Category = Playhouse
 Pokedex = It loves round white things. It carries an egg-shaped rock in imitation of Chansey.
 Generation = 4
 WildItemCommon = OVALSTONE
+WildItemRare = LUCKYPUNCH
 Evolution = CHANSEY,DayHoldItem,OVALSTONE
 #-------------------------------
 [CHATOT]
@@ -11649,6 +11786,7 @@ Shape = HeadBase
 Category = Forbidden
 Pokedex = A Pokémon that was formed by 108 spirits. It is bound to a fissure in an odd keystone.
 Generation = 4
+WildItemRare = SMOKEBALL
 #-------------------------------
 [GIBLE]
 Name = Gible
@@ -11675,6 +11813,7 @@ Category = Land Shark
 Pokedex = It nests in small, horizontal holes in cave walls. It pounces to catch prey that stray too close.
 Generation = 4
 Evolution = GABITE,Level,24
+WildItemUncommon = HABANBERRY
 #-------------------------------
 [GABITE]
 Name = Gabite
@@ -11700,6 +11839,7 @@ Category = Cave
 Pokedex = There is a long-held belief that medicine made from its scales will heal even incurable illnesses.
 Generation = 4
 Evolution = GARCHOMP,Level,48
+WildItemUncommon = HABANBERRY
 #-------------------------------
 [GARCHOMP]
 Name = Garchomp
@@ -11724,6 +11864,7 @@ Shape = BipedalTail
 Category = Mach
 Pokedex = When it folds up its body and extends its wings, it looks like a jet plane. It flies at sonic speed.
 Generation = 4
+WildItemUncommon = HABANBERRY
 #-------------------------------
 [MUNCHLAX]
 Name = Munchlax
@@ -12007,6 +12148,7 @@ Category = Wing Fish
 Pokedex = After long exposure to sunlight, the patterns on its tail fins shine vividly when darkness arrives.
 Generation = 4
 Evolution = LUMINEON,Level,31
+WildItemUncommon = RINDOBERRY
 #-------------------------------
 [LUMINEON]
 Name = Lumineon
@@ -12031,6 +12173,7 @@ Shape = Finned
 Category = Neon
 Pokedex = It lives on the deep-sea floor. It attracts prey by flashing the patterns on its four tail fins.
 Generation = 4
+WildItemUncommon = RINDOBERRY
 #-------------------------------
 [MANTYKE]
 Name = Mantyke
@@ -12133,6 +12276,7 @@ Shape = BipedalTail
 Category = Sharp Claw
 Pokedex = They live in cold regions, forming groups of four or five that hunt prey with impressive coordination.
 Generation = 4
+WildItemCommon = GRIPCLAW
 WildItemUncommon = QUICKCLAW
 #-------------------------------
 [MAGNEZONE]
@@ -12499,7 +12643,7 @@ Shape = MultiBody
 Category = Compass
 Pokedex = It exudes strong magnetism from all over. It controls three small units called Mini-Noses.
 Generation = 4
-WildItemUncommon = MAGNET
+WildItemUncommon = MAGNET,HARDSTONE
 #-------------------------------
 [DUSKNOIR]
 Name = Dusknoir
@@ -12525,6 +12669,7 @@ Category = Gripper
 Pokedex = The antenna on its head captures radio waves from the world of spirits that command it to take people there.
 Generation = 4
 WildItemUncommon = SPELLTAG
+WildItemRare = KASIBBERRY
 #-------------------------------
 [FROSLASS]
 Name = Froslass
@@ -12549,6 +12694,7 @@ Shape = HeadArms
 Category = Snow Land
 Pokedex = It freezes foes with an icy breath nearly -60 degrees F. What seems to be its body is actually hollow.
 Generation = 4
+WildItemUncommon = BABIRIBERRY
 #-------------------------------
 [ROTOM]
 Name = Rotom
@@ -13370,6 +13516,8 @@ Category = Grass Monkey
 Pokedex = It shares the leaf on its head with weary-looking Pokémon. These leaves are known to relieve stress.
 Generation = 5
 Evolution = SIMISAGE,Item,LEAFSTONE
+WildItemCommon = ORANBERRY
+WildItemUncommon = OCCABERRY
 #-------------------------------
 [SIMISAGE]
 Name = Simisage
@@ -13394,6 +13542,8 @@ Shape = BipedalTail
 Category = Thorn Monkey
 Pokedex = Ill tempered, it fights by swinging its barbed tail around wildly. The leaf growing on its head is very bitter.
 Generation = 5
+WildItemCommon = ORANBERRY
+WildItemUncommon = OCCABERRY
 #-------------------------------
 [PANSEAR]
 Name = Pansear
@@ -13420,6 +13570,8 @@ Category = High Temp
 Pokedex = This Pokémon lives in caves in volcanoes. The fire within the tuft on its head can reach 600º F.
 Generation = 5
 Evolution = SIMISEAR,Item,FIRESTONE
+WildItemCommon = ORANBERRY
+WildItemUncommon = PASSHOBERRY
 #-------------------------------
 [SIMISEAR]
 Name = Simisear
@@ -13444,6 +13596,8 @@ Shape = BipedalTail
 Category = Ember
 Pokedex = A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.
 Generation = 5
+WildItemCommon = ORANBERRY
+WildItemUncommon = PASSHOBERRY
 #-------------------------------
 [PANPOUR]
 Name = Panpour
@@ -13470,6 +13624,8 @@ Category = Spray
 Pokedex = It does not thrive in dry environments. It keeps itself damp by shooting water stored in its head tuft from its tail.
 Generation = 5
 Evolution = SIMIPOUR,Item,WATERSTONE
+WildItemCommon = ORANBERRY
+WildItemUncommon = RINDOBERRY
 #-------------------------------
 [SIMIPOUR]
 Name = Simipour
@@ -13494,6 +13650,8 @@ Shape = BipedalTail
 Category = Geyser
 Pokedex = The high-pressure water expelled from its tail is so powerful, it can destroy a concrete wall.
 Generation = 5
+WildItemCommon = ORANBERRY
+WildItemUncommon = RINDOBERRY
 #-------------------------------
 [MUNNA]
 Name = Munna
@@ -13645,6 +13803,7 @@ Category = Electrified
 Pokedex = When thunderclouds cover the sky, it will appear. It can catch lightning with its mane and store the electricity.
 Generation = 5
 Evolution = ZEBSTRIKA,Level,27
+WildItemRare = CHERIBERRY
 #-------------------------------
 [ZEBSTRIKA]
 Name = Zebstrika
@@ -13669,6 +13828,7 @@ Shape = Quadruped
 Category = Thunderbolt
 Pokedex = This ill-tempered Pokémon is dangerous because when it's angry, it shoots lightning from its mane in all directions.
 Generation = 5
+WildItemRare = CHERIBERRY
 #-------------------------------
 [ROGGENROLA]
 Name = Roggenrola
@@ -13978,6 +14138,7 @@ Category = Tadpole
 Pokedex = By vibrating its cheeks, it emits sound waves imperceptible to humans. It uses the rhythm of these sounds to talk.
 Generation = 5
 Evolution = PALPITOAD,Level,25
+WildItemCommon = PERSIMBERRY,PECHABERRY
 #-------------------------------
 [PALPITOAD]
 Name = Palpitoad
@@ -14003,6 +14164,7 @@ Category = Vibration
 Pokedex = It lives in the water and on land. It uses its long, sticky tongue to capture prey.
 Generation = 5
 Evolution = SEISMITOAD,Level,36
+WildItemCommon = PERSIMBERRY,PECHABERRY
 #-------------------------------
 [SEISMITOAD]
 Name = Seismitoad
@@ -14027,6 +14189,7 @@ Shape = Bipedal
 Category = Vibration
 Pokedex = It increases the power of its punches by vibrating the bumps on its fists. It can turn a boulder to rubble with one punch.
 Generation = 5
+WildItemCommon = PERSIMBERRY,PECHABERRY
 #-------------------------------
 [THROH]
 Name = Throh
@@ -14052,6 +14215,7 @@ Category = Judo
 Pokedex = When they encounter foes bigger than themselves, they try to throw them. They always travel in packs of five.
 Generation = 5
 WildItemUncommon = BLACKBELT
+WildItemRare = EXPERTBELT
 #-------------------------------
 [SAWK]
 Name = Sawk
@@ -14077,6 +14241,7 @@ Category = Karate
 Pokedex = Tying their belts gets them pumped and makes their punches more destructive. Disturbing their training angers them.
 Generation = 5
 WildItemUncommon = BLACKBELT
+WildItemRare = EXPERTBELT
 #-------------------------------
 [SEWADDLE]
 Name = Sewaddle
@@ -14180,6 +14345,7 @@ Shape = Insectoid
 Category = Centipede
 Pokedex = It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggresive.
 Generation = 5
+WildItemCommon = PECHABERRY
 WildItemUncommon = POISONBARB
 Evolution = WHIRLIPEDE,Level,22
 #-------------------------------
@@ -14206,6 +14372,7 @@ Shape = Head
 Category = Curlipede
 Pokedex = It is usually motionless, but when attacked, it rotates at high speed and then crashes into its opponent.
 Generation = 5
+WildItemCommon = PECHABERRY
 WildItemUncommon = POISONBARB
 Evolution = SCOLIPEDE,Level,30
 #-------------------------------
@@ -14232,6 +14399,7 @@ Shape = Insectoid
 Category = Megapede
 Pokedex = Highly aggressive, it uses the claws near its neck to dig into its opponents and poison them.
 Generation = 5
+WildItemCommon = PECHABERRY
 WildItemUncommon = POISONBARB
 #-------------------------------
 [COTTONEE]
@@ -14470,6 +14638,7 @@ Category = Zen Charm
 Pokedex = Darumaka's droppings are hot, so people used to put them in their clothes to keep themselves warm.
 Generation = 5
 Evolution = DARMANITAN,Level,35
+WildItemUncommon = RAWSTBERRY
 #-------------------------------
 [DARMANITAN]
 Name = Darmanitan
@@ -14495,6 +14664,7 @@ Shape = Quadruped
 Category = Blazing
 Pokedex = When weakened in battle, it transforms into a stone statue. Then it sharpens its mind and fights on mentally.
 Generation = 5
+WildItemRare = RAWSTBERRY
 #-------------------------------
 [MARACTUS]
 Name = Maractus
@@ -14547,6 +14717,7 @@ Category = Rock Inn
 Pokedex = It makes a hole in a suitable rock. If that rock breaks, the Pokémon remains agitated until it locates a replacement.
 Generation = 5
 WildItemUncommon = HARDSTONE
+WildItemRare = RAREBONE
 Evolution = CRUSTLE,Level,34
 #-------------------------------
 [CRUSTLE]
@@ -14573,6 +14744,7 @@ Category = Stone Home
 Pokedex = It possesses legs of enormous strength, enabling it to carry heavy slabs for many days, even when crossing arid land.
 Generation = 5
 WildItemUncommon = HARDSTONE
+WildItemRare = RAREBONE
 #-------------------------------
 [SCRAGGY]
 Name = Scraggy
@@ -14824,7 +14996,8 @@ Shape = Bipedal
 Category = Trash Bag
 Pokedex = The combination of garbage bags and industrial waste caused the chemical reaction that crated this Pokémon.
 Generation = 5
-WildItemUncommon = SILKSCARF
+WildItemUncommon = SILKSCARF,BLACKSLUDGE
+WildItemRare = NUGGET
 Evolution = GARBODOR,Level,36
 #-------------------------------
 [GARBODOR]
@@ -14850,8 +15023,9 @@ Shape = Bipedal
 Category = Trash Heap
 Pokedex = They absorb garbage and make it part of their bodies. They shoot a poisonous liquid from their right-hand fingertips.
 Generation = 5
-WildItemCommon = SILKSCARF
-WildItemUncommon = BLACKSLUDGE
+WildItemCommon = SILKSCARF,BLACKSLUDGE
+WildItemUncommon = BLACKSLUDGE,NUGGET
+WildItemRare = BIGNUGGET
 #-------------------------------
 [ZORUA]
 Name = Zorua
@@ -14926,6 +15100,7 @@ Category = Chinchilla
 Pokedex = These Pokémon prefer a tidy habitat. They are always sweeping and dusting, using their tails as brooms.
 Generation = 5
 Evolution = CINCCINO,Item,SHINYSTONE
+WildItemCommon = CHESTOBERRY
 #-------------------------------
 [CINCCINO]
 Name = Cinccino
@@ -14950,6 +15125,7 @@ Shape = Quadruped
 Category = Scarf
 Pokedex = Their white fur feels amazing to touch. Their fur repels dust and prevents static electricity from building up.
 Generation = 5
+WildItemCommon = CHESTOBERRY
 #-------------------------------
 [GOTHITA]
 Name = Gothita
@@ -14976,6 +15152,7 @@ Category = Fixation
 Pokedex = They intently observe both Trainers and Pokémon. Apparently, they are looking at something that only Gothita can see.
 Generation = 5
 Evolution = GOTHORITA,Level,32
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [GOTHORITA]
 Name = Gothorita
@@ -15001,6 +15178,7 @@ Category = Manipulate
 Pokedex = Starlight is the source of their power. At night, they mark star positions by using psychic power to float stones.
 Generation = 5
 Evolution = GOTHITELLE,Level,41
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [GOTHITELLE]
 Name = Gothitelle
@@ -15025,6 +15203,7 @@ Shape = Bipedal
 Category = Astral Body
 Pokedex = They can predict the future from the placement and movement of the stars. They can see Trainers' life spans.
 Generation = 5
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [SOLOSIS]
 Name = Solosis
@@ -15051,6 +15230,7 @@ Category = Cell
 Pokedex = Because their bodies are enveloped in a special liquid, they can survive in any environment.
 Generation = 5
 Evolution = DUOSION,Level,32
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [DUOSION]
 Name = Duosion
@@ -15076,6 +15256,7 @@ Category = Mitosis
 Pokedex = When their brains, now divided in two, are thinking the same thoughts, these Pokémon exhibit their maximum power.
 Generation = 5
 Evolution = REUNICLUS,Level,41
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [REUNICLUS]
 Name = Reuniclus
@@ -15100,6 +15281,7 @@ Shape = HeadArms
 Category = Multiplying
 Pokedex = These remarkably intelligent Pokémon fight by controlling arms that can grip with rock-crushing power.
 Generation = 5
+WildItemCommon = PERSIMBERRY
 #-------------------------------
 [DUCKLETT]
 Name = Ducklett
@@ -15305,6 +15487,7 @@ Shape = Quadruped
 Category = Sky Squirrel
 Pokedex = They live on treetops and glide using the inside of a cape-like membrane while discharging electricity.
 Generation = 5
+WildItemCommon = CHERIBERRY
 #-------------------------------
 [KARRABLAST]
 Name = Karrablast
@@ -15382,6 +15565,7 @@ Pokedex = For some reason, this Pokémon resembles a Poké Ball. They release po
 Generation = 5
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = BALMMUSHROOM
 Evolution = AMOONGUSS,Level,39
 #-------------------------------
 [AMOONGUSS]
@@ -15409,6 +15593,7 @@ Pokedex = They show off their Poké Ball caps to lure prey, but very few Pokémo
 Generation = 5
 WildItemCommon = TINYMUSHROOM
 WildItemUncommon = BIGMUSHROOM
+WildItemRare = BALMMUSHROOM
 #-------------------------------
 [FRILLISH]
 Name = Frillish
@@ -15956,6 +16141,7 @@ Category = Chill
 Pokedex = Its nose is always running. It sniffs the snot back up because the mucus provides the raw material for its moves.
 Generation = 5
 Evolution = BEARTIC,Level,37
+WildItemCommon = ASPEARBERRY
 #-------------------------------
 [BEARTIC]
 Name = Beartic
@@ -15980,6 +16166,7 @@ Shape = Quadruped
 Category = Freezing
 Pokedex = It freezes its breath to create fangs and claws of ice to fight with. Cold northern areas are its habitat.
 Generation = 5
+WildItemCommon = ASPEARBERRY
 #-------------------------------
 [CRYOGONAL]
 Name = Cryogonal
@@ -16410,6 +16597,7 @@ Shape = BipedalTail
 Category = Anteater
 Pokedex = Using their very hot, flame-covered tongues, they burn through Durant's steel bodies and consume their insides.
 Generation = 5
+WildItemRare = FLAMEORB
 #-------------------------------
 [DURANT]
 Name = Durant
@@ -18916,7 +19104,7 @@ Shape = Winged
 Category = Woodpecker
 Pokedex = It pecks at trees with its hard beak. You can get some idea of its mood or condition from the rhythm of its pecking.
 Generation = 7
-WildItemUncommon = ORANBERRY
+WildItemCommon = ORANBERRY
 Evolution = TRUMBEAK,Level,14
 #-------------------------------
 [TRUMBEAK]
@@ -18968,6 +19156,7 @@ Shape = Winged
 Category = Cannon
 Pokedex = They smack beaks with others of their kind to communicate. The strength and number of hits tell each other how they feel.
 Generation = 7
+WildItemCommon = SITRUSBERRY
 WildItemUncommon = RAWSTBERRY
 #-------------------------------
 [YUNGOOS]
@@ -19174,7 +19363,8 @@ Category = Dancing
 Pokedex = It beats its wings together to create fire. As it moves in the steps of its beautiful dance, it bathes opponents in intense flames.
 Generation = 7
 Flags = InheritFormFromMother
-WildItemUncommon = HONEY
+WildItemUncommon = REDNECTAR
+WildItemRare = HONEY
 #-------------------------------
 [CUTIEFLY]
 Name = Cutiefly
@@ -19200,7 +19390,7 @@ Shape = Insectoid
 Category = Bee Fly
 Pokedex = It feeds on the nectar and pollen of flowers. Because it's able to sense auras, it can identify which flowers are about to bloom.
 Generation = 7
-WildItemUncommon = HONEY
+WildItemCommon = HONEY
 Evolution = RIBOMBEE,Level,25
 #-------------------------------
 [RIBOMBEE]
@@ -21134,6 +21324,7 @@ Category = Cheeky
 Pokedex = It eats berries nonstop—a habit that has made it more resilient than it looks. It'll show up on farms, searching for yet more berries.
 Generation = 8
 WildItemUncommon = ORANBERRY
+WildItemRare = LEPPABERRY
 Evolution = GREEDENT,Level,24
 #-------------------------------
 [GREEDENT]
@@ -21160,6 +21351,7 @@ Category = Greedy
 Pokedex = It stashes berries in its tail - so many berries that they fall out constantly. But this Pokémon is a bit slow-witted, so it doesn't notice the loss.
 Generation = 8
 WildItemUncommon = SITRUSBERRY
+WildItemRare = LEPPABERRY
 #-------------------------------
 [ROOKIDEE]
 Name = Rookidee

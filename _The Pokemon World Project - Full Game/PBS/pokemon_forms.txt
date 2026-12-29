@@ -83,7 +83,7 @@ Color = Black
 Pokedex = With its incisors, it gnaws through doors and infiltrates people's homes. Then, with a twitch of its whiskers, it steals whatever food it finds.
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
-WildItemUncommon = PECHABERRY
+WildItemRare = PECHABERRY
 Evolution = RATICATE,LevelNight,20
 #-------------------------------
 [RATICATE,1]
@@ -98,7 +98,7 @@ Color = Black
 Pokedex = It forms a group of Rattata, which it assumes command of. Each group has its own territory, and disputes over food happen often.
 Generation = 7
 Flags = InheritFormWithEverstone
-WildItemUncommon = PECHABERRY
+WildItemRare = PECHABERRY
 #-------------------------------
 [RAICHU,1]
 FormName = Alolan
@@ -154,6 +154,7 @@ Pokedex = The skin on its back is as hard as steel. Predators go after its soft 
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
 Evolution = SANDSLASH,Item,ICESTONE
+WildItemUncommon = GRIPCLAW
 #-------------------------------
 [SANDSLASH,1]
 FormName = Alolan
@@ -169,6 +170,7 @@ Color = Blue
 Pokedex = It runs across snow-covered plains at high speeds. It developed thick, sharp claws to plow through the snow.
 Generation = 7
 Flags = InheritFormWithEverstone
+WildItemUncommon = GRIPCLAW
 #-------------------------------
 [CLEFABLE,1]
 FormName = Mega Clefable
@@ -225,6 +227,7 @@ Weight = 1.0
 Pokedex = Its head sports an altered form of whiskers made of metal. When in communication with its comrades, its whiskers wobble to and fro.
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
+WildItemUncommon = SOFTSAND
 #-------------------------------
 [DUGTRIO,1]
 FormName = Alolan
@@ -238,6 +241,7 @@ Weight = 66.6
 Pokedex = Its shining gold hair provides it with protection. It's reputed that keeping any of its fallen hairs will bring bad luck.
 Generation = 7
 Flags = InheritFormWithEverstone
+WildItemUncommon = SOFTSAND
 #-------------------------------
 [MEOWTH,1]
 FormName = Alolan
@@ -252,6 +256,7 @@ Pokedex = It's impulsive, selfish, and fickle. It's very popular with some Train
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
 Evolution = PERSIAN,Happiness
+WildItemUncommon = QUICKCLAW
 #-------------------------------
 [MEOWTH,2]
 FormName = Galarian
@@ -268,6 +273,7 @@ Pokedex = Living with a savage, seafaring people has toughened this Pokémon's b
 Generation = 8
 Flags = EggInRegion_2,InheritFormWithEverstone
 Evolution = PERRSERKER,Level,28
+WildItemUncommon = QUICKCLAW
 #-------------------------------
 [PERSIAN,1]
 FormName = Alolan
@@ -283,6 +289,7 @@ Color = Blue
 Pokedex = Its round face is a symbol of wealth. Persian that have bigger, plumper faces are considered more beautiful.
 Generation = 7
 Flags = InheritFormWithEverstone
+WildItemUncommon = QUICKCLAW
 #-------------------------------
 [GROWLITHE,1]
 FormName = Hisuian
@@ -348,7 +355,7 @@ Color = Gray
 Pokedex = Geodude compete against each other with headbutts. The iron sand on their heads will stick to whichever one has stronger magnetism.
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
-WildItemUncommon = CELLBATTERY
+WildItemRare = CELLBATTERY
 #-------------------------------
 [GRAVELER,1]
 FormName = Alolan
@@ -362,7 +369,7 @@ Color = Gray
 Pokedex = They eat rocks and often get into a scrap over them. The shock of Graveler smashing together causes a flash of light and a booming noise.
 Generation = 7
 Flags = InheritFormWithEverstone
-WildItemUncommon = CELLBATTERY
+WildItemRare = CELLBATTERY
 #-------------------------------
 [GOLEM,1]
 FormName = Alolan
@@ -377,7 +384,7 @@ Color = Gray
 Pokedex = It fires rocks charged with electricity. Even if the rock isn't fired that accurately, just grazing an opponent will cause numbness and fainting.
 Generation = 7
 Flags = InheritFormWithEverstone
-WildItemCommon = CELLBATTERY
+WildItemRare = CELLBATTERY
 #-------------------------------
 [PONYTA,1]
 FormName = Galarian
@@ -419,6 +426,7 @@ Generation = 8
 Flags = EggInRegion_2,InheritFormWithEverstone
 Evolution = SLOWBRO,Item,GALARICACUFF
 Evolution = SLOWKING,Item,GALARICAWREATH
+WildItemUncommon = LAGGINGTAIL
 #-------------------------------
 [SLOWBRO,1]
 FormName = Galarian
@@ -458,7 +466,7 @@ Weight = 42.0
 Pokedex = The stalks of leeks are thicker and longer in the Galar region. Farfetch'd that adapted to these stalks took on a unique form.
 Generation = 8
 Flags = EggInRegion_2,InheritFormWithEverstone
-WildItemCommon = LEEK
+WildItemRare = LEEK
 Evolution = SIRFETCHD,AfterBattleCounter,3
 #-------------------------------
 [GRIMER,1]
@@ -475,6 +483,7 @@ Color = Green
 Pokedex = A Grimer, which had been brought in to solve a problem with garbage, developed over time into this form.
 Generation = 7
 Flags = EggInRegion_1,InheritFormWithEverstone
+WildItemRare = BLACKSLUDGE
 #-------------------------------
 [MUK,1]
 FormName = Alolan
@@ -489,6 +498,7 @@ Color = Green
 Pokedex = The garbage it eats causes continuous chemical changes in its body, which produce its exceedingly vivid coloration.
 Generation = 7
 Flags = InheritFormWithEverstone
+WildItemRare = BLACKSLUDGE
 #-------------------------------
 [GENGAR,1]
 FormName = Mega Gengar
@@ -540,6 +550,7 @@ Generation = 7
 [CUBONE,1]
 Generation = 7
 Evolution = MAROWAK,LevelNight,28
+WildItemUncommon = THICKCLUB
 #-------------------------------
 [MAROWAK,1]
 FormName = Alolan
@@ -552,6 +563,7 @@ Weight = 34.0
 Color = Purple
 Pokedex = Its custom is to mourn its lost companions. Mounds of dirt by the side of the road mark the graves of the Marowak.
 Generation = 7
+WildItemUncommon = THICKCLUB
 #-------------------------------
 [WEEZING,1]
 FormName = Galarian
@@ -564,7 +576,7 @@ Weight = 16.0
 Color = Gray
 Pokedex = This Pokémon consumes particles that contaminate the air. Instead of leaving droppings, it expels clean air.
 Generation = 8
-WildItemUncommon = MISTYSEED
+WildItemRare = MISTYSEED
 #-------------------------------
 [KANGASKHAN,1]
 FormName = Mega Kangaskhan
@@ -991,6 +1003,7 @@ Pokedex = Its sturdy, curved claws are ideal for traversing precipitous cliffs. 
 Generation = 8
 Flags = EggInRegion_3,InheritFormWithEverStone
 Evolution = SNEASLER,DayHoldItem,RAZORCLAW
+WildItemUncommon = QUICKCLAW
 #-------------------------------
 [CORSOLA,1]
 FormName = Galarian
@@ -1007,6 +1020,7 @@ Pokedex = Sudden climate change wiped out this ancient kind of Corsola. This Pok
 Generation = 8
 Flags = EggInRegion_2,InheritFormWithEverstone
 Evolution = CURSOLA,Level,38
+WildItemUncommon = LUMINOUSMOSS
 #-------------------------------
 [SKARMORY,1]
 FormName = Mega Skarmory
@@ -2558,18 +2572,24 @@ FormName = Pom-Pom Style
 Types = ELECTRIC,FLYING
 Color = Yellow
 Pokedex = It creates an electric charge by rubbing its feathers together. It dances over to its enemies and delivers shocking electrical punches.
+WildItemUncommon = YELLOWNECTAR
+WildItemRare = HONEY
 #-------------------------------
 [ORICORIO,2]
 FormName = Pa'u Style
 Types = PSYCHIC,FLYING
 Color = Pink
 Pokedex = This Oricorio relaxes by swaying gently. This increases its psychic energy, which it then fires at its enemies.
+WildItemUncommon = PINKNECTAR
+WildItemRare = HONEY
 #-------------------------------
 [ORICORIO,3]
 FormName = Sensu Style
 Types = GHOST,FLYING
 Color = Purple
 Pokedex = It summons the dead with its dreamy dancing. From their malice, it draws power with which to curse its enemies.
+WildItemUncommon = PURPLENECTAR
+WildItemRare = HONEY
 #-------------------------------
 [ROCKRUFF,2]
 Abilities = OWNTEMPO
@@ -2702,6 +2722,8 @@ Weight = 0.3
 Color = Red
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = HARDSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,8]
 FormName = Orange Core
@@ -2712,6 +2734,8 @@ Weight = 0.3
 Color = Red
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = HARDSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,9]
 FormName = Yellow Core
@@ -2722,6 +2746,8 @@ Weight = 0.3
 Color = Yellow
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = FLOATSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,10]
 FormName = Green Core
@@ -2732,6 +2758,8 @@ Weight = 0.3
 Color = Green
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = FLOATSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,11]
 FormName = Blue Core
@@ -2742,6 +2770,8 @@ Weight = 0.3
 Color = Blue
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = HARDSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,12]
 FormName = Indigo Core
@@ -2752,6 +2782,8 @@ Weight = 0.3
 Color = Blue
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = HARDSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MINIOR,13]
 FormName = Violet Core
@@ -2762,6 +2794,8 @@ Weight = 0.3
 Color = Purple
 Pokedex = If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Flags = InheritFormFromMother
+WildItemCommon = FLOATSTONE
+WildItemUncommon = STARPIECE
 #-------------------------------
 [MIMIKYU,1]
 FormName = Busted Form
