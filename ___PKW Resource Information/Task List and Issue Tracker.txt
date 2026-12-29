@@ -5,7 +5,6 @@ Core Systems
 - TM black market event is hardcoded to not allow numbers above 360 (how to make dynamic based on number of TM items in game?)
 	- Add ability to trade in duplicate TMs to black market for credit
 - Trainer lose text needs new line characters - how to implement?
-- Pokemon Wild Held Item PBS needs completion
 - Full sound effect pass is required
 KANTO
 - Gamefreak diploma NPC is currently hard coded instead of calling for each number of species in a dex dynamically
