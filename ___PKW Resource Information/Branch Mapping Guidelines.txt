@@ -26,7 +26,7 @@ If you want to edit:
 - Scripts
 - Plugins
 - Tilesets (including autotiles)
-- Other, 'global' PBS files (such as moves or metadata)
+- Other, 'global' PBS files (such as trainers, regional dexes, moves, or metadata)
 - Any other 'global' data or assets
 
 Then you MUST perform these changes within the System Data project, and ensure that your changes are properly copied to Full Game AND other region projects.

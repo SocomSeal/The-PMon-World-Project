@@ -2,9 +2,7 @@ Core Systems
 - Add 'error handling' scripts for the regional storage merge functions. Currently, there is no way to proceed if a player (somehow) has a full storage when these are triggered
 - Dynamax and tera plugin settings (verify these are correct) (Removed from main resource for now, will return in gen 8/9)
 	- Plugin settings for dynamax and terastal - switches (need 6 total, yikes) (put them in regions?)
-- Update Follower plugin to include gen 9 data (low prio, fix in v22?) (removed from main resource)
-- You can't do trade evolutions where you need to trade a mon for a mon, such as karablast (fixed in v22?)
-- TM black market event is hardcoded to not allow numbers above 360 (how to make dynamic?)
+- TM black market event is hardcoded to not allow numbers above 360 (how to make dynamic based on number of TM items in game?)
 	- Add ability to trade in duplicate TMs to black market for credit
 - Trainer lose text needs new line characters - how to implement?
 - Pokemon Wild Held Item PBS needs completion
