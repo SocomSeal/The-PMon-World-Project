@@ -151,3 +151,56 @@ Backtrace:
 423:Compiler_CompilePBS:1034:in `block (2 levels) in compile_trainers'
 422:Compiler:244:in `block (2 levels) in pbCompilerEachPreppedLine'
 422:Compiler:236:in `each_line'
+
+=================
+
+[2026-12-30 20:12:47 -0600]
+[Pokémon Essentials version 22]
+
+Script error in event 16 (coords 41,7), map 90 (Pacifidlog Town Houses)
+Exception: NoMethodError
+Message: undefined method `happiness' for nil:NilClass
+
+***Full script:
+pkmn = $player.first_pokemon
+pbSet(1, pkmn.happiness)
+
+Backtrace:
+(eval):2:in `execute_script'
+034:Interpreter:145:in `eval'
+034:Interpreter:145:in `execute_script'
+035:Interpreter_Commands:1191:in `command_355'
+035:Interpreter_Commands:116:in `execute_command'
+034:Interpreter:137:in `block in update'
+034:Interpreter:89:in `loop'
+034:Interpreter:89:in `update'
+033:Scene_Map:183:in `block in update'
+033:Scene_Map:182:in `loop'
+
+=================
+
+[2026-12-30 20:22:36 -0600]
+[Pokémon Essentials version 22]
+
+Script error in event 16 (coords 41,7), map 90 (Pacifidlog Town Houses)
+Exception: NoMethodError
+Message: undefined method `variable' for #<Interpreter @event_id: 16>
+
+***Full script:
+ontime = self.variable.to_i
+now = pbGetTimeNow
+elapsed = (now.to_i - ontime) / 86_400
+elapsed += 1 if (now.to_i - ontime) % 86_400 > ((now.hour * 3600) + (now.min * 60) + now.sec)
+pbSet(1, 7 - elapsed)
+
+Backtrace:
+(eval):1:in `execute_script'
+034:Interpreter:145:in `eval'
+034:Interpreter:145:in `execute_script'
+035:Interpreter_Commands:1191:in `command_355'
+035:Interpreter_Commands:116:in `execute_command'
+034:Interpreter:137:in `block in update'
+034:Interpreter:89:in `loop'
+034:Interpreter:89:in `update'
+033:Scene_Map:183:in `block in update'
+033:Scene_Map:182:in `loop'

@@ -1,0 +1,5 @@
+Name         = PKW Fl- Plugins
+Version      = 1.0
+Essentials   = 22
+Link		 = https://github.com/FL-
+Credits      = FL-, BigArch13

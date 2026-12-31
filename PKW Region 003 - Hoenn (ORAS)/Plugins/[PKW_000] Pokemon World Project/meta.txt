@@ -2,4 +2,4 @@ Name         = Pokemon World Project Plugin Suite
 Version      = 1.0
 Essentials   = 22
 Link		 = https://eeveeexpo.com/resources/1877/
-Credits      = SocomSeal, Zeriab, NettoHikari, Vendily, Pokeminer20
+Credits      = SocomSeal, Vendily
